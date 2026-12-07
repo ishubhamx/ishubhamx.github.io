@@ -154,6 +154,15 @@
   ],
   "deals": [
     {
+      "id": "tg-125",
+      "name": "One more",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DNJW6HD3?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/s_JRSWFcFMKSTp0ogWd5EGTQj5kRzyaAbaoChtd_6MO6jKm9v9IFlTwnrs6WvxOLWc9_Ya42JL_HngP9A9eAHAvKiEewOH7vDD0EZmlECYkrc5H9tnj7MjChFbpBJ0KESuKFunI0o98VTchSJkZU6YWdCj6b_GUQkxpSQGx8K1ZSsv7MD8ofCQkdAP_YFGyeu-tHw08cZ3CH-mEOOMoY540gi9itYxHsTxkDLKuy9sSeVExc6PbY_zvibpaYD4o2hssJVwreE97cws9dZ7AjfCIlsYXh9pFypGHLyfmDRtFNZvCeyyl7VL3mvV6GZPjAeW3HOC0qsP5PUxljc8feVw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-07T16:27:04+00:00"
+    },
+    {
       "id": "buds",
       "name": "boAt Airdopes 141 ANC Earbuds",
       "store": "Amazon",
