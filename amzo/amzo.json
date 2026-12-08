@@ -113,9 +113,10 @@
     {
       "id": "flipkart",
       "name": "Flipkart",
-      "url": "https://www.flipkart.com/",
-      "searchUrl": "https://www.flipkart.com/search?q={q}",
+      "url": "https://www.flipkart.com/?affid=suubhamvg",
+      "searchUrl": "https://www.flipkart.com/search?q={q}&affid=suubhamvg",
       "color": "#2874F0",
+      "affiliateLink": "",
       "logo": "https://ishubhamx.github.io/amzo/stores/flipkart.png"
     },
     {
@@ -160,6 +161,16 @@
     }
   ],
   "deals": [
+    {
+      "id": "tg-131",
+      "name": "Studds Chrome SUPER Full Face Helmet (Flame Blue, L)",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B01N27OXHV?tag=amzodealz-21",
+      "newPrice": 669,
+      "image": "https://cdn4.telesco.pe/file/uY_IRrMKf-ZOMCpHrfpyAz69UoZ7ZR0C8VwalpUiUY67PR_8LpUOujMzBaB3x-27jO9R7vFTj-i9RQWBl1jxcXs-qXbo2Huqmjm98FXxRistTTrJAmFzKYR2zRsaF3e47dCf8qxIpP-FCSSQFN6s95YqiBkv2w2K7QSj_82dmKS2pgrHOkPw4SRPXL6yGnqWSbn4RKXxnX-BS14AE33ORVOn4zkXmjW77CBD-aKQ2qejn09eTE1jA14Q1xcSMGKkod6TIYoaRM4R9ybEekykMvTbdvfRPBSNahuUW8z9Ou5_ZlZUMAcB_IFrD2hSDeozhzN1wviYjwSNfG0WRgZxjg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T07:57:03+00:00"
+    },
     {
       "id": "tg-130",
       "name": "Upto 60% Off On Water Heater – Upto 5L Geyser",
@@ -238,7 +249,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HC2TSRZ9?tag=amzodealz-21",
       "newPrice": 207,
-      "image": "https://cdn4.telesco.pe/file/rFJmFOMxAEvhHvZhLY9hJJtvfzlaDwk03MuVKffXya1DANV_HIspVworfcaO5R2ILatv73NLRtj7qA1oapqKPUFH16jj5k3tUjPp_T4Bt1kjFBGXaW3R-NH8TMrKtPA3jvEB7ALRtO89iWNUF7spsb57BN33jL51MbFSA1-OZNT66IPRmYbk8RidAZdhK9rCLWUhmOBuEv1KTeGfBr0oaTf69g_4w_UY86urAxvPKAtETa9YS448xybE-48v9GM1ohm59o8yLpSs0yKEIUbcByXvu_iuUGsu35YmOwflrvzFUDuxWHlr2d41-LlquNhCbUYFzuNV1Za7WXQ4hUN4MQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/W53-TTfewPLt5ylR8EP2h8W-tW6ZDsqOBnCMIEo35DoLNorVCdV3DvDlKRDjwSReWzEq4zzZ5AFLSlrcm98vxFZXs3DeaCAcMrESalZ67aZ52GqQ5owKA9sSgVob-e9EdnoKrWxldA5TCfqWlW83jJps7QTsI8sywNCFOuNpDUsfMeByGxFdz_atesZ3Yk1l57C7Z3tWGX7nRvlTm2nYsT9rJc7zDM12o6zCEQVsXj7NqQmFPyneQmcv2f9qtAE3np8dIHBAV0_9V3dRBCRetoGzMbHt9dNEDXi5hpkJlHx29wTv-RcnrJUKjYxRSC-3AqPd9g-ItNvt8pBD0Ekl5g.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-08T05:00:03+00:00"
     },
@@ -268,7 +279,7 @@
       "name": "GRAB 2139",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HFJY2K36?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/SMBixcYHgIw7391d74imyMG3PUcNRh0pFSSnxNMSYMz4SKXhn-vJL3LJDG55cK29ZOrClz6kxkMpvuacJWbMV2wN6oRKkQGmkdp7A7KT3k5Jh7nB3h0DzXUpMwF4QXS4EZhqw-6uMqfkbYVksr55TlCi0rCRVebK9dGqMT4hlHWp-nvgsiKW3Xvafa8O4KvoDuN8qoU5sJ6XK8FiHm9hxrbMMru_aHrj-QWaGhrXjEElseyQcGjnA67np-LGuw57DcWpPuPzp_C5nb_Pz2eo8JJCxM0m3sea29LUV8nw9_dxacbLiDMsKucpGE6K6GA5r3oXtEaxBGm3UIi2Dx2C5Q.jpg",
+      "image": "https://cdn4.telesco.pe/file/BydkrJ71cWHXlg6hXMHbJk0SHVZg6MTY8ROeEO4t9smKrNqoeCk4Zi2850B7oWZakbvUzpIK7NY-vcbCxfM1LnrGUdTu446tVKjzOB0kWzRWLt-JrxLjYki4Cgyw4fHe8mdV83QDNQBj6g_jpHR4lq98i3r7RgiO9QvO3GZu_7UzKUhQSGCJTixbE09c8wGuWy4CnTnka1s-pkp48iLd8CHXhazwkH0p2IU2RlCBvCepU-b6xU7oO3SrqxGo4qFKftQ2wV017jmuY5MGEOj9SfSsYXgozBsHGzrBk3T-j1HKFDym2T3bI8FAb1r1cCe4PkUEBxONYn3KvVS5cZda1w.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-07T16:54:03+00:00"
     },
