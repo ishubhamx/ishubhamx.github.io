@@ -162,12 +162,48 @@
   ],
   "deals": [
     {
+      "id": "tg-133",
+      "name": "ASICS Mens Patriot 13 Running Shoes",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DV5J9JD5?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/LJF49I9DtjJnIc_NPWtOoJMKDCOPkOic27GFyhzu_FrptXcatwr-uBIkattQ63KSsm3FFr2UmbGQ7daUbDwykvVsVl0FzC7lJtxRpd4Nek3po_E2X0LhTonzGvRQNsGPEtsJKIswY0vl9f4eUS6FZtCPoqGQmQavCxQOURg7fho8zP5g6_ByU-rXPEgy1EzgVX_C4rTbcJFtWoVqqPF1Ebi-h-j3-90J71P3XaPLukpeiHrvwermmn6_OBo3qJhmT0EuC9POZSDcWX0aaxnyGjJMlnxBi3uJrhHK6JIVotosHcWpQLWV-S1H8FKim_L82LF45IDgMFK1KiUnATmE2g.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T13:00:05+00:00"
+    },
+    {
+      "id": "tg-133-1",
+      "name": "ASICS Mens Patriot 13 Running Shoes",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FB9FQ8RR?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/LJF49I9DtjJnIc_NPWtOoJMKDCOPkOic27GFyhzu_FrptXcatwr-uBIkattQ63KSsm3FFr2UmbGQ7daUbDwykvVsVl0FzC7lJtxRpd4Nek3po_E2X0LhTonzGvRQNsGPEtsJKIswY0vl9f4eUS6FZtCPoqGQmQavCxQOURg7fho8zP5g6_ByU-rXPEgy1EzgVX_C4rTbcJFtWoVqqPF1Ebi-h-j3-90J71P3XaPLukpeiHrvwermmn6_OBo3qJhmT0EuC9POZSDcWX0aaxnyGjJMlnxBi3uJrhHK6JIVotosHcWpQLWV-S1H8FKim_L82LF45IDgMFK1KiUnATmE2g.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T13:00:05+00:00"
+    },
+    {
+      "id": "tg-132",
+      "name": "Loot : Pampers Baby Diapers  / Free",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FGJBG23Y?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/izRdDFJvH_siiaROcGnu5LBEOscFFQBtoSUQX2hiJXjJXK_5eDnLuScmU6-OV8OySO3ypoddeGG3KYox0r8c-3LQgvZ9YsgRlhvxyIwUvgxee9Zt67b7QGZJD8cEL6iJMo1yL9OdR4Ok6cZtqnA9W-DIbzwfxzJ1sZrsOHSApNSULEZLWhSYvU3qfjslcSVxBhbjoNiXc1HDHXaWeamzg0IXEiP-d5VSo-mn8-Jb9LcBdWIHwzqJJC7axYWLTY56a0xvhEctl5ezQP4BQHb6ykJiZ_h2oP2sUMD-TIrMnFEONUEREe44IZG7bt3POEXEdlYFlvoT-TDofLiSqmc0Nw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T11:39:03+00:00"
+    },
+    {
+      "id": "tg-132-1",
+      "name": "Loot : Pampers Baby Diapers  / Free",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FGJH3WC2?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/izRdDFJvH_siiaROcGnu5LBEOscFFQBtoSUQX2hiJXjJXK_5eDnLuScmU6-OV8OySO3ypoddeGG3KYox0r8c-3LQgvZ9YsgRlhvxyIwUvgxee9Zt67b7QGZJD8cEL6iJMo1yL9OdR4Ok6cZtqnA9W-DIbzwfxzJ1sZrsOHSApNSULEZLWhSYvU3qfjslcSVxBhbjoNiXc1HDHXaWeamzg0IXEiP-d5VSo-mn8-Jb9LcBdWIHwzqJJC7axYWLTY56a0xvhEctl5ezQP4BQHb6ykJiZ_h2oP2sUMD-TIrMnFEONUEREe44IZG7bt3POEXEdlYFlvoT-TDofLiSqmc0Nw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T11:39:03+00:00"
+    },
+    {
       "id": "tg-131",
       "name": "Studds Chrome SUPER Full Face Helmet (Flame Blue, L)",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B01N27OXHV?tag=amzodealz-21",
       "newPrice": 669,
-      "image": "https://cdn4.telesco.pe/file/uY_IRrMKf-ZOMCpHrfpyAz69UoZ7ZR0C8VwalpUiUY67PR_8LpUOujMzBaB3x-27jO9R7vFTj-i9RQWBl1jxcXs-qXbo2Huqmjm98FXxRistTTrJAmFzKYR2zRsaF3e47dCf8qxIpP-FCSSQFN6s95YqiBkv2w2K7QSj_82dmKS2pgrHOkPw4SRPXL6yGnqWSbn4RKXxnX-BS14AE33ORVOn4zkXmjW77CBD-aKQ2qejn09eTE1jA14Q1xcSMGKkod6TIYoaRM4R9ybEekykMvTbdvfRPBSNahuUW8z9Ou5_ZlZUMAcB_IFrD2hSDeozhzN1wviYjwSNfG0WRgZxjg.jpg",
+      "image": "https://cdn4.telesco.pe/file/dnHTGEeabspPB8FTFA7Gkv7lRKeXdZqpg3oTCvBCgGC9YMuimCkEwsMTu-_g1qMF_LvI7EpdeNVoNbA0rZNGP0CxQumz4SUdub2Gx-vnHch9yWAWDSZ9K3o7ZNsz6LjKGJkycvZE-y5VJCCyR9FhKyLx6Lj-MwUDjDUd_yabTc-_mJSFnqVOAHDSo2UZklT_2cX-yTo2oUhopZgv6vFzr4U7kWc1L6A6c3yebtYNfDMWtjD6JNti2D8XNE10euCiR2DJPtoKiQ2vSU5nYVymU92EadfUf_oRPj4KzQdfSm_9pw6Km36-DR7BCtb6XgqbXIg5PcbuVu8_MhCXB2VL6Q.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-08T07:57:03+00:00"
     },
@@ -249,7 +285,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HC2TSRZ9?tag=amzodealz-21",
       "newPrice": 207,
-      "image": "https://cdn4.telesco.pe/file/W53-TTfewPLt5ylR8EP2h8W-tW6ZDsqOBnCMIEo35DoLNorVCdV3DvDlKRDjwSReWzEq4zzZ5AFLSlrcm98vxFZXs3DeaCAcMrESalZ67aZ52GqQ5owKA9sSgVob-e9EdnoKrWxldA5TCfqWlW83jJps7QTsI8sywNCFOuNpDUsfMeByGxFdz_atesZ3Yk1l57C7Z3tWGX7nRvlTm2nYsT9rJc7zDM12o6zCEQVsXj7NqQmFPyneQmcv2f9qtAE3np8dIHBAV0_9V3dRBCRetoGzMbHt9dNEDXi5hpkJlHx29wTv-RcnrJUKjYxRSC-3AqPd9g-ItNvt8pBD0Ekl5g.jpg",
+      "image": "https://cdn4.telesco.pe/file/TA8NN0J7UXixs3peiJwY_popqGE_VUsR0EQWq6-L8q6L-9Va07v1VfpOOf_T8RRV0bOtEkqONYUqb23oOSqW6QV39McczDhH9Rdlb1wBstStxd1KveyikBRWl9GdV7_IcjegsTU7EES7oGkEUETdcGTV359WPUj0kLbma0JcF-WoyV2C1MXmAWfsoDbZOOZs0RiwH0NZ87qY4ZiR0VgKuDeIbL4gwjf93MQbQD5dMMkEKCokp4dbwDfl_KX0dzuTQxpkFI12qB769hFLAdYxulQYtG4nmdeyhMX8NJ_iinvrZgi-OGcds-eeCvTuhkxBtFY1iHOn5cv6tK6ryaWT_A.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-08T05:00:03+00:00"
     },
@@ -259,7 +295,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0DPX2D4JV?tag=amzodealz-21",
       "newPrice": 160,
-      "image": "https://cdn4.telesco.pe/file/qH3b5b2SVzroawizWFFheC99oqNGoYEUzIv6ygH-KC0PE1XUUGols-aehZGEvkzjIqSELrAgJv6zWRA8PvWjcHSu-tDqNKVaFv33Fi3gwkAeX0wE2oqZ1vDCKPhtYL-f9-LMYmUSTfss6MERVo0BwNovDLliV3zU5r4Qn5cH9-lcheA40GRaOhZbvl_nnWHG4Ll8zt-Wq5c_oo6wWG5Knj2rn9j7RP5_OpesXfQGxH3GWn3MAxXoDyhGQbfDAsiWvw1ZzDvnVBXVG5cO7sPvkvxEFE2qfhuK_ie0OZgzWTJKdC6NFRuzX97GZybxybMOfDJ5PCyKWlnjDkTLi-BFaw.jpg",
+      "image": "https://cdn4.telesco.pe/file/QEA-pgO4D0la8BO-Cdix0i_qkpHEy8dOAb-9ia5m-A0g10jKaUXzyiVlVfUd96aRdPMtQIGCWTAec15OpBuCP_O59TalHAbll-hPTcQICqOHyzyC__8Rs6jiPdHpBNUg93Qh9ip9-Z07bvpOdMjXhJrRjWlPR9q0ml_980yfyECLiHd5FUDhyQtz9p89QErO1SeTFSKbAbq1f7HM5VrlPiqnYCie-kaxYeUtmi16LT2hOHmzO8ZratM2B5wBYCxCRN_X4tol50Wgo6ozdZdunJHGryGK6ISiS-_2P2-etNrVZFtXCITGGo1iFGIooWIHLKGgtOggkteeaBuK3mNNug.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-08T04:27:03+00:00"
     },
@@ -270,7 +306,7 @@
       "url": "https://www.amazon.in/dp/B0H2JC4LMV?tag=amzodealz-21",
       "newPrice": 10,
       "oldPrice": 20,
-      "image": "https://cdn4.telesco.pe/file/m6nMB4IHiStaJxiXmFhqVvF4Bkola7Qm1d3qq-NiQLkv9xjVSWz1b2w6KaaGqniKBZQhXigh-aeIHlQUD-IGomGqCS4Oe__jwjkY-ymkbWBh-HujYd14iCYATLkYtAmGRmDEtECoHt0riRsOJUMlyViHZwUY_4YKfot8tSe92B1AO1ejIRCqCJ_4a-lqMlljTgtGNh-Sf8KQ66_dpmA3QVueNNkZJ9Bo9jS925FqtVByySo51uyeh-2Zu0X-YXyyGv0YBDH9_vobo8BalGxkoDIrUzgC4EGLCghMolOmggj1dASPzgC5xP3jKLBlhzngqpK_Z1qp-24OXij3ZW1mlw.jpg",
+      "image": "https://cdn4.telesco.pe/file/FV-Bz8tK36kIVn4xrE8jiNPBmdiZ9mG3cEifqFNJ_y2EajT68cPeM2qB8G4RNrz1wFVoA2v0eu9k8ef1A4AOI1pIUA40e_9ecpOwSGQ6qfux9YDRu8tT_zF2h_WfIUKdMDdFsFjDrFWRW8iMTmN2r-XJe3xzDk5Yl9sDOOqcc7pOUSZEj6uJQA05iQFQwyOWeE2M4X0PAWi8cKaF7N_6owmnBqlHQe77W40Gk1GZ6IIQLSc8DBJn1xcOG1sU1mJ5Nd1n5yvpAUHwCgVGt4l2A3L-SYv8lxRFATOnKbomkfPpHnFJxBNKCJtckr31qo-UPudEsNEGmkCaXP0Pm_GDKQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-07T18:12:03+00:00"
     },
@@ -279,7 +315,7 @@
       "name": "GRAB 2139",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HFJY2K36?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/BydkrJ71cWHXlg6hXMHbJk0SHVZg6MTY8ROeEO4t9smKrNqoeCk4Zi2850B7oWZakbvUzpIK7NY-vcbCxfM1LnrGUdTu446tVKjzOB0kWzRWLt-JrxLjYki4Cgyw4fHe8mdV83QDNQBj6g_jpHR4lq98i3r7RgiO9QvO3GZu_7UzKUhQSGCJTixbE09c8wGuWy4CnTnka1s-pkp48iLd8CHXhazwkH0p2IU2RlCBvCepU-b6xU7oO3SrqxGo4qFKftQ2wV017jmuY5MGEOj9SfSsYXgozBsHGzrBk3T-j1HKFDym2T3bI8FAb1r1cCe4PkUEBxONYn3KvVS5cZda1w.jpg",
+      "image": "https://cdn4.telesco.pe/file/DurP-PGOHPAHJWS4C8hb5FxFimUTC6kkYrT0CE9y7-j96ZEXRfl74RLH0qGktSC3qC9t_3ysty0ehihKhCa7ovmsFH77eAwsSyBfP1eBeIJ0PINSJMeDEOoQuGBu1sL_cec7l39X4nD4RNpebsO5uYQ5qKyJE_lW8gJDElCmcZSTrsDyxrQt4Bss1JXVxwhU1XNr9V9eluxS-9sNL42vmEa8Y49wp_TlArglBxGCSyv7vlvldhLBOLPuFKFG5hMAeERewlS-6B5YvwkoBEY6TY15SX3f_rAi6494JxxPyp8WOspBiD1t6idfFqX188ZJLsf6dkAFTqfHx0oNHFdp-g.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-07T16:54:03+00:00"
     },
@@ -288,7 +324,7 @@
       "name": "One more",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0DNJW6HD3?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/sn54tXZMeLICHnxGjjHtxSFUAeqJyGSu5mzeOv823TLL9TZzieuhwi4D62cyNqK70AWXPV2Whw3K7USRGn02azG9vrEVwTU8x8zdBQ1_2EH9uI6ApaPVlgxdBME0kYPT7i6DUMYmxboEc426CI3xgFdMsaXJ3mqIj3TSymH_HN_qW1QBRn7xBaYW4PfdgTCx9DCp5e9eBwWrha-YMSI2n7EtqSq1u5SoPYBKC8sIPNCZbxG-5t3JCXaXH6-ngrJhYr5SlTE3dX3uwH_EquzYkWB5XQzS3tGXomccNQVSL6ZY_G0opdQVp6-HeW2m-c8xRz6Evf8P2I4uOuFK6ecoaw.jpg",
+      "image": "https://cdn4.telesco.pe/file/iQRGLv9O7f0vYeo1lOej_S0LHpG0QJZ_8axLPb2qdLL_5MLIJrW0ylQIj_1DSyIStNLRp9dUSs4tE6Fqjj30bN7DGufP9Rtb-v3EE4yuN66Pe6Tz5S9xyIGqQWGcdIPb5kJERCGj0E2PUq_gaT8rw1riWGO58iAm5A1seiL-DkAorqUQQ4YoKhHntcZ8MdJzcHGYk_UMJkcfScobMREcMDSoO4DUgSpWzr9SAUdNgob-Z67_q18jUTwXD3kXZFGhEx5iqjhf3pM59SvcVlm8rL14qjEPeFChB30I3mf-jpGDdUbX0nj4ZWkqNty1Spiq2yUoosUSG7YwC1G58Wm3uA.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-07T16:27:04+00:00"
     },
@@ -476,6 +512,7 @@
     {
       "id": "honeymoon",
       "name": "Honeymoon",
+      "flipkartQuery": "honeymoon",
       "emoji": "🏝️",
       "color": "#0C8599",
       "tagline": "Luggage, beachwear and travel essentials for the trip",
