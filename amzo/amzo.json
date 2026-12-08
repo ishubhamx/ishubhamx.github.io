@@ -161,12 +161,94 @@
   ],
   "deals": [
     {
+      "id": "tg-130",
+      "name": "Upto 60% Off On Water Heater – Upto 5L Geyser",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Geyser&rh=n%3A2083425031%2Cp_85%3A10440599031%2Cp_n_feature_five_browse-bin%3A6723068031&sid=BNS30M&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-130-1",
+      "name": "Upto 60% Off On Water Heater – 5 - 10L Geyser",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Geyser&rh=n%3A2083425031%2Cp_85%3A10440599031%2Cp_n_feature_five_browse-bin%3A6723069031&i=kitchen&sid=R7nLjB&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-130-2",
+      "name": "Upto 60% Off On Water Heater – 10 - 20L Geyser",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Geyser&rh=n%3A2083425031%2Cp_85%3A10440599031%2Cp_n_feature_five_browse-bin%3A6723070031&i=kitchen&sid=eidJvp&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-130-3",
+      "name": "Upto 60% Off On Water Heater – 20 - 50L Geyser",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Geyser&rh=n%3A2083425031%2Cp_85%3A10440599031%2Cp_n_feature_five_browse-bin%3A6723071031&i=kitchen&sid=oML26L&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-130-4",
+      "name": "Upto 60% Off On Water Heater – Air Purifier",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?rh=n%3A9290354031%2Cp_72%3A4-&s=popularity-rank&i=kitchen&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-130-5",
+      "name": "Upto 60% Off On Water Heater – Room Heater",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?rh=n%3A976442031%2Cn%3A2083423031%2Cn%3A2083424031%2Cp_36%3A50000-120000%2Cp_6%3AAXOGFIT0PZZ7G&s=price-asc-rank&i=kitchen&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-130-6",
+      "name": "Upto 60% Off On Water Heater – Water Gyser",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?rh=n%3A2083425031%2Cp_72%3A4-&s=popularity-rank&i=kitchen&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-130-7",
+      "name": "Upto 60% Off On Water Heater – Kettle",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?rh=n%3A22938888031%2Cp_72%3A4-&s=popularity-rank&i=kitchen&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:51:07+00:00"
+    },
+    {
+      "id": "tg-129",
+      "name": "Just Herbs Luxe Dream Muse Mousse Liquid Lipstick | Luxury Makeup | Velvet Matte | Long Lasting & Transferproof Formula ",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HC2TSRZ9?tag=amzodealz-21",
+      "newPrice": 207,
+      "image": "https://cdn4.telesco.pe/file/rFJmFOMxAEvhHvZhLY9hJJtvfzlaDwk03MuVKffXya1DANV_HIspVworfcaO5R2ILatv73NLRtj7qA1oapqKPUFH16jj5k3tUjPp_T4Bt1kjFBGXaW3R-NH8TMrKtPA3jvEB7ALRtO89iWNUF7spsb57BN33jL51MbFSA1-OZNT66IPRmYbk8RidAZdhK9rCLWUhmOBuEv1KTeGfBr0oaTf69g_4w_UY86urAxvPKAtETa9YS448xybE-48v9GM1ohm59o8yLpSs0yKEIUbcByXvu_iuUGsu35YmOwflrvzFUDuxWHlr2d41-LlquNhCbUYFzuNV1Za7WXQ4hUN4MQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-08T05:00:03+00:00"
+    },
+    {
       "id": "tg-128",
       "name": "PANDHAL CAKE SHOP Mattanchere Spice Eggless Matured Plum Cake From Pandhal Cake Shop 850 Gms",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0DPX2D4JV?tag=amzodealz-21",
       "newPrice": 160,
-      "image": "https://cdn4.telesco.pe/file/dFJIKuy0YKeWDOoadyQXhPpRhkYPnHgW838nVk4En-IgwrGvZiD2kETX_9j2GBohFsbvRdDVQXKsqbk-E2kky1y24HspPfjd2NV4KyRuxB1tNOVHDzIS_XBZkLYHMRVaQWUQ8Ffim1jjwG72yc2AcV24KBAPLezIYGfrYhmKkV3-dscpJOS7pbzAwcdTbOTw4d85joGl4ZmevYezQgoVs4-2AKlQ0Vp7waaiFWJTMY_hC39qTBAStFMD23sLBsPJQgtSXa5NPjkhP7iu-ELoskObO4_rYEyltNUVuDF8HMwKVoZp3J9Jl2A4Q9QmCBIp9hH7hsEUDeeYtUIMMjq7Qg.jpg",
+      "image": "https://cdn4.telesco.pe/file/qH3b5b2SVzroawizWFFheC99oqNGoYEUzIv6ygH-KC0PE1XUUGols-aehZGEvkzjIqSELrAgJv6zWRA8PvWjcHSu-tDqNKVaFv33Fi3gwkAeX0wE2oqZ1vDCKPhtYL-f9-LMYmUSTfss6MERVo0BwNovDLliV3zU5r4Qn5cH9-lcheA40GRaOhZbvl_nnWHG4Ll8zt-Wq5c_oo6wWG5Knj2rn9j7RP5_OpesXfQGxH3GWn3MAxXoDyhGQbfDAsiWvw1ZzDvnVBXVG5cO7sPvkvxEFE2qfhuK_ie0OZgzWTJKdC6NFRuzX97GZybxybMOfDJ5PCyKWlnjDkTLi-BFaw.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-08T04:27:03+00:00"
     },
@@ -177,7 +259,7 @@
       "url": "https://www.amazon.in/dp/B0H2JC4LMV?tag=amzodealz-21",
       "newPrice": 10,
       "oldPrice": 20,
-      "image": "https://cdn4.telesco.pe/file/tWJ7mqFaG5d8o5zJHRFiminXKtVUwL_fJy3BAhVC0MtcSjXRsQWekEOQtPtmpfUDLBwUkhVF_A-U8DH1yllzUW8dmfuq9PQZTfqFez8TrRWhFOUCpscaqZyK7IBscAnJ3naY6lrc2w_MvyFitjvYgtqhNG_702nsiBxruq-ZOsduoiedrKXAMxZon3Tm2VdvTu47zJfjP5heutCahvwNpMN8IqZnbZ7hJ13kTRDqGNzWzDzIyYdtk_Ay5CNCsV4c97XfJbmA4FTHssu42cOHC8_3o5UDFdPyDJuxaI_TINmD58jz7YsmLSo3WICzWdwy1xoiKR022-RHPBS3XRU1ZQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/m6nMB4IHiStaJxiXmFhqVvF4Bkola7Qm1d3qq-NiQLkv9xjVSWz1b2w6KaaGqniKBZQhXigh-aeIHlQUD-IGomGqCS4Oe__jwjkY-ymkbWBh-HujYd14iCYATLkYtAmGRmDEtECoHt0riRsOJUMlyViHZwUY_4YKfot8tSe92B1AO1ejIRCqCJ_4a-lqMlljTgtGNh-Sf8KQ66_dpmA3QVueNNkZJ9Bo9jS925FqtVByySo51uyeh-2Zu0X-YXyyGv0YBDH9_vobo8BalGxkoDIrUzgC4EGLCghMolOmggj1dASPzgC5xP3jKLBlhzngqpK_Z1qp-24OXij3ZW1mlw.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-07T18:12:03+00:00"
     },
@@ -186,7 +268,7 @@
       "name": "GRAB 2139",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HFJY2K36?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/AXbG6m-0DL-Y99Yd5oUrFl1J2RHJi59V98SKfMQBW-WHcQvvKltFODtpUR7LiXrsEIgMNKQO9Y7Hag_NPhg4_2edLjQ8ZoCUHcMGBFlt79RjZZFwf6aGZ-9h5QhCh9nnhEEQaOEVo6rDFXNt9oovkp-bb_UT7G8S0g9ddfYqWKlyQig1a4umKcTWuz_BYvUMcilotBacF7h9cx_YXnIwPt32Gp0A6WfDDtJdjICfFjOv50EokDlN7pwErQLZmAcbxpakseg044GKpwYnIXYhfq1f1MOCky7OQKIwwWjpKG2Iz5ygvOWEYN-F5-aXb3IbXxjEGKiBkaB2nSt98_CWZw.jpg",
+      "image": "https://cdn4.telesco.pe/file/SMBixcYHgIw7391d74imyMG3PUcNRh0pFSSnxNMSYMz4SKXhn-vJL3LJDG55cK29ZOrClz6kxkMpvuacJWbMV2wN6oRKkQGmkdp7A7KT3k5Jh7nB3h0DzXUpMwF4QXS4EZhqw-6uMqfkbYVksr55TlCi0rCRVebK9dGqMT4hlHWp-nvgsiKW3Xvafa8O4KvoDuN8qoU5sJ6XK8FiHm9hxrbMMru_aHrj-QWaGhrXjEElseyQcGjnA67np-LGuw57DcWpPuPzp_C5nb_Pz2eo8JJCxM0m3sea29LUV8nw9_dxacbLiDMsKucpGE6K6GA5r3oXtEaxBGm3UIi2Dx2C5Q.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-07T16:54:03+00:00"
     },
@@ -195,7 +277,7 @@
       "name": "One more",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0DNJW6HD3?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/Xe6KrNA5HhFQdP9HJ0HI4h-wdL9ZP9c-aC_0z3YRqYtrsIs23RNJ0YLGyBCVmP3nRYDBqCwOCSRvSCEqn4fIvQZALE52knmjXIR_PL9SBeSDXl0Jv30_7ojNL0fNPCxzonTrRqis5BLHJOb39o6f2a8DXwzeVFhNtKbAxPOSDnw1jLaPISfvbwKmHRUOBkFiuO4HPMQ4IUDogiNcjztxCe-t0REL4dRRo5_Jvk2KgGN5sc58fLcSe8MR1kRbSCrkrmHcHQRKFan3dn_2rB00iEJbXFN8zyWuc03yr7yf2sRTP3jjjGZ-FNzo8C1PH9hAOlmNntQsqwwwc16NuSNTDQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/sn54tXZMeLICHnxGjjHtxSFUAeqJyGSu5mzeOv823TLL9TZzieuhwi4D62cyNqK70AWXPV2Whw3K7USRGn02azG9vrEVwTU8x8zdBQ1_2EH9uI6ApaPVlgxdBME0kYPT7i6DUMYmxboEc426CI3xgFdMsaXJ3mqIj3TSymH_HN_qW1QBRn7xBaYW4PfdgTCx9DCp5e9eBwWrha-YMSI2n7EtqSq1u5SoPYBKC8sIPNCZbxG-5t3JCXaXH6-ngrJhYr5SlTE3dX3uwH_EquzYkWB5XQzS3tGXomccNQVSL6ZY_G0opdQVp6-HeW2m-c8xRz6Evf8P2I4uOuFK6ecoaw.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-07T16:27:04+00:00"
     },
@@ -252,14 +334,6 @@
       "title": "Out of stock after adding to cart?",
       "message": "Don't remove it from your cart. Refresh your cart at the start of the next sale and check again.",
       "color": "#E8590C"
-    },
-    {
-      "id": "privacy",
-      "title": "Your privacy",
-      "message": "AMZO has no accounts and never sees your store logins or orders.",
-      "buttonText": "Read the policy",
-      "url": "https://ishubhamx.github.io/amzo/privacy.html",
-      "color": "#1971C2"
     }
   ],
   "modes": [
