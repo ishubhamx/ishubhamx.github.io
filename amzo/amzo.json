@@ -162,6 +162,227 @@
   ],
   "deals": [
     {
+      "id": "tg-204",
+      "name": "Lakme Buy 1 & Get 1 Free",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/promotion/psp/A1FX47DUGWZZ1E?redirectAsin=B0BXSWHNTH&redirectMerchantId=A15APWRK6P7LBV&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T19:00:04+00:00"
+    },
+    {
+      "id": "tg-203",
+      "name": "39 Buy Max Qty",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CMCW69WH?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/tYeijS1pTMYPOY-Cp8QINU9hsgcSst4p9qneYSyNl-DV_TD7OJUrwrAK5Gpqn2aM2eTuLcQj2XpVVIMSWozeb-Q3gwOcgnjR0e4IO38bsrCpxr1iO3ZWRu0LkZRYR0RVzzw-EVAfEYUz6B94lyB-bEeEdTE0Z8n2f1D39vnV415h758xsCb8XmJDHCzQYctpsNKya7BoFh04YJlFOrui2ePyg0QumWGtKnmPi8hplb2A9jIU7i6yoVmLC3PA3yKnG0jKntd9_3uu5pWpPN4KAcKRoKUBh0af_GiyZFrfAw5wdCH_TvNODYMXYsJfOFtmFwb127aCWcyw9JRuvlJsJw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T17:57:06+00:00"
+    },
+    {
+      "id": "tg-202",
+      "name": "Apply 2200 Off Coupon",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DJY8N5HL?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/W575V-cWs0Im1jrGIqsQMPVUuPCIMhrt2vLYz7IeRXwTb3hYgxjDTBofJiXIkDueVuI7N0v_Udy8ioyL4u82LQa0tgTr1HnBSogamgLxef4BKQapMKVV96_lDzW-dlgC1EJ2ptoRF_fEHPzdkhH2xCHMhFhzP049-6lCi6HRE8XnMccYvfeAh7LufMEaRePUG1fnqwzhG6oISWb8KYZyKlR75UOShqqq3MUL6gLJWRtqP-duru815wQl2IQmG-iEHBIGq-WyaAN4w7FpO6p6A6T4p5qwkWIxId1lwbR4qRD3tvnvihy6IByVsM_oibsfQl3zlSV36GMsm5jlWUScsw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T17:36:05+00:00"
+    },
+    {
+      "id": "tg-201",
+      "name": "Amazon Brand - Solimo - Sleek Induction Bottom Aluminium Pressure Cooker - 5 Liter (Inner Lid), Silver",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0C77WSF76?tag=amzodealz-21",
+      "newPrice": 979,
+      "image": "https://cdn4.telesco.pe/file/Yefz6Ms0qIfrHjuJMxK7cxhx4vOmIjsOEf94f2QtUefYUj9D--5C8JAJbAZVkyUZYsyH0NFKhtWgZxdrUp4RZHZQRCWuTBG1WspKPBGk3U6J9eoBPdH0R2mvb5t_M1mtAUO9vmR-eLFOuYWnpwDxosyrYZuHl02WqHSurngxXmW4OK0BmXIuy5LVwk-4ME1d-FOOdioiFP4dtivuBVObqTmL1gPUi8PvvVQGQQIYKVrM0wbP2whlq-T2m-5RP5KHCjU_aaQhGYrEGAulhI_EavRiB6dT0L1w0-E6txfnMppprNY1-HquNH999s_vBTwr00Cq7QeFxfGbt9JPBjDrhg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T16:33:06+00:00"
+    },
+    {
+      "id": "tg-200",
+      "name": "Head & Shoulders Anti-Dandruff Shampoo, 250 ml",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HF4LHKSF?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/C8pUlH91c5BP8LN0CVavNtoilC4nw6Wh-71OP2DkYgtstg0nChEhKI-0Rs3Apa3axtK-FyhMkJrA9FM-mWxjTgHifq-PgW4oJ0FEVvmKYgmVlWK6jpi-60zS9RFsjvbI6PVFX6bJsJjZ5m4IZCgtrBx6jiyAdybhpivvKtFRiSNP7isG6eY0yqDl2u_zBHLb3LOV0syhQD9xg6WSMHnfODasXkrw12mZnr3wHqqDiuJ_08s9VHH_G4G-ySgvATYFqs84Hy12sDaAOlRqYOKSCaA9REOnYF0sspIoZxjge-1HVdNa7updndni1oyKAcvT7zlXf-fWtgdqiliRPVVCcA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T16:30:06+00:00"
+    },
+    {
+      "id": "tg-200-1",
+      "name": "Head & Shoulders Anti-Dandruff Shampoo, 250 ml – More",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?rh=p_78%3AB0HF4LHKSF%257CB0HF4PN7DQ&s=exact-aware-popularity-rank&tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/C8pUlH91c5BP8LN0CVavNtoilC4nw6Wh-71OP2DkYgtstg0nChEhKI-0Rs3Apa3axtK-FyhMkJrA9FM-mWxjTgHifq-PgW4oJ0FEVvmKYgmVlWK6jpi-60zS9RFsjvbI6PVFX6bJsJjZ5m4IZCgtrBx6jiyAdybhpivvKtFRiSNP7isG6eY0yqDl2u_zBHLb3LOV0syhQD9xg6WSMHnfODasXkrw12mZnr3wHqqDiuJ_08s9VHH_G4G-ySgvATYFqs84Hy12sDaAOlRqYOKSCaA9REOnYF0sspIoZxjge-1HVdNa7updndni1oyKAcvT7zlXf-fWtgdqiliRPVVCcA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T16:30:06+00:00"
+    },
+    {
+      "id": "tg-199",
+      "name": "boAt USB Cable",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=boat+cable&i=computers&rh=n%3A976392031%2Cp_89%3AboAt%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&btn_type=ss&btn_ref=srctok-1227724dc9a0546e&tag=amzodealz-21",
+      "newPrice": 129,
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T16:15:06+00:00"
+    },
+    {
+      "id": "tg-198",
+      "name": "Fast 629",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0H94PHT4Q?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/DhZz4gW0B3YasvS-OGuiQU28on1NBjEL9ehHOUPQBtzBlwXIjkycAPphYAHq_4YQCs08jf-mRJSwdxabir8Mkg49puygyU4V20HN9TJAWQhlWJ95dz8Ndem7PjlToONG8g2RhjtjStUnuGA6TQS2nxdxYTCPgTzsMY_RGgBhMKKuZkDRZ3qETtbqbhW69ztl9tvlZ0n4GAV9wt5W0MrZorPCnk6sFXDTlx2ogn-e6H_ant9OZV0nTcrNjQ_awXzalbnML4j0YYPHKCbJxhnR4aaUeYJNBSaciaBFeHx34m9YcFn6Z-0Dbr-QWo_uskUf-KwqqOyvlvKdYglPf5Ojig.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T15:57:04+00:00"
+    },
+    {
+      "id": "tg-197",
+      "name": "GRAB 1469",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CFHMLQRL?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/mmpwAJsIrxqkd6D9cW1xB3Ny7YEhNtVdo2n0s9mk-UpfB5iXwuNVRpW0yG-k1jrRjVO_yyu6pnuHLwUOJBlnKXOahG9zGC1xmB2unRh2V-8Y7uRW0u4nTBCcsP2zAgNFP7uxSpgttcz13VEAT5rgkq6sqTAj8xvEwAL-2PePyiT3RrZV-TKgWx0Jzt0iwhQFiN8NMeDZsGgHYmcqfOiyLcb8GLrVhcrypYrO_9BwH_sVWmW0Ai41wi9S1uSBF6n_HP1uZYLMzkCWOV6j9kpLXeCHlIm3j49aOl9Lx11ZbKq82mkXdjkNEYvMF4EN6q91uDmB-2bmjnHwxoib_9uDCw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T15:39:04+00:00"
+    },
+    {
+      "id": "tg-196",
+      "name": "atomberg Studio+ Exhaust 6 Inches | Suitable for Bathroom, Kitchen | BLDC Motor | Easy to Clean | 2 Year Warranty (Gloss",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0D44YBJZM?tag=amzodealz-21",
+      "newPrice": 1499,
+      "image": "https://cdn4.telesco.pe/file/S3Q5AxHuaNmqQ0AOqndpzqDa-rSksoHehhh6uuA9AfO0uE_zJPAo05UeZ5bxIH6LwDYGw9kDPZ-kQ35P-e0N170FNd4QAtkqG4GSibYmCgp68sfXGe3Xg92wqwYFFbrfQzBatUms7fmeoFHVCHKDQSSRpjE60Kg1kKj173_s6svIh9lIBBOazVHH7BIO7sgW8HYlx2wAOwVE3JyGt5rZ3Yc2ssNjRWwcjbovt60Shy_frhzQDzXOvBq-V7Iw6at1tYikr8atZS-20EtRx9rYcL01vaCTRcJ7W6zGZE6k5P6mvwgXHWwNx3GL7B3vmu077mLrW0EscaTghHJoIU4uXg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T15:27:04+00:00"
+    },
+    {
+      "id": "tg-195",
+      "name": "Ant GM46 Wired Optical Gaming Mouse",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0F5HRXL1D?tag=amzodealz-21",
+      "newPrice": 199,
+      "image": "https://cdn4.telesco.pe/file/DPFjBugEgaQhRq69etAFlc9bqX2p9DlVxM3Zj3IEXgw9tQ3UQxHp3kN-OhOQG3SJmc7K2Ig3hlIW3wGJEHdjRAB5DC1dZQg3EHjtmXepO2z_i3UUKRFH3a7_FFp0sCjTnyR9ljFYU0vQAfkM80OdhHmcJvBEbUQmyhXTICGewCBJTDHMmiw6wIZTeKk16-4LMZuTLuWMwVSEoQUDX3kD8H5QHkAgBvYugnpdtGUyK-uNG5KKI0E4lLe_Ia0D4yHzvmbrPPEgPaaVbAI2MytsR6g6QF9yoG6AR-vemtIISXwRV_u3N_hWN8rvipELHDvIFUo-eXAPXl0P-z2HgTH8jQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T15:18:04+00:00"
+    },
+    {
+      "id": "tg-194",
+      "name": "FAST",
+      "store": "Flipkart",
+      "url": "https://dl.flipkart.com/dl/tibra-collection-men-embroidered-straight-kurta/p/itm3ff63732ba005?pid=KTAGYKSBTFXJJHAZ&marketplace=FLIPKART&lid=LSTKTAGYKSBTFXJJHAZEOAWI7&swatchAttr=size&pageUID=1796995066739&pwsvid=PW1797000124085SUYBSbJRg2MToPVv&affid=suubhamvg",
+      "newPrice": 338,
+      "image": "https://rukminim2.flixcart.com/image/300/300/xif0q/kurta/g/a/e/m-only-kadai-01-tibra-collection-original-imahkn8wnu49h5jh.jpeg",
+      "color": "#2874F0",
+      "postedAt": "2026-12-11T14:42:21+00:00"
+    },
+    {
+      "id": "tg-193",
+      "name": "Purepet Creamy lickable Cat Treats (75g x 5 Pouches) Total 375g, 25 Units | Crab & Chicken | Better Digestibility | Supp",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CPLM2DJY?tag=amzodealz-21",
+      "newPrice": 78,
+      "image": "https://cdn4.telesco.pe/file/MGOYQrdiuHZoGQbcfBgJoUonGpmzqocmT_Q26F6fmnP8hcy1aDW4iw_QllxDhJINPlFdxSC-FGh0edNtcLTj_MKKr4ohzPmarDYoTkCawVG86RnTQIsQlZXcYTko-fIR08P9f5YZ9LSTe3MUfLcyzjHUHnWgngdkFywf9HN-_-eQXGxAp6-wQwjZIi-ORSJ7L01Axr7liyO2G6HHt_Dc5Uq5LUPcV_PyRJdU5J8L5xVB1AyLOPiYfXWNJNv1pTZYe0MAGWRJ1jF72TUyBjPjgHRJy0ZgSlqCB4zL48u7RKprog76j1AEd4SfYw9jHkD0nmUrdiqvP7IEtCHXvdXzPg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T14:36:05+00:00"
+    },
+    {
+      "id": "tg-192",
+      "name": "Old Spice Captain Deodorant Stick For Men, 50ml",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FHL41C36?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/MxwWvqERUPsDdfjhWkM8S4SvYhoWdA_nvXNPG8LLVye6Fq3F69A3SpmE0G7UKXJgK5xhuv11ivtUvIc9o-Vc3M871QXr2fzyQHOgNpCvfSSvV1N55Md3PjBryIMv8TJuWxEeXq_6IWcF9fatlYMsn-_NB6Yw8jtv3DtLEO1iaoXQJgTRZ7YNbgwNpXPzuwJ9Hpmt0t8OHjT9IV_RqDteRUglYG66fmXCjYdKkIErpNIS09x8ToPrRQzqPGIeNXsvmMC3Re6cGcdHccoa6YiQTQaWtPxwRX6Neiqm903BAz3RojK2BL63x-L9wB1lVeJRzpjt__sgsHMhoM9ZG4ST9Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T14:00:07+00:00"
+    },
+    {
+      "id": "tg-192-1",
+      "name": "Old Spice Captain Deodorant Stick For Men, 50ml – More",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?rh=p_78%3AB0HG7SMXMV%257CB0FHL41C36%257CB0DZ6T5YSP%257CB0FHL1KLXR&s=exact-aware-popularity-rank&tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/MxwWvqERUPsDdfjhWkM8S4SvYhoWdA_nvXNPG8LLVye6Fq3F69A3SpmE0G7UKXJgK5xhuv11ivtUvIc9o-Vc3M871QXr2fzyQHOgNpCvfSSvV1N55Md3PjBryIMv8TJuWxEeXq_6IWcF9fatlYMsn-_NB6Yw8jtv3DtLEO1iaoXQJgTRZ7YNbgwNpXPzuwJ9Hpmt0t8OHjT9IV_RqDteRUglYG66fmXCjYdKkIErpNIS09x8ToPrRQzqPGIeNXsvmMC3Re6cGcdHccoa6YiQTQaWtPxwRX6Neiqm903BAz3RojK2BL63x-L9wB1lVeJRzpjt__sgsHMhoM9ZG4ST9Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T14:00:07+00:00"
+    },
+    {
+      "id": "tg-191",
+      "name": "Bigmuscles Nutrition Impact Whey Protein Isolate & Concentrate [1.035kg, Rich Chocolate]",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GYSTDF2B?tag=amzodealz-21",
+      "newPrice": 1249,
+      "image": "https://cdn4.telesco.pe/file/RYN37LJUyevhnRdfF6Mgsbw6qezYkbsQpg4xqipAdggcfHtLfo4e16KHGFrMlyZY4jvUcsKFXsKoSE3_vlTe-Vg7bOHduJx8m3KHOzQPxVTiVDtbkzCLjlUkhdv7uuP6zJZTW3tmDSOkT4Esvf4qmb2BRAtVXm_rV5OlRPmPQTo_DCXgL1KBoNJMefR3ISKJzs5vFG3birtlgciZ13nMmjyYYMprZsNASc1RTrEPqM3pCzGESGdeBqqwAv9eyp9pZAms3zlZRE445U9_DrmAAHbSbEYzHEsqx06U-tZe_x2Rz5t5F6EFbFXY2KBQTqj7VDJFpVTxr1evH0t514fBkg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T13:36:07+00:00"
+    },
+    {
+      "id": "tg-190",
+      "name": "10 Meter Stainless Steel Clothesline Rope with Carabiner Hooks | Heavy-Duty Rust-Resistant Cloth Drying Wire | Strong Ha",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HC8J82DC?tag=amzodealz-21",
+      "newPrice": 185,
+      "image": "https://cdn4.telesco.pe/file/Q4R5UHDeMUr7c8rbFhN9nnu2uebRPDOD9eQ0BZ6pk4xZFSGmsImIaJeIBHoug6ZJG5ddgjoVIQC3ONX59mZQp8z1BpGoVwKN34POOQejuQqAJDcZxh4hpFh07sycT3-hk17iGCT6-Ovtt0XJ69hq0Goo-4OplMlhqZMUomZbMD1XV1hRUOmHPPp1J-LJPXkBXYcilupPfVr-DURvIpUTgkdh7CEtDAAkLTeq5iGdQJoJkH9pNCtp9umPMW4DpWcTWd96NTWui6LO73w26yhKJ4c8X6y7aZceNQ5uazhCsJzLhQuN0RhgqkkfTbcZWTezO3UL5BMrsZANibb9YacjGA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T12:27:07+00:00"
+    },
+    {
+      "id": "tg-189",
+      "name": "Fossil Breaker Black Watch FS6062",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CZSF6LVY?tag=amzodealz-21",
+      "newPrice": 5938,
+      "image": "https://cdn4.telesco.pe/file/b9KUzYLo7RZaFnM88oP35fN0voXeILzWk_ART24UOD3gPmF_R0rngH6a2pxhT5ZQCzXXYBBKcxg2q3yPghUCydZAm1KfoSOCrl84dgzOL_Eyw8XdeYzefhwv49fPbmZj_xL0L3Tm3HORgNttzNVyYy_NSwsZ1s4JyHwdhZ7G71Cl-ApbP12kaA2w0UmX89RVEaLyP5qxNiOgySB05jJkU-pjnLLVBDElKJ-aoPNd3mpNYUx5Z01UcrzuH-aMPzpGtsT5pyCgFbgls384z8MwgyK6vYtk9lUvL9CKDd2bqify9jnao1A7Sa-dM5r6BWXC7otpwiJf81xg_meMJI5WCg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T11:45:07+00:00"
+    },
+    {
+      "id": "tg-189-1",
+      "name": "Fossil Breaker Black Watch FS6062",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B08X3PCMQY?tag=amzodealz-21",
+      "newPrice": 3058,
+      "image": "https://cdn4.telesco.pe/file/b9KUzYLo7RZaFnM88oP35fN0voXeILzWk_ART24UOD3gPmF_R0rngH6a2pxhT5ZQCzXXYBBKcxg2q3yPghUCydZAm1KfoSOCrl84dgzOL_Eyw8XdeYzefhwv49fPbmZj_xL0L3Tm3HORgNttzNVyYy_NSwsZ1s4JyHwdhZ7G71Cl-ApbP12kaA2w0UmX89RVEaLyP5qxNiOgySB05jJkU-pjnLLVBDElKJ-aoPNd3mpNYUx5Z01UcrzuH-aMPzpGtsT5pyCgFbgls384z8MwgyK6vYtk9lUvL9CKDd2bqify9jnao1A7Sa-dM5r6BWXC7otpwiJf81xg_meMJI5WCg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T11:45:07+00:00"
+    },
+    {
+      "id": "tg-188",
+      "name": "Epson EcoTank L3216 A4 All-in-One Ink Tank Printer",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B09L5WP1TH?tag=amzodealz-21",
+      "newPrice": 1,
+      "image": "https://cdn4.telesco.pe/file/Inibn5J_c5WCD83svJ_J-xAr41nWYS-k8OC5jjbz55A2C0YFDrzMAP4KF6FCoK3qRTT3RmuyKZSQ5m8CcuTvu6bxtVH9x6hLBsZpZ1vjlr85OMOhcfY0kp91lzfJSyMw6usUs4oGj0skQ9sbp0bucbeq5x5z_UT4jj_9puw-mgqn_cisSGWyV4snneqX5VwfQ2clVyOm8vm-A8_rZO8WAph6ze-dM6Z3GV_NlQ2Z1K0cIUt6zkJE3QiIIh4a6EPO0ROV9l55fdoHZNBnz2ganYhEPlXDADa76u2bg5Gg1O9qRf-ESMcbZ4OyNBMU4dY4G9i6BnstI6cfkqlsSeCaig.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T11:42:05+00:00"
+    },
+    {
+      "id": "tg-187",
+      "name": "Premium Chia Seeds 250gm",
+      "store": "Flipkart",
+      "url": "https://dl.flipkart.com/dl/product/p/itme?pid=EDSHZWHGGBJZ7FEY&lid=LSTEDSHZWHGGBJZ7FEY8OSCNY&pwsvid=PW1796987884111SBRUunXRh&affid=suubhamvg",
+      "newPrice": 176,
+      "image": "https://rukminim3.flixcart.com/image/300/300/xif0q/edible-seed/z/u/8/500-premium-natural-chia-seeds-high-fiber-superfood-for-daily-original-imahs56u4pzbferm.jpeg",
+      "color": "#2874F0",
+      "postedAt": "2026-12-11T11:18:22+00:00"
+    },
+    {
+      "id": "tg-186",
+      "name": "MILTON Shine 800 Stainless Steel Water Bottle, 680 ml water bottles, Single walled, Leak-Proof, Rust-free Steel Bottle, ",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B07JQWP48X?tag=amzodealz-21",
+      "newPrice": 161,
+      "image": "https://cdn4.telesco.pe/file/R__d7MrgzOToKPqbKOv6s4-cyS4wILT8rrtoYPxTl4nJY6rTcQU7A7wsAKjnNgctiaCOJPhjym3JseOLw7rpkGbjs8VyaBR_IdCDjXagiFz16neD6w3K-ZTOBpIUAeUT1Hw_GTdL983ePKIFvQlqNZ8AOxaFTphkwjPrd3GPDymd1qcMTcpRn0_LXY14ubmuZyqIihNycEqUZ8WamXU4b4AYmLJL1aVGbTnxiyGh5jMyOoUi_y0ovOELyaQwyQcDxkJ2kuplkwPJUUCr5Pj54Jd2QNzZA2fzAUkWVtOU6TTsreE46jsZagYDsF0acux495o0wo-NCq8GpoHeuwklvw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T10:57:14+00:00"
+    },
+    {
+      "id": "tg-185",
+      "name": "Timex Fria Round 30mm Dial Analog Women Watch",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B099Q27X8T?tag=amzodealz-21",
+      "newPrice": 2086,
+      "image": "https://cdn4.telesco.pe/file/BxbfPidlDw5_5bWb_7tiVVsl71cCe_dAVU3fP6kZgMrrt1wob3me6pU50HeEEYoF6-cjKbRWOd-TT69JIzr09F_t_2RLGhWaSiwAF1BNbGzsDX1rzVwN3jBnUuFu90hnZsrxR7xflPe3v7rx05LjzqO2smzYwSrBYaqFc21XKWM_6xybx7ncjJZLvPENvkFg61pZSnI7ECbq7y1gSgmdGRzH-JZZ9uEd_usFzNRAy52ECs2Gew4i3_RYqZwH1yrlYOSSmhweTCuTi85PSpY6emBhpmaNdrn6RxyLRQ-LEJHtOq4TlKW1a3eHwe2sJ2JacXeBAYbIOU6fcsoqYaixVg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-11T10:57:10+00:00"
+    },
+    {
       "id": "tg-182",
       "name": "Smart & Handsome Face Wash, 150g",
       "store": "Amazon",
@@ -230,226 +451,6 @@
       "image": "https://cdn4.telesco.pe/file/MPNuZNS2ZT3tjNtutK-vGN1YhBsxJDpKgBPILAqMdFJCeCbDH9LjZxA0N8dPh_iDcYPSGie9YWOhNbUPJAazJuidP6yiDHx3h87f1BEUN_TFXSyNhS0UVQ6-8FRNUaEnTqwRi4XZHEf2wo9aN4AWyrMnfGZELa61iSf6HapLXJmxkrbTVBfByrIlJwRhiUczhg_AG4znCZHCjI2Z2Wwmx8ppPjKy2vitvoQc4buR7MtyWgd8t4FkO0Tyiex_KkCf4f8JeYtPxehwm-ynu_WZwwkzl2TfWOeS1GP3LsPUniaedZMj2sS715U23ZqlSDAG1IchgnfB8Jt7f15TFXCrmQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-10T15:03:06+00:00"
-    },
-    {
-      "id": "tg-175",
-      "name": "Santoor Moisturizing Shower Gel 500ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B00G4UBBOY?tag=amzodealz-21",
-      "newPrice": 123,
-      "image": "https://cdn4.telesco.pe/file/FJd2ulDQ6MRoi4kcLyHYbLe776xV3mTuva7jQmBXFY9tH5lE_2TFkPx2dEqN3VHNqyxV67KoOkT-qUgSiax0dIscx9r8oVY2wNsjQA4-vrNELrLDtnsuqLYlWslAp3myHlpN2OeUVrgk-EQH60cAtI-ghG61nIPpi0_3tlDWGxPphYAPPRtboVsmgRlKUAR-4C2JzRRAfNo2ec7JMoIQBZnsjarQ-ioF2TeHiGhSBABKBiqV86Amn3yoUBMxAuPax7yMmKhhFaLgt8P16AIa4JNvSDppfFoh7v-ydlhwtwE5sXIboTVos0kdilIzoLqt7-wi87Iu3EktmYz8162o3Q.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T14:57:04+00:00"
-    },
-    {
-      "id": "tg-174",
-      "name": "Aquaguard Sure Delight RO+MC 1X Water Purifier",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CW62435R?tag=amzodealz-21",
-      "newPrice": 7499,
-      "image": "https://cdn4.telesco.pe/file/q3hAY9YKPw8dabx1958HY_bo3niVIXsfRUcpHYONWLwh_q0IJSSnYnh-85Q-Fq3w6W84ZyNaf3JMjwMnXPj934TiY7TxD7sOC_Tpbq2ksZmG1USbBjSCtlQOwj2j-h7A99KvmX5ZCCeNuh6O4W2w4DbNAc6KfCyxS6GnLiEJxTDBQNG0YiUy9Vh3fK6IdEmlu20ZswO9WAncUOiIjzF7l3N2-xrL2Kw3G_AUKOpN39HAfiF_6ufVRr2ntI2okGHpowtmicBDmz1tDDNJ4HvaNFvwwuv1RgWLW7MfOK9XzML-6GM1fi2L45faQ9b8Q3wyqcUH9ANmVXGlYwc662yXBA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T14:39:06+00:00"
-    },
-    {
-      "id": "tg-173",
-      "name": "Cetaphil Baby Mild Cleansing Bar for Newborns & Babies 3 x 100 gm | With Shea Butter, Avocado Oil & Olive Oil | Gentle, ",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0HG97GN9R?tag=amzodealz-21",
-      "newPrice": 428,
-      "image": "https://cdn4.telesco.pe/file/IKUqIZNU_lM_PLZcCCkMNyGx83aCmU5R5B3ZA0egLrI6gaLybxl9hKuhuzqzMgIrlPvfMD4CNXbpjOqKeqXrfSbPp0YQ79qHMXA-faF1Z75E8i8PS3JCEiZCkz65bvnqOFtsbTX2uQLFV2U3oqhHp0r_AS1LIMAfV4Lm_1bSnyQwljfR3DNECuifSQOsx8jiu76jkBBwAZ94LftVjrIdGsVjD9pZVFWwag1_dMewra0n42NFmPblgf9xX4QB1bL-q9rL6VcIXilNPLo3Q-5qljmN1AcxOId7Z95NXa2_KoKydOpQNUtCZRdoqaFSn4yJosGndygL5H7k95gVYkSvIQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T14:24:04+00:00"
-    },
-    {
-      "id": "tg-172",
-      "name": "Eureka Forbes 1200W Vacuum Cleaner",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0HH9TTRRG?tag=amzodealz-21",
-      "newPrice": 3199,
-      "image": "https://cdn4.telesco.pe/file/H1TejKAGOkyUGN34TYT7MkSCQTQdB4r7EIhPSweER1VeA9LygSfFcW_yPw46oA2j7zeKVaDi2oD1PWs1jFKLNjVNj3hHM69czshdtAgN6yFlavv8L78RizGkQb-hJL8hmqUpJwe53yBW3ZXJah9IQTld3uA_33F3i2rx8dlJfcLG2FCioFTvJeGT6eeZxKAwsjQxUbw1M5LYlWGzGI46sTpjKzZlsz0AQrcTDzDwZty-4-UWpnLxEPz2iQWkRGKOhXNna8AN_5kDCawXAEjKlpbw8GBw3SXmGOP6gYUofnUC1LevKdNOvleb0RILQQ3x8XJ1EMFQeuNSqpBT798LuQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T11:09:06+00:00"
-    },
-    {
-      "id": "tg-171",
-      "name": "Flat  Cashback On Min. Order of  On Fresh Order – Collect Offer",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/fmc/learn-more?tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T10:24:05+00:00"
-    },
-    {
-      "id": "tg-171-1",
-      "name": "Flat  Cashback On Min. Order of  On Fresh Order – Buy",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/alm/storefront?almBrandId=ctnow&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T10:24:05+00:00"
-    },
-    {
-      "id": "tg-170",
-      "name": "Smart & Handsome Face Wash, 150g",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0B4GYZ4FR?tag=amzodealz-21",
-      "newPrice": 117,
-      "image": "https://cdn4.telesco.pe/file/cVI5RQaWz9chf3zbRPKfkl0QG6sRPgE3DQG7-7oK6CsBEd0dOcUXc0vKoe5FtQbpkyImnUVytYs7d3nMa8VcCBVlP5ljYKAd02YBia25ErGUtaKcUtwZ-9z4Gn8Ef3GdFCsMQQKplK4RU-azRCpfl1rdTgufM3lS8T8n9cAMDqAgFQzPKlTMgnS8DaMOeX4b-fJAJuTdtHkWlAOKcsDxAYh6ym38ffvg3MiUa5FA59PQNkLlUHIkAyfTad0GUH_vqeJCdOAmjzyzP4q2Vxuob7qgF_oxgPl8CCQQ4IFDTXfbZgyT9hxbBTKhoPjm5J10nTTxAmkOqYzKA5XClHnkZg.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T09:30:06+00:00"
-    },
-    {
-      "id": "tg-169",
-      "name": "Buy 1 & Get 1 Free",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/promotion/psp/A1FX47DUGWZZ1E?redirectAsin=B0BXSWHNTH&redirectMerchantId=A15APWRK6P7LBV&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T08:30:04+00:00"
-    },
-    {
-      "id": "tg-168",
-      "name": "Upto 72% Off On Dove & Axe Beauty Products",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A1355016031%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A2665401031%2Cp_89%3AAXE%7CDove&s=popularity-rank&i=beauty&srs=1355016031&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T08:21:04+00:00"
-    },
-    {
-      "id": "tg-167",
-      "name": "Smartwatch USB Charging Cable, Compatible with Fire Boltt, boAt, Noise, Firebolt Smart Watch Charger, Smart Watch Charge",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0DM2SPHZ3?tag=amzodealz-21",
-      "newPrice": 31,
-      "image": "https://cdn4.telesco.pe/file/hpULb99liU6SMOHC1N0gYjXj9iDCGw3jXP7vfA_VG0oLoeOJ0ey9YFCiNKqpIc5QbANyJhH3lGEDC2CoX5TJdx8doJmv26OvI7ryESb8fmksP-bPLJFUEjcYHG1IACUCyBh-RYkKTp0G2x0wcXDxZyuWsxMw6p1noBs2C6uNhOkelivNwlj_OSESwSPQFMkFMYQzhcc2zIu6QgbYTRYhGJrrPVa_GWMoo3_9jU-Y-yIcE329vRT8ibSzrK1kcHy5s3II7L2xcjUM1aRHoLLlOjbJ8SAIfIPknLshehZccSi-s7vkVqTPMcxLHp8uiAPYk34au_SnZxsHr0_UlY1dmw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T06:42:04+00:00"
-    },
-    {
-      "id": "tg-167-1",
-      "name": "Smartwatch USB Charging Cable, Compatible with Fire Boltt, boAt, Noise, Firebolt Smart Watch Charger, Smart Watch Charge",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0FDL293MQ?tag=amzodealz-21",
-      "newPrice": 97,
-      "image": "https://cdn4.telesco.pe/file/hpULb99liU6SMOHC1N0gYjXj9iDCGw3jXP7vfA_VG0oLoeOJ0ey9YFCiNKqpIc5QbANyJhH3lGEDC2CoX5TJdx8doJmv26OvI7ryESb8fmksP-bPLJFUEjcYHG1IACUCyBh-RYkKTp0G2x0wcXDxZyuWsxMw6p1noBs2C6uNhOkelivNwlj_OSESwSPQFMkFMYQzhcc2zIu6QgbYTRYhGJrrPVa_GWMoo3_9jU-Y-yIcE329vRT8ibSzrK1kcHy5s3II7L2xcjUM1aRHoLLlOjbJ8SAIfIPknLshehZccSi-s7vkVqTPMcxLHp8uiAPYk34au_SnZxsHr0_UlY1dmw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T06:42:04+00:00"
-    },
-    {
-      "id": "tg-166",
-      "name": "Razer Kiyo Streaming Webcam: 1080p",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B076QK6489?tag=amzodealz-21",
-      "newPrice": 1776,
-      "image": "https://cdn4.telesco.pe/file/qHqvFyN6AR3qSHF55qcthYjQ4KSMBd_rGBmW6uDOsEaP-t2XaYaLp4ycV8em9vyXlaIY7kdE_mh3gQabOU9H8B1P9hp02vLJmU_MRQbJga240HsGKTVQ-6fzCIdrHzupdaiQjBSfv1l2A7x0IXhLR-p35ycM_Hzhk0Ld3IbXszSXK0TjPfbR3gzRhLd_b6rXLtmFH5kF6i70Z_x8RUNQCYfkFJE8EVAtZwvYWmkfCDGBzsRZfxQmpyrFvdf_ySNyKFzlRhSltuhAKp3Aov3PpLOOF9ZPnoIubseVEy-3eYPRamFH1HaeaXGJ2sBfA4HTvnAj_1E28Pq2lbZpHyLEMg.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T06:36:03+00:00"
-    },
-    {
-      "id": "tg-165",
-      "name": "Giggles & Wiggles Kids Wooden Angle Geometric Blocks Stacker Shape Sorter | 5 Column Puzzle Stacking Set | Montessori Ed",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0H1R92B7W?tag=amzodealz-21",
-      "newPrice": 100,
-      "image": "https://cdn4.telesco.pe/file/hMQ6Rj33h-sWjxPzDko-AmV9x3mPR1x7uw0nGyGXLhHqhoVxyqZyfuIdfuTjo0Jw_hK52FrqKp1pxdYR9hiNi4TauyEfcGj3bhPeuf1ykjtbxofTRI4L3g7gC6m-1YLdWsV4PXZJr2dbS955qXgY57lj2RY9LosgzJULrxExq_Pgt9o3WnSsl9uI4j573CnN_7Wij5hI5JsMyn3XuftKKFwwfChWL8QalB00uPUaGAXyUbwnWqEUtppWDdgX4fy_RElHgGfo8d5L3W57vDQtTM1X2Zbnea1YNFUeZy7ZHSZ7gxk1gYT5YOofl3HzE-AXGsWCvLADXO7UhbmAzCBsfw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T06:27:04+00:00"
-    },
-    {
-      "id": "tg-164",
-      "name": "BoroPlus Soft Daily UV Light Moisturising Cream SPF 30 PA+++ with Ginger Lily, 3-in-1 Protection, 200ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0DJLN7MV9?tag=amzodealz-21",
-      "newPrice": 181,
-      "image": "https://cdn4.telesco.pe/file/YPXSaduvoiFP_q_29jfFbqhkBiBgfhKrM98LCMUsPbrLhxQp4O0Ck8ausEY6-ExHvChdLZN77fZORg9Oy3qkH06VoDPF-jCKHWAYSk5yqWRanmr-eQGEvBAOLqcPtTrFmzlZ9nM2WsgihTUckGdelBxFi5wyCT1YNrIzffzOFw_u8OTxJ4ZsKXDLQOzkUrzUtwCwQSc_wQXTiyM71FTs4WIJ2lFJJJ6zsq8O9oYJY55S8Wk0sJmQphWnctUxYhR41uGhAj3KjLN1qcGF5Og02kBEe-eYgmorBZNYuX2n0XxKO9Nl1wgnrNTd5f-ululTVL-PayQTb7A6shtCg9SLSA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T05:42:04+00:00"
-    },
-    {
-      "id": "tg-163",
-      "name": "Gear Polyester 25 Cms Travel Bag(DUFUNO0000005_Blue)",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B097KDCRKZ?tag=amzodealz-21",
-      "newPrice": 299,
-      "image": "https://cdn4.telesco.pe/file/p-lbsHj7dwthB_b0xJDwlhmt5wF8mkUwyfcpZvPEeipEEhH5APdGX4IcBUT7hNWLlviz3v9-j8Ep-CoOZ0y1oPEIsgL7k4_yAanyAT_tzJrK06ODkzfv0yGNXkoDiXSmb7gTCLrfplVxHuA3QzmqSy9Fwnmsrc35piYUhFQMsXZFOObRySBXWhpt9k8fiJRASCnY6YuLFWKC1QQtOCqDHygxWf-Y7XsDEjcUCjAbh4sd1y4JTB7NZW4juMJzYOWVgK94dRmjbAbuALPKx46dTEcf06hjmJ0g4K4ANEUwYH9qwEF2xOyGcusULAET1pUbpkc0TSBzlC6O1G-g0BcPGw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T05:03:04+00:00"
-    },
-    {
-      "id": "tg-163-1",
-      "name": "Gear Polyester 25 Cms Travel Bag(DUFUNO0000005_Blue)",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0BZWLHTJF?tag=amzodealz-21",
-      "newPrice": 399,
-      "image": "https://cdn4.telesco.pe/file/p-lbsHj7dwthB_b0xJDwlhmt5wF8mkUwyfcpZvPEeipEEhH5APdGX4IcBUT7hNWLlviz3v9-j8Ep-CoOZ0y1oPEIsgL7k4_yAanyAT_tzJrK06ODkzfv0yGNXkoDiXSmb7gTCLrfplVxHuA3QzmqSy9Fwnmsrc35piYUhFQMsXZFOObRySBXWhpt9k8fiJRASCnY6YuLFWKC1QQtOCqDHygxWf-Y7XsDEjcUCjAbh4sd1y4JTB7NZW4juMJzYOWVgK94dRmjbAbuALPKx46dTEcf06hjmJ0g4K4ANEUwYH9qwEF2xOyGcusULAET1pUbpkc0TSBzlC6O1G-g0BcPGw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T05:03:04+00:00"
-    },
-    {
-      "id": "tg-162",
-      "name": "Parachute Anti Dandruff Shampoo 650ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0GQVC8MPD?tag=amzodealz-21",
-      "newPrice": 193,
-      "image": "https://cdn4.telesco.pe/file/bfrH5u-5_r6wNDKndbc-q-mu8EMz1ZBbfg18X9NeNJkx2QKFtP2Il33PC2_WKHfkUDpoBui62K6zJccbBK6AYOx1dhl-eVOmdCdwOKE4zKC38VyMeywg4Y6Tqvx7Ei9NQYIDEg30QGXdVu4NaiyGUUitBgJk7mADJDdutK_6skMRlyo6nvFns1Gl6-GIZM4053U4mzM8k9v3U1aNIMMHGeeV1AWIFb5sXwjEB8CsJGwhHR65A1F-FF2l1UyctRcY0WjwyIDxXXeoQaVOK94iOZ2WwXSa1VPF4wYmjLAWwLpunSfD785guaADkYgq53jPqezQQwIxYGwvBeNxrNPBCQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-10T01:03:04+00:00"
-    },
-    {
-      "id": "tg-161",
-      "name": "Upto 84% Off On The Indian Garage Co. Men Clothing – Shirt",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?i=apparel&rh=n%3A1571271031%2Cn%3A1968024031%2Cn%3A1968093031%2Cp_4%3AThe+Indian+Garage+Co%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_89%3AThe+Indian+Garage+Co%2Cp_85%3A10440599031&s=price-asc-rank&ds=v1%3AW76Ag5iA4u3UjKaz0qGgqgiRVxrCuC%2BaF4L0w2I2yZM&btn_type=ss&btn_ref=srctok-0cdf2551438c79c4&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-09T18:45:12+00:00"
-    },
-    {
-      "id": "tg-161-1",
-      "name": "Upto 84% Off On The Indian Garage Co. Men Clothing – Trouser",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?i=apparel&rh=n%3A1571271031%2Cn%3A1968024031%2Cn%3A1968125031%2Cp_4%3AThe+Indian+Garage+Co%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_89%3AThe+Indian+Garage+Co%2Cp_85%3A10440599031&s=price-asc-rank&ds=v1%3ANAMGjzb3Qu0TRmPdQyAIL6ypYF2T65ODvaqJGpIT6Pk&btn_type=ss&btn_ref=srctok-6c8e5204bc9a1745&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-09T18:45:12+00:00"
-    },
-    {
-      "id": "tg-161-2",
-      "name": "Upto 84% Off On The Indian Garage Co. Men Clothing – Tshirts",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?i=apparel&rh=n%3A1571271031%2Cn%3A1968024031%2Cn%3A1968120031%2Cn%3A1968123031%2Cp_4%3AThe%2BIndian%2BGarage%2BCo%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_89%3AThe%2BIndian%2BGarage%2BCo%2Cp_85%3A10440599031&s=price-asc-rank&ds=v1%3Awp9IxQgCmhVAu8oa15N1WnAI7%2BzN47tmRhhZA4ZyfXE&btn_type=ss&btn_ref=srctok-3a3a88dcf6ec5914&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-09T18:45:12+00:00"
-    },
-    {
-      "id": "tg-161-3",
-      "name": "Upto 84% Off On The Indian Garage Co. Men Clothing – Jeans",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?i=apparel&rh=n%3A1571271031%2Cn%3A1968024031%2Cn%3A1968076031%2Cp_4%3AThe+Indian+Garage+Co%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_89%3AThe+Indian+Garage+Co%2Cp_36%3A51900-%2Cp_85%3A10440599031&s=price-asc-rank&ds=v1%3AgHcafiPHikqw5fPqv9lsYTTwoA18TgWG07jzALSOs2Y&btn_type=ss&btn_ref=srctok-7dcac90bb8809b47&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-09T18:45:12+00:00"
-    },
-    {
-      "id": "tg-161-4",
-      "name": "Upto 84% Off On The Indian Garage Co. Men Clothing – Jackets",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?i=apparel&rh=n%3A1571271031%2Cn%3A1968024031%2Cn%3A29945464031%2Cn%3A1968088031%2Cn%3A1968091031%2Cp_4%3AThe%2BIndian%2BGarage%2BCo%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_89%3AThe%2BIndian%2BGarage%2BCo%2Cp_85%3A10440599031&s=price-asc-rank&ds=v1%3AXIhupubRwHqMx46m%2BIaXpRXmCx%2F3%2FV%2BKSffwrz7ILYc&btn_type=ss&btn_ref=srctok-5b4363bbe9a89a03&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-09T18:45:12+00:00"
-    },
-    {
-      "id": "tg-161-5",
-      "name": "Upto 84% Off On The Indian Garage Co. Men Clothing – Winterwear",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?i=apparel&rh=n%3A1571271031%2Cn%3A1968024031%2Cn%3A29945464031%2Cp_4%3AThe+Indian+Garage+Co%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_89%3AThe+Indian+Garage+Co%2Cp_85%3A10440599031&s=price-asc-rank&ds=v1%3AI2ULmUsRIoFBgsnNSsxt46k1z4nWEZSYSs7d3p2Mj3s&btn_type=ss&btn_ref=srctok-1bbe8053dccd17d1&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-09T18:45:12+00:00"
     },
     {
       "id": "buds",
