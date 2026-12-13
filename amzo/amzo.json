@@ -162,12 +162,92 @@
   ],
   "deals": [
     {
+      "id": "tg-244",
+      "name": "Safari Omega Ultra 33 Litres Casual Backpack with Laptop Compartment and Rain Cover - Black",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B097JM3NX5?tag=amzodealz-21",
+      "newPrice": 547,
+      "image": "https://cdn4.telesco.pe/file/G4gDPbc2Jr9yleCHP4prlIZmo4MRGeflwVRNaF1CxW3oUbyyAke30-F1RIPAjWTHWx63zkLrUBfz1Dl2MzKn4BC47ajhdoivUN7dJfcSOKLYatKlDukDHPdnJKwDj6NQWtP6UURI5VeJHNEmMsVninkbGljPAe662IfRGT9VgNORv0Xe59IE7jWeCYQ_MK02E7_mZKI0tG0qdVh7d_Y-LwSSpx6ElAHEglUpgb3_W2EATg2iiJg3zzYI_sDQbxBjn1wKtvI5k5vcjnk3zgG0wIBZvX2l0RIlm6EvGFaQCGLlS0UWnrC6I7mEagZgGFb4PLHbFJn7JDo6jMCOH61uxA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T07:42:05+00:00"
+    },
+    {
+      "id": "tg-243",
+      "name": "Head & Shoulders Anti Dandruff Shampoo 1L",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0764M9QVV?tag=amzodealz-21",
+      "newPrice": 381,
+      "image": "https://cdn4.telesco.pe/file/qGR3kAMXv8dpjRa2VtqoRwFoM94n15qjbheWXbjnD3Lpyvl4-374PlH4xrg1XfczUNYJHOwe5zHKG5BJxs7vQbTRhKepHJrVLhrvO0JHsmLhCY9aXdnvZ_gRSIXh-d97F1eEcGe5LxzbM6z5Ik7PvaB6fz7oEyYQnffHI6KzNukEC718YHJ5YyrvAEuGkKBsHLuW102IrVhVdRKMeL6SfYF57-8UFbsXnxPt6e90-PGSchyJ1vBFJDwvGzXf14oJQ23bWspe-iUBdZ18rsxL7vwBoiZH62_Uf42n_WHXs2-qXaarldH4hTbdrZEID5xciet29DOPB3saWbU0R1u9Sw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T06:42:04+00:00"
+    },
+    {
+      "id": "tg-242",
+      "name": "Pureit 25 Litre Water Geyser",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HP9DQ7ST?tag=amzodealz-21",
+      "newPrice": 5993,
+      "image": "https://cdn4.telesco.pe/file/c3TpBKn7H_2LQ7Sb2QXc6wYuv9eV6pucUSyPTlYl8Pn5UoUeaXtgHSmw28pQ7I5s_T5XQ8sh1-EYgMp6P0v64NwVAY4iVki1zGSJEK4uVFdYFJCmi-ndLlmu8MP3fsABlvDNsGTEuBwKcFlDbAjtkKvRT1pfwFtwMfoc7xc-Fp7YBSGAW4poBnqAMtxAfRMZoMh2V5t1DzBHW0CSXJCsQKqMhvqOukOaDYhsWZDVshcAE7GLR30rbuo-oGXtrWPzTuoq9eHKj40FxFRJ5gddcc61IB7CIEWJfhQPxZZWbKpEpwGcDYwO_0IrTnH-U98LZwRm6vts0kuRn_tBPYgvnA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T06:21:04+00:00"
+    },
+    {
+      "id": "tg-241",
+      "name": "Pandhal Mattanchere Spice Matured Plum Cake, Rich Fruit Cake, 850g",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B09PBXKTS4?tag=amzodealz-21",
+      "newPrice": 148,
+      "image": "https://cdn4.telesco.pe/file/Jdyz-sHsr94gdHbifLwV8jh2PBXZX5WChp0bhANM7nypkOVMY2n5fx_jhh6VSNeaHSqJsvc5p7Vh4q2rDTC4guU7xVYBGtu5-JcWhhmWKlPSRjwSzFXTR8KvQcYmakQ47uCwJ6eifu1P9Nb2MC9f611cOPoHLFEuYAZ_yfGNIgKrPeqg2y3vCfJM7v2UtntMHESP7aACGsz9gS8Nz1sRJpbSLnHoWtMp5VsahBbPnYtumXn17Q43gqon5A85hTdqxBcvXlLLY10n2-08IH4BrpZwSFRPWcaJ1JjF_2lzQR9CAf1hyLh3V493jQZMgqcNpHprdhNtzyifJ6DtgcGJIA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T06:12:04+00:00"
+    },
+    {
+      "id": "tg-240",
+      "name": "MamyPoko Pants Baby Diapers (M), 87 Count",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0B8HJGLRH?tag=amzodealz-21",
+      "newPrice": 723,
+      "image": "https://cdn4.telesco.pe/file/m4f8rRP7uPiq2bMLTgCMIsx_UKtpxvS5s1RDDD5vyCdbg5pG2mqYFRJ3DNCsmFW4ONWkT6-IMUkaYW2OtBx49Svl4IBQBfkN24YW_jymITfECt59PhYJsrFeVTnz2z2XLWE8yPS3BVguS5s9nPhcaZz7k4Fxa8G7jvxxZxfIHPBy6hp_ogQJmBV545Ts4EQPPQnjpr2jDBWXItyw4MXd638AboJMX_pS0l_8fUuwP36pJaFc2XEbSKzzWKUh7Uc4TuYVSpvgsfGuGOthoR-QFwtcX6awplFUNE6IdDl41lFUZSlvzT8XaDUpawKgc7805eGWsE--1mYjn24LAWNFHg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T05:30:09+00:00"
+    },
+    {
+      "id": "tg-239",
+      "name": "Set Wet Ice Perfume For Men, 100 ml",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CM3FCQ2B?tag=amzodealz-21",
+      "newPrice": 148,
+      "image": "https://cdn4.telesco.pe/file/nXVl6o3QvH6qKed2vO5srL9sK2905H-P9oyghxW7wHpCz2siVy_Nw-O-gO_CMIF3iDwGQ5EPF6ExYThF3dN8XlrplG-VNXMe2MSixANMQF15Azif7CLTj3MbtXQMo3driOxgPIwB5-l2JmRfO_QyXRD8nAcUBGCfRsDYNTMhnYf3SglxlpZdTib2gpQeFtVmUFc3tf8iW5R-JugKThpfXDQj15SGfmS2lRfX3vMDvRvofNm1O5UHL8ulH86XOvhGhqt8i-Yp_PWPDatUU0vpTXYdbiOrgyUx-DooVAP8CaKecVeZBWQdl4hex9YJ6Bzf8NjP6kLtuT-sv2lj8oTejg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T05:30:04+00:00"
+    },
+    {
+      "id": "tg-238",
+      "name": "boAt Airdopes 300, Cinematic Spatial Audio, 50HRS Battery, 4Mic AI ENx, Fast Charge, App Support, Low Latency, IPX4, v5.",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0D3DK779N?tag=amzodealz-21",
+      "newPrice": 850,
+      "image": "https://cdn4.telesco.pe/file/XQPCIbD_RRzSlF4gIdOyRPo02nZfQDl0G4RTO1vSfZmzgFlQQy761qAfrAxuMZx5iRR6kTmWMixXv1Eq0IuYx9dmvgZMsuZn2OTnN5dtv3mQEBB2hp-q4VgUtj6DlVuUnYXVkU0204nMpOVCEELszgRCaR2RRKxIEDVpXeQUu7HmkAdHKRBfiytwZxEHykOyMCeuBJkSs2Jq2C6IQNt9puZtkXtPyQP0N4SaW73w3pazxhzmyJ7SHo38b2HC3cCroq-TInSMWD6Rjtc02n6UNVm6DB-3xCQR-iln8BzIe0bqNPOEfNJuxbEPTpa0uCDf9lvycqvvHq31kDfk7RD51w.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T05:24:04+00:00"
+    },
+    {
+      "id": "tg-237",
+      "name": "realme Buds Wireless 3 Bluetooth Neckband",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DVC6MP1D?tag=amzodealz-21",
+      "newPrice": 1099,
+      "image": "https://cdn4.telesco.pe/file/nU-7SqrzNDhfDYNvZn-nIl02z3VPRDQAtcve5Xg8jlSt6KghlPAy-tK4qvAImiaVg5SRiUDNVEIt-qFs2GmZVkRd7ldVSNJ2VgWsgAd-Vzuf4BK8E7kmdxqFyk6fCntAbA15STDL2cIdKwu0WSF4MTw6TB7XGVxWb_4chpo24xn8d0MVc-Jx5Bdvsack8M3QExzCMva7YZXfJ8xyX9IUBsONFFvnu9hVVRJ_QqXb3yUUxoh8aOUf7Ut0m8BS42UNAt0nwp8mwA28iDTTtCGRjw-t0MkuWn1C6visZSGHB5AXDtikS9PrcYp-7iwv3wIoHcmcmNRGMsp3CzI9AsEAuA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-13T03:06:04+00:00"
+    },
+    {
       "id": "tg-236",
       "name": "Boys Ethnic Kurta Dhoti Set Pure Cotton Jamdani Red & White",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HVQTT94G?tag=amzodealz-21",
       "newPrice": 5,
-      "image": "https://cdn4.telesco.pe/file/Pyfw4ucZtCHsldtZphZyrybe1dMHyI7NsZwXC-35ZIeq4GFzNbW-dhf_NsWIyxM8BEY4dFQkK0EoXxHNRkHOKjxPrZ8QP6Rf0bd09MeXr0Qjumnrp7VazMs7iECzIlt0NwjiUdBTUzwIH18f4nE4m4s1DeUnxOmPPCqsWrxDsWWmk5nmRVMtst6FaV9j9mX3UdoiU0d7b_iyoplkiFhUX_7WTo7ErnhAVefL0xLVetmuTEiCRmIoUq4tYAsTpZY1wd2KdseyPIlYnQcZZy1CK3Kt3g6B7ZNHWbfCMTcc5JZOTaKvtJXZbYPUe_FM-PkvSEwzxGLr0X2VsEkx6sTBMQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/RnvrBOrlAw9QXqRGqVh69paXjdifjuIt58NUeVBi8dawo4gKLqoqML1KSwyP_J7HQEiI7aY3GXocwsvUulzWR9tJTljWdcxfgLyo2vDIhSNZoleea0bkPaNwbwtPyD2s9LlbOI5Dr1QngjBrf9eQaJ1RNI9rEvaqk9blxIPbAhW-F0aEP8obUrtByWSsc5vyd7F-feNmI2CmmeF9IKONM8S0eWUr9M6JIaMGo3UTkg4DHzqHd0sAKDLOyp60688g0fMwnsb-VdUMUhbrLIc1s37E8ZiVN9KsX2HEyA_AVVrPQA5qj2MpJNz-fQLq2xlj1bJIk9EWMG04phFKnIONBw.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T18:48:04+00:00"
     },
@@ -177,7 +257,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0B4GYZ4FR?tag=amzodealz-21",
       "newPrice": 117,
-      "image": "https://cdn4.telesco.pe/file/rYREWg_vG3NIzlpnWRf_fS_Jmg96FUeyh3Odc3fNjBtIa_ZldDV1c7VUlFUUDE7DvkudR4gl3pZtpW7RSmccURdZI02TXuDZGQ3rg6IpG8qnWBsHT0oVVAOQ7Mll9EGRHVXnwiPUUqHv8ng6h2OtgK1p7aYPOWEBwWpgfPZocqzanRyo9Vmi1CknDe2eJXRDWRlfjNWgqc0lCJ3uELvK1LTd6SiczP1oJDxbpg_djyfCLC_YoFtFyCAfIkpw5Eq6jfE_PmSI-GZRYgpGHTMO4tRdMAFaY0WbUJKA08OXxAzbZvMwhm6LyEkTQ4fpVFbhIkhVZ7UJOdWtziUlWATmbw.jpg",
+      "image": "https://cdn4.telesco.pe/file/W2izJXYHdaZxlYcHWauZCTh7Dfdg85V3gTsylNwTOdWcwvPzr5SssL4SoBJb9aYuhw-Voj2o1OS6Fh0DEEfkx61G8xr1etF_vq4JmsTotB4wS0Ys4cDhIcXKKLHqX5RqoLh5-OC0tS5YPQCoWzP6WacJPiLqVEJ8oJ6WuDFOqXGUQX-O86QbifL5sDxAAfmEsc3_5dbY6-BNKxKN2ACOWRyI3BtcvocSoxb25cvmuAuFqSR4PNWqqcinULCpyXwjcQwa6vVIn3iAJ2PPWFWsq6tssi1rTrwZMF7Hot3wKlMjn9NGPA7qp5LUo2OwMXlo97HzE38r_WeoxpQwguGN_w.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T18:39:06+00:00"
     },
@@ -197,7 +277,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0BQHVDJX4?tag=amzodealz-21",
       "newPrice": 7890,
-      "image": "https://cdn4.telesco.pe/file/o6otS5p9s84kJWLw48ut_J3oo_TdMQzy3JsXHah6FY6swJCVghmMoql3mEjCDMdCSB9DxgM35o8u5m6WQx7HniJU8LzhAWEew8GjO8lpz7Cicfhg0EWT0F5pdZq8rIzuysbIJaUeN45-hhXpkfEUjezVWD-Mp1T769uvQaa_iLWWNCBMXzraBqRkYc8EKYLLZHNMqxVqGKeuGs1jOOifaPqvVXVbjCZEjSpOzSTADDgnUFoq39Ehzebk8Cp77XNULWY0ETkbnRLIrl0eK2JWeCxJYMYL75PiSgA-PyMwo5PVi8v1Aq0KB5HoZBiMJmxVfTVPzDEmyUe5A6PpSXah0Q.jpg",
+      "image": "https://cdn4.telesco.pe/file/gBJUU9gsLNDuJoNUdKMZZKuLxjB6ivHO5efCJORAI40n9nuiCdhsCzUoc8uf5NuH5isgMS9ChCPFwOS-bmGFpuffOVuvFvcxO36BSN7t6fXLti41UwMKOoZd2CS8QWwOfpqDvfCSP8Sr9t5QrMVUtuqzz8_f1bgmUTDEkV1Ztm2VgMNYasjxg6NmOLFd9Oa2u_mhNljMmEKMlp9PfOM5MOS-nVvq8-uFmSh5Qqmp6idBQlvRAacd1EyY2nfKYMYTshhKowQLbJcW4Z5JOopxTanluJMEYF79ZkdgTplFGVVm38EdnEPgQykMwTWpM15CEsAPZxBgDO-TUhWfnHj9HQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T18:36:04+00:00"
     },
@@ -217,7 +297,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0F8W8W4PT?tag=amzodealz-21",
       "newPrice": 140,
-      "image": "https://cdn4.telesco.pe/file/dAHRlHj8tAePl6EW457RPWPKHyez70O-wE4aftrao7ORzfSSVmFMikzARUhj-j_UxvCpWHtHo1ocKZdPxln4zfFSqQcCgvXnWjESqGn9yvXCM_qZgCHGvd4Y5tyYeFCFJkzUSTbcYi6Y5irTXt2P0NuomjCb11GK1gsdKNoFW8C4qK4JcDbhEUDCRYgyzEu5rFaAFBz2qPtvne_kawVh5CrQaIlyvYKwyksxDMTD9NaYPhQ-D1RtMddpIX-j5o_TtxyWp6fy6ZQ154WpvCb9c4rinIIeCGpML53bqiwYCCoS465pPsfTk6RmyynHEf2OH3J_CPkRj3N_NY1BkJAWbg.jpg",
+      "image": "https://cdn4.telesco.pe/file/HiMxKZMW0CLLQIL_uK5CYhKY2m6fCCT77ZFbnmZzWU69jDIogVldB2cU6-t6T_Fbj1inzrawFQcnKnu7k4pSBbTUcA9V9xFg_sZ5xBuNs0QPE179RO9-CbfiFEndul3irAlChuJVqRFXVlVbutF37TLhOO0fPJj4Agu7p09LGcfPKvpto1JEMwPRllHdHd7fHdA5p3Na6BS3uUjhtFCFmvn5Nw72fwXd3tkE8LsbWez6SBJZLJlotqLBb-3uEsZ-G6M0AVx4tW4IrB2hPEuvo8vWDMqcI-bBicnrnf7i0vWWUUIEYA7NGYltEGmT2J1gx_REc6OgnMQcULMkpUw_qQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T17:48:04+00:00"
     },
@@ -226,7 +306,7 @@
       "name": "Zexsazone Round Donut Pet Bed For Cats & Puppies",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0D8GSDQ1B?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/Cyuf7t18xNIZScANci-SNj9SQ4JrbZqymb_PqELDwzYyr77jf4ZYlCUC3Yz2ZHGm4XUs051FSvmnVRXSVcXAdMa19rcwwIv0oXO_LhZCJStkKknr992sCEBRWD1aoYon43xA6OlTRlQTgWN2wLl-LHTtTVt3Uw9rTLd71J_jT6PjOGQNzsqCm0oh_bAWGJ10NZWmcfWkwN8HcUV8zlKemoxtJS2f0PE4bnvYQGdm4H4eQUSVzeK0DTi6VN7K7Jz_d1OLNxQoMrS2HmBQkUNbnKwPD0dF4hCjzUvmKRDwYbeLhH0do1LeuaRgoFcxCqmOSLTVWD1kGRWXJ8e6mUegug.jpg",
+      "image": "https://cdn4.telesco.pe/file/gj3eM6HhOUgUjwASUuR5aYLeCu8_aXzNAkN5jonxaDYDT_BVXnzRfpAjJa6LxkSw1KrY67Bi_zjCYFPJvp778PaW4PGQEAhpSJEP0k8igi2YnThT0q4zptYfOh13riKCDrLHh9X3yqPzVbyD7pyhngFE2gkatIZDUFcVLb-MkBzdHNJRbE5lVm-6CEpENuNLwusQOCpdMtKFlfdUv6y_qhFJTf8cyx-GlYYUWshV-L1tDNqltephclj5rz0jADrgURq_lRhJJ0Ml2Z_CFPm8IvkybJ__G9jo_-tsAjkOcCD3HLftHIgxdFuVHqd5Nj7aeQqOmmaFVT0GxL4MhBPHkA.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T16:30:07+00:00"
     },
@@ -235,7 +315,7 @@
       "name": "Zexsazone Round Donut Pet Bed For Cats & Puppies",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0CF5PS18K?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/Cyuf7t18xNIZScANci-SNj9SQ4JrbZqymb_PqELDwzYyr77jf4ZYlCUC3Yz2ZHGm4XUs051FSvmnVRXSVcXAdMa19rcwwIv0oXO_LhZCJStkKknr992sCEBRWD1aoYon43xA6OlTRlQTgWN2wLl-LHTtTVt3Uw9rTLd71J_jT6PjOGQNzsqCm0oh_bAWGJ10NZWmcfWkwN8HcUV8zlKemoxtJS2f0PE4bnvYQGdm4H4eQUSVzeK0DTi6VN7K7Jz_d1OLNxQoMrS2HmBQkUNbnKwPD0dF4hCjzUvmKRDwYbeLhH0do1LeuaRgoFcxCqmOSLTVWD1kGRWXJ8e6mUegug.jpg",
+      "image": "https://cdn4.telesco.pe/file/gj3eM6HhOUgUjwASUuR5aYLeCu8_aXzNAkN5jonxaDYDT_BVXnzRfpAjJa6LxkSw1KrY67Bi_zjCYFPJvp778PaW4PGQEAhpSJEP0k8igi2YnThT0q4zptYfOh13riKCDrLHh9X3yqPzVbyD7pyhngFE2gkatIZDUFcVLb-MkBzdHNJRbE5lVm-6CEpENuNLwusQOCpdMtKFlfdUv6y_qhFJTf8cyx-GlYYUWshV-L1tDNqltephclj5rz0jADrgURq_lRhJJ0Ml2Z_CFPm8IvkybJ__G9jo_-tsAjkOcCD3HLftHIgxdFuVHqd5Nj7aeQqOmmaFVT0GxL4MhBPHkA.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T16:30:07+00:00"
     },
@@ -245,7 +325,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0CCDF3ZFH?tag=amzodealz-21",
       "newPrice": 57,
-      "image": "https://cdn4.telesco.pe/file/KJcmXgTOD_5LozG5BPi2yhCLRpKYOy_edyySnpLWGZ8MfMUwvEIqK126xQMxwn4uFxY8QSuEMjFu05asMFoHQW_D04A7OVyzphHsZLrcT3_qfkA3vENKSWZn4clnTX55NX_VSuK6LafoCZwBgnd2rXwEdqnkZWRM618n59ZrKfMpIyiEOJ-eTJwgvb98iXvFpmDqHDQvmdnzIyE_1iAruyrzoOi35Dtw_fecjzWGTn7RPAXfIiew4hKYIcImfJ06571uJA5IZP1IGGTLgsZqMNep1PDG7HPCqXibyp5g2mPqzMKcPc3Dw7_RQlNgqwOIkXUIrcZ5qlSmDyTorgnfiQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/u6hIzo2d3ieZqLdUw1iG4bPOw1fHq7tqWQ2OsLWiCS0Mrjqm-xUHjWhsrbnK-4OV9839D5yX-akQEzO4-WVxM585JnP6MOHAVYbxLctqPzx3yc55KnQWDiuBTNAV43gZJ2Bw_YbBzvVSbGPEN_mYJ1BZI_rcscuj796_INRlxulF1qGgopYgorZiqn-V3iWAlQPe2eGctmnmoZWjAwchELf32D10RdsFdBP7cMnQg_ynhBytstPGGFZZilKpX9A5N3ciIWUJ4WVGF5fQhV972QHTK8z7GzjmDX1Z2uibu0teh3RFqhe9a3QAmAirWaj6HlkXe0rKJa8KTuK6UsM1jQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T16:24:04+00:00"
     },
@@ -254,7 +334,7 @@
       "name": "Halonix LED Bulb – 199 (25W)",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0GXVBTFJP?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/XspFugAzNhxhWegYuCWD3zGafmmM6rnZqccNXWqIDFdrrzEo5lENttCs-D1WEdBNcGQOUtlgx1aQu3XcL12zWAQAm7t4mA1LM-bUlDNU8MOcWTOHsFOaSAF9eXEATs-BZeKsIdIJxZWAIYxixoCrBA1loAfxZgjKqBiPicrCkurBNkzDYtaVF10qjDzNbIIrpRLfYKSBOAU5qrlVECnuctAR7zUBJglXelrVQ4k7a-sFXwcrNZtLSAsYryOKTGSfmGklI0xVD5rrU2ejng7bq5iKBy08LzQ1m6qP8575RJB8V2yLozxc6A7lj04q_dDSZ2mbDZLoaIzMw-mKaLigQQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/YaTcY07j9E763fLV5ACEIUqhPOUsfQ-KIXW_ry1wDTrTjsFFEMipnragkdTOmGj0si0hA6NSObj7eUPSp7vLAiqH3cV_GwlQo3PDyEaFEiqcrRrUYrgEoB0M6CnBn0nWpoc80wdSDYKLx4JexSl4j4ik5AZhDVifDdUgux3MXfDt5a8iBzAGomyeh6GYugTQ4ff-CzhRV-2Thf87aa0P9qhWltVfR1PSzSXC5Q9Q4lhoez_9JKAMZw-oay69xEYAsKysxJZA-ZGR32eAHHPWg8nBxi01cy61ptFlUCc2lX9rOCTRGeb5CTnCpq6UlvVFodvPLmlkHt-bjoiixtAPZQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T16:15:06+00:00"
     },
@@ -263,7 +343,7 @@
       "name": "Halonix LED Bulb – 379 (45W)",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0GXVDYRV1?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/XspFugAzNhxhWegYuCWD3zGafmmM6rnZqccNXWqIDFdrrzEo5lENttCs-D1WEdBNcGQOUtlgx1aQu3XcL12zWAQAm7t4mA1LM-bUlDNU8MOcWTOHsFOaSAF9eXEATs-BZeKsIdIJxZWAIYxixoCrBA1loAfxZgjKqBiPicrCkurBNkzDYtaVF10qjDzNbIIrpRLfYKSBOAU5qrlVECnuctAR7zUBJglXelrVQ4k7a-sFXwcrNZtLSAsYryOKTGSfmGklI0xVD5rrU2ejng7bq5iKBy08LzQ1m6qP8575RJB8V2yLozxc6A7lj04q_dDSZ2mbDZLoaIzMw-mKaLigQQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/YaTcY07j9E763fLV5ACEIUqhPOUsfQ-KIXW_ry1wDTrTjsFFEMipnragkdTOmGj0si0hA6NSObj7eUPSp7vLAiqH3cV_GwlQo3PDyEaFEiqcrRrUYrgEoB0M6CnBn0nWpoc80wdSDYKLx4JexSl4j4ik5AZhDVifDdUgux3MXfDt5a8iBzAGomyeh6GYugTQ4ff-CzhRV-2Thf87aa0P9qhWltVfR1PSzSXC5Q9Q4lhoez_9JKAMZw-oay69xEYAsKysxJZA-ZGR32eAHHPWg8nBxi01cy61ptFlUCc2lX9rOCTRGeb5CTnCpq6UlvVFodvPLmlkHt-bjoiixtAPZQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T16:15:06+00:00"
     },
@@ -272,7 +352,7 @@
       "name": "Halonix LED Bulb",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HCLNM3J7?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/XspFugAzNhxhWegYuCWD3zGafmmM6rnZqccNXWqIDFdrrzEo5lENttCs-D1WEdBNcGQOUtlgx1aQu3XcL12zWAQAm7t4mA1LM-bUlDNU8MOcWTOHsFOaSAF9eXEATs-BZeKsIdIJxZWAIYxixoCrBA1loAfxZgjKqBiPicrCkurBNkzDYtaVF10qjDzNbIIrpRLfYKSBOAU5qrlVECnuctAR7zUBJglXelrVQ4k7a-sFXwcrNZtLSAsYryOKTGSfmGklI0xVD5rrU2ejng7bq5iKBy08LzQ1m6qP8575RJB8V2yLozxc6A7lj04q_dDSZ2mbDZLoaIzMw-mKaLigQQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/YaTcY07j9E763fLV5ACEIUqhPOUsfQ-KIXW_ry1wDTrTjsFFEMipnragkdTOmGj0si0hA6NSObj7eUPSp7vLAiqH3cV_GwlQo3PDyEaFEiqcrRrUYrgEoB0M6CnBn0nWpoc80wdSDYKLx4JexSl4j4ik5AZhDVifDdUgux3MXfDt5a8iBzAGomyeh6GYugTQ4ff-CzhRV-2Thf87aa0P9qhWltVfR1PSzSXC5Q9Q4lhoez_9JKAMZw-oay69xEYAsKysxJZA-ZGR32eAHHPWg8nBxi01cy61ptFlUCc2lX9rOCTRGeb5CTnCpq6UlvVFodvPLmlkHt-bjoiixtAPZQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T16:15:06+00:00"
     },
@@ -281,7 +361,7 @@
       "name": "Halonix LED Bulb",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0DPMLT73D?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/XspFugAzNhxhWegYuCWD3zGafmmM6rnZqccNXWqIDFdrrzEo5lENttCs-D1WEdBNcGQOUtlgx1aQu3XcL12zWAQAm7t4mA1LM-bUlDNU8MOcWTOHsFOaSAF9eXEATs-BZeKsIdIJxZWAIYxixoCrBA1loAfxZgjKqBiPicrCkurBNkzDYtaVF10qjDzNbIIrpRLfYKSBOAU5qrlVECnuctAR7zUBJglXelrVQ4k7a-sFXwcrNZtLSAsYryOKTGSfmGklI0xVD5rrU2ejng7bq5iKBy08LzQ1m6qP8575RJB8V2yLozxc6A7lj04q_dDSZ2mbDZLoaIzMw-mKaLigQQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/YaTcY07j9E763fLV5ACEIUqhPOUsfQ-KIXW_ry1wDTrTjsFFEMipnragkdTOmGj0si0hA6NSObj7eUPSp7vLAiqH3cV_GwlQo3PDyEaFEiqcrRrUYrgEoB0M6CnBn0nWpoc80wdSDYKLx4JexSl4j4ik5AZhDVifDdUgux3MXfDt5a8iBzAGomyeh6GYugTQ4ff-CzhRV-2Thf87aa0P9qhWltVfR1PSzSXC5Q9Q4lhoez_9JKAMZw-oay69xEYAsKysxJZA-ZGR32eAHHPWg8nBxi01cy61ptFlUCc2lX9rOCTRGeb5CTnCpq6UlvVFodvPLmlkHt-bjoiixtAPZQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T16:15:06+00:00"
     },
@@ -290,7 +370,7 @@
       "name": "Old Spice Wolfthorn Deodorant Stick For Men, 50ml",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0FHL1KLXR?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/U-3btezWU62-_bI1kg6PRb28gxRVEEWM1ylsLDHhOfwGn2nzrmbWI0kuHosq0T3NOw6CXmQ7JMUckXOllNp8L_Nl1IFyz0O697eSZrjD8F67KYLPhI1_D3SIlYueIqV9jdPApBdzMoIJvmIe4Jf9bVjhmCJaYlSKzPUmtPd-oH-WH8DSrIOhoQrHYhzlPYZN6NvvKmFT_uqCc_f-bsn696xCFbR3dP0f3f7D4WiHIZqyaytPufPoeizk9wq7FUBsP-fwpw8wAONxOlxs-jOEbeX4qzHxWjBqRHb_0DSigJbOMds7tJhjqID6YmOlC4DNOerrgLnQCo0IkjY6FYpnTg.jpg",
+      "image": "https://cdn4.telesco.pe/file/kycedaEE51cLT9KPwnNhdEmU0tqYwBPK4yY5LV79mCSQJipsFKQZwcACC_exYfAh3BKxBeubzTz9fhTzzms6XEtdsKJhmXMRyEkkzkTqOzu2uBXu_M4aj9pjfwYeuEZoj2PhRtI8pAIGX6ZTi-WNMHuHeRxYZHSaVHZYQ8N6ZabN2xbR5rVFObx3q7Sa_Iw-vWZMlK_XfaY9MCvrPbWfaLvAnE9d63kwSU7yMVkYlnB7hL7u5X3LnZ6Y9e0k0eya001R1iYwdKUE6J7PwGAu8gwL4gaM0LyCErHXKzgLgHDdaoHoKpZbmvTbI0r90LRIfLVLeJpLFas41LxvbkSbcg.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T15:30:06+00:00"
     },
@@ -299,7 +379,7 @@
       "name": "Old Spice Wolfthorn Deodorant Stick For Men, 50ml – More",
       "store": "Amazon",
       "url": "https://www.amazon.in/s?rh=p_78%3AB0HG7SMXMV%257CB0FHL41C36%257CB0DZ6T5YSP%257CB0FHL1KLXR&s=exact-aware-popularity-rank&tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/U-3btezWU62-_bI1kg6PRb28gxRVEEWM1ylsLDHhOfwGn2nzrmbWI0kuHosq0T3NOw6CXmQ7JMUckXOllNp8L_Nl1IFyz0O697eSZrjD8F67KYLPhI1_D3SIlYueIqV9jdPApBdzMoIJvmIe4Jf9bVjhmCJaYlSKzPUmtPd-oH-WH8DSrIOhoQrHYhzlPYZN6NvvKmFT_uqCc_f-bsn696xCFbR3dP0f3f7D4WiHIZqyaytPufPoeizk9wq7FUBsP-fwpw8wAONxOlxs-jOEbeX4qzHxWjBqRHb_0DSigJbOMds7tJhjqID6YmOlC4DNOerrgLnQCo0IkjY6FYpnTg.jpg",
+      "image": "https://cdn4.telesco.pe/file/kycedaEE51cLT9KPwnNhdEmU0tqYwBPK4yY5LV79mCSQJipsFKQZwcACC_exYfAh3BKxBeubzTz9fhTzzms6XEtdsKJhmXMRyEkkzkTqOzu2uBXu_M4aj9pjfwYeuEZoj2PhRtI8pAIGX6ZTi-WNMHuHeRxYZHSaVHZYQ8N6ZabN2xbR5rVFObx3q7Sa_Iw-vWZMlK_XfaY9MCvrPbWfaLvAnE9d63kwSU7yMVkYlnB7hL7u5X3LnZ6Y9e0k0eya001R1iYwdKUE6J7PwGAu8gwL4gaM0LyCErHXKzgLgHDdaoHoKpZbmvTbI0r90LRIfLVLeJpLFas41LxvbkSbcg.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T15:30:06+00:00"
     },
@@ -308,7 +388,7 @@
       "name": "Head & Shoulders Anti-Dandruff Shampoo, 250 ml",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HF4PN7DQ?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/WiH1CzMipTThCH7ZxupZZIONv-VzU4il8BAs4d1CDrd8Xspa7-IisBTEm1ctzoXrnx0gtm8IM6fywVVDKPzXO52y2e3Xw75JfchRE4fPQgZjDp7ijHoMwwzDbgscZUDI--PFSrc7tkrV7_4vBtZpbsET2AQevEptVhchwG3P0VKCJVJRFNj4me2fua8b-C6TIi532xnIojU1xyYH-H_RMQtm3Xo2MsQCywKJUdfPGG4GEtl3KZxxaCTZwtoa-NEllgbhC6epPJrZKaS_7hdNFbM8EzGayBS8LaGgpkFr3Z0-oVV_uvZuUqWVpLDK8TPyzzV-y0QmRZ3pANUDWs7x2A.jpg",
+      "image": "https://cdn4.telesco.pe/file/aGDeBQDgZVV1X5zsjN2-OsrNO_83eCv35e6Oiu6aTMl6HCCAnY8bo4q8i_soHsKcAoHxaDZho1OOQE1oIwT0MGb5NeoRqbDjPnQC0OirgLMb8oGDAs2o63ZzjgxC2_djSVOWnNcfgdUfppCL33iADrzix_rBZk8lHjmPx-ZH1cnKZP_avNTxLxgdU2At40W3S-OMMxcAdJvw4NLFiwSM8uuTCR9oN1vBUZrJNX-TXfNoRRy5XWIVDgd-qJpahS1GFsGQFo2sWpUmTbtEoVl97Xe3f0hNY_EN9l8a9ny96IkuMkeb857PznTenb-cq7KXSw-8uU_Ez9IQQCpX4HH8-Q.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T15:15:04+00:00"
     },
@@ -317,7 +397,7 @@
       "name": "Head & Shoulders Anti-Dandruff Shampoo, 250 ml – More",
       "store": "Amazon",
       "url": "https://www.amazon.in/s?rh=p_78%3AB0HF4LHKSF%257CB0HF4PN7DQ&s=exact-aware-popularity-rank&tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/WiH1CzMipTThCH7ZxupZZIONv-VzU4il8BAs4d1CDrd8Xspa7-IisBTEm1ctzoXrnx0gtm8IM6fywVVDKPzXO52y2e3Xw75JfchRE4fPQgZjDp7ijHoMwwzDbgscZUDI--PFSrc7tkrV7_4vBtZpbsET2AQevEptVhchwG3P0VKCJVJRFNj4me2fua8b-C6TIi532xnIojU1xyYH-H_RMQtm3Xo2MsQCywKJUdfPGG4GEtl3KZxxaCTZwtoa-NEllgbhC6epPJrZKaS_7hdNFbM8EzGayBS8LaGgpkFr3Z0-oVV_uvZuUqWVpLDK8TPyzzV-y0QmRZ3pANUDWs7x2A.jpg",
+      "image": "https://cdn4.telesco.pe/file/aGDeBQDgZVV1X5zsjN2-OsrNO_83eCv35e6Oiu6aTMl6HCCAnY8bo4q8i_soHsKcAoHxaDZho1OOQE1oIwT0MGb5NeoRqbDjPnQC0OirgLMb8oGDAs2o63ZzjgxC2_djSVOWnNcfgdUfppCL33iADrzix_rBZk8lHjmPx-ZH1cnKZP_avNTxLxgdU2At40W3S-OMMxcAdJvw4NLFiwSM8uuTCR9oN1vBUZrJNX-TXfNoRRy5XWIVDgd-qJpahS1GFsGQFo2sWpUmTbtEoVl97Xe3f0hNY_EN9l8a9ny96IkuMkeb857PznTenb-cq7KXSw-8uU_Ez9IQQCpX4HH8-Q.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T15:15:04+00:00"
     },
@@ -327,7 +407,7 @@
       "store": "Flipkart",
       "url": "https://dl.flipkart.com/dl/edley-allan-women-kurta-palazzo-set/p/itmcb71e283fae20?pid=ETHHSSR4HNWEA9M4&lid=LSTETHHSSR4HNWEA9M4CNDR5I&pwsvid=PW1797087783800Sb8P4gnRaBFHeVxM&affid=suubhamvg",
       "newPrice": 393,
-      "image": "https://rukminim2.flixcart.com/image/300/300/xif0q/kurta/l/y/t/3xl-pink007-edley-allan-original-imahtmhdeek9kzwz.jpeg",
+      "image": "https://rukminim3.flixcart.com/image/300/300/xif0q/kurta/l/y/t/3xl-pink007-edley-allan-original-imahtmhdeek9kzwz.jpeg",
       "color": "#2874F0",
       "postedAt": "2026-12-12T15:03:21+00:00"
     },
@@ -367,83 +447,6 @@
       "image": "https://cdn4.telesco.pe/file/TF1hKdAhI25oHJgNFNUXLClehrhG5NKMgtxr0tqgV3pqG7p79esJFKdXpQDbNaBDbCIY6I94wVJ0jHRI56kUUVc0ldl69Npz2wZLtJwFFEHXleb1JiQrXJat0A3MifweeKVFhOfqpMkni5Jt56gBKL2L_iFkkmaW-tjb2-sJVOj0_ryWxEvq8_vp09ZcbivSyK-hpuhOuNd0uE2O84FvrrwucF_Q0OQctxt87kNrGwnMOxcjsJw1pz536QTAFI2xD2ln3UqP_z3MBsrJjlgxQbztepBeScqTwU8fo97w9q0RXNR5hwNPvwihtH9b1CCHz8rvE9hv3nszotI0n7pNCA.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-12T14:30:06+00:00"
-    },
-    {
-      "id": "tg-222",
-      "name": "Apply Coupon On Parachute Beauty Products",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A1355016031%2Cp_89%3AParachute%2BAdvansed%2Cp_n_deal_type%3A210770212031%2Cp_6%3AA15APWRK6P7LBV&i=beauty&btn_type=ss&btn_ref=srctok-19eaf6965683b5db&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-12T14:18:05+00:00"
-    },
-    {
-      "id": "tg-221",
-      "name": "Floral Microfibre Bolster Pillow (Pack of 2)",
-      "store": "Flipkart",
-      "url": "https://dl.flipkart.com/dl/product/p/itme?pid=PLWHTHRY7YZXT2TJ&lid=LSTPLWHTHRY7YZXT2TJWRMP38&affid=suubhamvg",
-      "newPrice": 386,
-      "image": "https://rukminim3.flixcart.com/image/300/300/xif0q/pillow/m/g/t/5-microfibre-bolster-pack-of-2-abstract-premium-multicolor-2-original-imahthry5zvzq8px.jpeg",
-      "color": "#2874F0",
-      "postedAt": "2026-12-12T13:54:21+00:00"
-    },
-    {
-      "id": "tg-220",
-      "name": "NeoSapien Neo 1 AI Wearable Meeting Notetaker (Black)",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0GTDLVZPW?tag=amzodealz-21",
-      "newPrice": 13499,
-      "image": "https://cdn4.telesco.pe/file/rlmGqMT1JjhfO4ugc0MbYhCQ4_Gwe2xgLJjL_-uTj7IalnMLLTTld61ZaS6qo9rctAWXnUAdzuoi51lnrFiXP6NlIGi3ZChdeN0c27cWuV_x6g3X0rQf5onGnU49ncwDQX4dR42tMQGjrtbApF3EgtBRle5CggSk2-ogwMiiCdCFBrjKT7mKsqa0cGLEjisIjyr4N1d89-XszZxszltAY0fkq5hv1QtAJlNV030qzohpMLeuazUeaGcw9mHjjT7d-v996QD4fmdbzRurpK_jC8Y_0YY5k8sn0zUzWOdaaVdITM0OvraNrC7ku5vFkuJRTF4_d0SiW2klMrhzD8UVfQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-12T13:51:04+00:00"
-    },
-    {
-      "id": "tg-219",
-      "name": "Min. 2 Qnty | 59% Off : Dabur Gulabari Shower Gel, 250 ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CJLY8XS3?tag=amzodealz-21",
-      "newPrice": 89,
-      "image": "https://cdn4.telesco.pe/file/CvgT8TFh-lY8zJD8U98SrI-K99L3ZBXa9GCoKMo2W_6yGIKayEMAoQap7VlxRcAYXRE0JgS7IRHSod41IlB5C-Q4tc3p-9-HUmDN1yvwNcOugxBZtbM5Hsi4e-tNRJUxhTpFjo6xJr0RHhk_zxljBuh2PFIq4VFScd8MVsFuUNEU61fX5AngZpqo_9Td_GQG1eaDCCPxkObN476cPIS-uqndRHTEToTUnIq02EUfEHetk7mfsIxop_GLciIh08K1Zh1OZXRBdd-lO0sJOmdOrdH5YF4dqm7qP2a_FA0RXhsJGnbjpIqPkL-fcbINJONVM2aoGr-Jud2exrbgEZDUsQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-12T13:45:08+00:00"
-    },
-    {
-      "id": "tg-218",
-      "name": "EVEREADY 9W LED Bulb, Pack Of 10",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0743BLWWD?tag=amzodealz-21",
-      "newPrice": 370,
-      "image": "https://cdn4.telesco.pe/file/gRM-8G9BYSC8pQ4OElFK80fZad7KvEj5g9pHUbziQeo-D8GdTe8h9kiPQWCxoqkfqrTtjEavaos9eS91kVm2METVi6-PgO3aeOxkUEST2ndnlGraqMlvCTaMSIPWtNIbHmazLhaLWOidZBj9EUZF1QrOxOGLnsFluPJGkA6_ieetf6TkkhSzki83zvocVK0ZI1lrU_0lARaN1n2blEKmmtRru_fUDBSP72QoOh-eyM7znJJuflsuWnelAm1iqi9iVr12TOI6RH92JGkN7yx9JvcVuF4JHzShWwIxIJi_2BWoDDKKakhSmCqDZGZhdJfwTXDGan-dM7jNIM8SVinyAg.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-12T13:42:05+00:00"
-    },
-    {
-      "id": "tg-217",
-      "name": "Milton Marine Stainless Steel",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0FGXJQ9KF?tag=amzodealz-21",
-      "newPrice": 193,
-      "image": "https://cdn4.telesco.pe/file/kuescws8yocenQ0on1HgMymEAVMY7MbyzLoiYWicg0dhdDX02Y1YnbU4x1on2Y_DA8m9MCdgzwnsdAVi-8OQUz02yDvrlChEl4w2Sk2z4FDYJ1IW_0Ch4aoF3QpS2YKkBzAohqCr5wLsvEL0TFGlTd4TvqPXk_AZOa0oPawZscTbRrWNmOFXOVzJXzojSwuMOYMtI8X9OgVZAe4-USS4k0kFpZjOy7hhjznB0BCV4i-gupVZubl4pPgJt16A1wnCB-tjEpbFqpYFMYNMWYqQG--SwbJUcbe_tHVzIP_NnkTzjI69LXSq_uG9dy1IC8h1f28oKkXzqJX_2YW0RlU7MQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-12T13:39:03+00:00"
-    },
-    {
-      "id": "tg-204",
-      "name": "Lakme Buy 1 & Get 1 Free",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/promotion/psp/A1FX47DUGWZZ1E?redirectAsin=B0BXSWHNTH&redirectMerchantId=A15APWRK6P7LBV&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-11T19:00:04+00:00"
-    },
-    {
-      "id": "tg-203",
-      "name": "39 Buy Max Qty",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CMCW69WH?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/tYeijS1pTMYPOY-Cp8QINU9hsgcSst4p9qneYSyNl-DV_TD7OJUrwrAK5Gpqn2aM2eTuLcQj2XpVVIMSWozeb-Q3gwOcgnjR0e4IO38bsrCpxr1iO3ZWRu0LkZRYR0RVzzw-EVAfEYUz6B94lyB-bEeEdTE0Z8n2f1D39vnV415h758xsCb8XmJDHCzQYctpsNKya7BoFh04YJlFOrui2ePyg0QumWGtKnmPi8hplb2A9jIU7i6yoVmLC3PA3yKnG0jKntd9_3uu5pWpPN4KAcKRoKUBh0af_GiyZFrfAw5wdCH_TvNODYMXYsJfOFtmFwb127aCWcyw9JRuvlJsJw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-11T17:57:06+00:00"
     },
     {
       "id": "buds",
