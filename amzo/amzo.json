@@ -162,6 +162,207 @@
   ],
   "deals": [
     {
+      "id": "tg-471",
+      "name": "Afghani Anjeer 1Kg",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HW31149Q?tag=amzodealz-21",
+      "newPrice": 420,
+      "image": "https://cdn4.telesco.pe/file/skPgy-SaibVKaCaU4ufGr_j56bKsWJJ82GzlargvWcerEXOXjZcUtgvJQLJ6-zY2Nh95yZiRhxub1cApAV8XeDwGDLlB8ZEDL6bzuKA7yU2xQhwv3suCnzjGQ-OuDOY2IkSSoQ6i1ZvylyBPpFFWpfl99yaglnIRX_TlimYnCVhDauqUxDkwNVo_s6p1-M4j_germEtwJS5Be-sDsogWtuNAqnzyAhCKfoNeF63zu9safdWOjOY-oW514BMxRh5RstMTjTSAJRR7r9ZPGcd2l80kbjOQgHI-FLVXdqBCn_r0tNxhfYHIdUaWDbn20YtrDCm3eh6_c-NzpYVaJepvrQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T14:45:07+00:00"
+    },
+    {
+      "id": "tg-470",
+      "name": "Loot 1",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HD6J1X1Q?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/U-SdXPbb-FJE70FpK157NCu-0HDyFNHGvA01ZHqoKysXmWl2qA0kQMF3g6q_NQfZ89rxRvm3Pf4LcMxluIwcJBoOjJ45EbcC7V1iL_nMle_qBJ7x7i4rpjuEUQKq1Y20BJuluBNrEz8QAPGJjpXmwPgH3d86i3YW7i0qpjoFy5D-8Y_-tln3NofnzQU3EcRusSR5M5rdnDfVuygQ9HC-93jcjtXO3tAdu5SI7T5VGzJxPo7MLnG30GBuYmHCa2qf7x_6oalnhgVIjyvWfQmXGttB8FY-znEh8UBaajetaPLaOvRRaeCXYE4gUrj8qwY0UJREWs04gtWPlaN6eU9-fg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T14:15:04+00:00"
+    },
+    {
+      "id": "tg-469",
+      "name": "Lowest : Pumpkin & Sunflower Combo 400 x 2 (800g)",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HGQSCZ1C?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/LdcA8MZX3Ei5AlAVr8rYVeYiYNGqkED8ic-lQL5FzM02ojY5EWB9ZA3FRjBT-7Yy_QNi8JAKg7OM-mu6J9gd9cs29ngEjRQZhI4u1NbxEGReUgf_cq82cCcvhlGy-j3cTtYpO3L5l4f5Nl48kQXN8bioCo4AGCOmuOGzHvgs4k6kqne_ZHUg23R96fR861naqX1oI2TRAfnlwp0hRQvyEE5d-p6oG-0xZj80_1t4bdg5W10sa1KAELAcXx9_Y83fm1N331xlSgce1KW5hiMwI73bCKV-teianVp0A_XfthPjfCFWZyldri8vp20Q71125MHULWa2iiC9hXWg_0D0_Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T14:03:05+00:00"
+    },
+    {
+      "id": "tg-469-1",
+      "name": "Lowest : Pumpkin & Sunflower Combo 400 x 2 (800g) – Chia Seeds 1Kg",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HJBB5DK3?tag=amzodealz-21",
+      "newPrice": 399,
+      "image": "https://cdn4.telesco.pe/file/LdcA8MZX3Ei5AlAVr8rYVeYiYNGqkED8ic-lQL5FzM02ojY5EWB9ZA3FRjBT-7Yy_QNi8JAKg7OM-mu6J9gd9cs29ngEjRQZhI4u1NbxEGReUgf_cq82cCcvhlGy-j3cTtYpO3L5l4f5Nl48kQXN8bioCo4AGCOmuOGzHvgs4k6kqne_ZHUg23R96fR861naqX1oI2TRAfnlwp0hRQvyEE5d-p6oG-0xZj80_1t4bdg5W10sa1KAELAcXx9_Y83fm1N331xlSgce1KW5hiMwI73bCKV-teianVp0A_XfthPjfCFWZyldri8vp20Q71125MHULWa2iiC9hXWg_0D0_Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T14:03:05+00:00"
+    },
+    {
+      "id": "tg-468",
+      "name": "Upto 74% Off On Red Chief Shoes",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Red+Chief&rh=n%3A1983396031%2Cp_123%3A439253%2Cp_n_pct-off-with-tax%3A68-&i=shoes&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T13:54:05+00:00"
+    },
+    {
+      "id": "tg-467",
+      "name": "Upto 70% Off On Rexona Underarm Roll-Ons",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Rexona&rh=n%3A1355016031%2Cp_123%3A533051%2Cp_6%3AA15APWRK6P7LBV%2Cp_n_pct-off-with-tax%3A27060456031&s=price-asc-rank&i=beauty&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T13:51:03+00:00"
+    },
+    {
+      "id": "tg-466",
+      "name": "Solimo mobile Case Upto 95% Off",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/Mobile-Cases-Covers-Amazon-Brand-Solimo/s?rh=n%3A1389409031%2Cp_89%3AAmazon_Brand_-_Solimo%2Cp_6%3AAJ6SIZC8YQDZX%2Cp_36%3A-20000&s=price-asc-rank&i=electronics&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T12:45:04+00:00"
+    },
+    {
+      "id": "tg-465",
+      "name": "More",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0H7B3LW73?tag=amzodealz-21",
+      "newPrice": 247,
+      "image": "https://cdn4.telesco.pe/file/UwdGnU4BmeV0LBOXx4TTh1Sl5mKxBfbwz3m9GDYoxq2N7KsPmqM-wj2QVgl_Wg_iZAAubJg9AW0XmNbnxc1sn_Ul-IgHAEFJEcD0QARr2FXbPay32bOGJkOACRHxuOHScNEZUIJIy5WTM1UECk9Hc9qPhVFczBd_63nNCSwhHM34Qpd2VdoyqKb1C-gZDo2mL08QZ7dL77WF32VhwHFZOs4AxQ-BwgAYqu-Q1_xhiM_LDAOrgkzwjOucto1toCEGrV--SmXLmA5H_VgQSvh3ROnyUgixXBJ-GI-R201Ad7P4cbyKn9jpqHjuWN6Ok6eIDFkSx3ovAP8MRTZTu4CKvA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T12:00:06+00:00"
+    },
+    {
+      "id": "tg-465-1",
+      "name": "More",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?rh=n%3A13956517031%2Cp_6%3AAXOGFIT0PZZ7G%2Cp_4%3AATTRO%2Cp_n_pct-off-with-tax%3A70-&s=price-asc-rank&tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/UwdGnU4BmeV0LBOXx4TTh1Sl5mKxBfbwz3m9GDYoxq2N7KsPmqM-wj2QVgl_Wg_iZAAubJg9AW0XmNbnxc1sn_Ul-IgHAEFJEcD0QARr2FXbPay32bOGJkOACRHxuOHScNEZUIJIy5WTM1UECk9Hc9qPhVFczBd_63nNCSwhHM34Qpd2VdoyqKb1C-gZDo2mL08QZ7dL77WF32VhwHFZOs4AxQ-BwgAYqu-Q1_xhiM_LDAOrgkzwjOucto1toCEGrV--SmXLmA5H_VgQSvh3ROnyUgixXBJ-GI-R201Ad7P4cbyKn9jpqHjuWN6Ok6eIDFkSx3ovAP8MRTZTu4CKvA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T12:00:06+00:00"
+    },
+    {
+      "id": "tg-464",
+      "name": "Amazon deal",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/ax/claim?arb=e0ea8ef0-2b14-4ec2-9e07-b95157506b01&tag=amzodealz-21",
+      "newPrice": 60,
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T11:27:04+00:00"
+    },
+    {
+      "id": "tg-463",
+      "name": "Acer Aspire Lite,12th Gen, Intel Core i7 12650H, 16GB RAM, 512GB SSD, Full",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FCFZDSGX?tag=amzodealz-21",
+      "newPrice": 74940,
+      "image": "https://cdn4.telesco.pe/file/ZOShuzU9C9o693eMwj9wWXt9uQIXU7iuWt-znJVjyVvSYydpdcMoHLvAnlrtOuRBLwqlSLGoNp1pFSq_GnNMILYNybA3VdxvKudLNjqH2yaJtGCdpHC0OMwc8svUyLt28VUYfc_OE36iapSLONXfdYhnaHaqliW8m2mURP_tz2zlrzuh_UWV8zW3z2a-6y6erk35OopnqtHWGTfdznFopaNaXtRtH--y3Y10NtTe4NcgEW3_wN4_6YKNMCjr1Ngt7LfAJldutPWZnEP1oTnxBMmmS_PoBEXYh-OhogVi3O-iihpAYY8WM618kwxwM4sw9wSTfbE8H6T0UI6Yzu418A.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T11:03:07+00:00"
+    },
+    {
+      "id": "tg-462",
+      "name": "Frooti Mango Drink 600mlx6",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HB4PM1C1?tag=amzodealz-21",
+      "newPrice": 130,
+      "image": "https://cdn4.telesco.pe/file/QRLwsr6KIVSNqWGW9K6V05r69fEy6_cKEfkPosbcB55eEySx-eFxOjZwHMkLc5tPQ47gsM50dXzdEnKgAv9o-VmWKFUSqYkdJ7Yej4nPxDpN8zKBtI2ITzabAbpLBLJWG2CgD91InOUA0QKN_oYAW-3AbO1nZgOerM_P3EjTqwS6JAmz-0Hc2I7Dr0ZmE10S4c5R9YX2ykBzSZQzsX4-DL7h2aLW1vSCIcQzfcIa3q_L7tLN1AyBQ9I9QUzCtl5RdwBAkYnNS1G6IBBNPTRSg-IUucxnA4T15fAJb_FSYjNHIu6MiHkbG-UgogI7Wd_6loeV3CHknp9YHra_RVGMlw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T10:39:04+00:00"
+    },
+    {
+      "id": "tg-461",
+      "name": "Apply 20% Off Coupon",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FBLX5RFL?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/Ly047KLYf7fVccFgcFOfTBKLkGC9W1i2M093gVPUD0ygeCMcM7Lmh0-Efa2PtYkHSpMRlmw36WLn6ImrjBZ1V0R-kKIiu9cj7OBzszUJSmGZIXuK2o5aKVq7R1jAV1S2H59dKB8Dx53UTb3k1EojGxHR_a31rfu-9B6k-t5bIXGxMVk6bjE4Ikfdd9p5o9aHD0K8Buy97Gt52_SwZWS91d7iKeYJgNGYHUOSw9aJx76DIs4rSBRAzlba53daSWazrBUd5_eowJmYFUSt1opm0V3ZMElRy74gLmMIh1m3jTH93-fpmaJAkW9p5PVpFKO_3KqCKpJ6_D7geZsgmx-FwQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T08:57:08+00:00"
+    },
+    {
+      "id": "tg-460",
+      "name": "WROGN Men's Anti-slip Sliders | Lightweight EVA Sole | Foam Padded Comfort",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GV51TCSC?tag=amzodealz-21",
+      "newPrice": 326,
+      "image": "https://cdn4.telesco.pe/file/Y5JDncrLPQeyB7ICDxxorhzhPailCso44wBC8HkM4MABWMpBFhlZ8Z9pV2P_I_hxi6b2nSipUk1Uom4UvHG_71ZYaiVXm7vHzQiznnWhe3amoV8cWTzbCIwybIMqozOxGYP6bMM6ob_R4rk3HqehUDUoAcaH2Rlk-TY9ICOBEZ4sfuLFr9PfYJ4nf07pFs96ntv66lcV3SaH_4nNisWijms3BxFTJfonyPGFUytZpCSvdFjXarXMNs2K6pDKYkT1fTQywJ1T3Wliz5CdTxdCTG8ip-bAAUEpPCHOcA_rqxQQcvjttR6TY5FlTtdKmB50HR1QBOBbpodG4cMxe4gcqQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T08:57:04+00:00"
+    },
+    {
+      "id": "tg-459",
+      "name": "Upto 83% Off On Lee Cooper Watches",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Lee+Cooper&rh=n%3A15723937031%2Cp_n_pct-off-with-tax%3A74-%2Cp_6%3AA1JFLV2BUSJ5AK%2Cp_123%3A238724&s=price-asc-rank&i=watches&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T08:06:04+00:00"
+    },
+    {
+      "id": "tg-458",
+      "name": "Flat 70-80% Off On Jack & Jones Clothing",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Jack+%26+Jones&rh=n%3A1571271031%2Cp_123%3A339433%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A68-&s=relevancerank&i=apparel&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T07:42:06+00:00"
+    },
+    {
+      "id": "tg-457",
+      "name": "Solimo Glass Set Of 6",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0B74YZ3GF?tag=amzodealz-21",
+      "newPrice": 324,
+      "image": "https://cdn4.telesco.pe/file/TbhDExQhoRLY1s5CxU-t4jxSKQGsH-J7XszjiPfa-P6iK7dNO00pGLpbCA6uKQ-Bcuqzo1F8bk__mpJVe5PAsC-x4r1nmVbN3L05iz7bk8VXq8axQU3uMPWcMKkckEZiwfdsPhnAmgvfTbURvF1vk7vA435Q_ljkvl5ZA8vsnUvjPJrLeV9d91BHzWdU5gYa9qqNlS1UtCw_RUMpBI5jiXbVZyuidlMmYCQIFKe5XF7mddz6i3aCIwQTndI_Z-L8wQs_wQE3_TvbMCl5AHlKo84WRxc8IjPkHiSCp1vuDyhiATGDMf26ynvCgt5xq_UmpE3rZZcYX_r4iE5MOqVhpg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T07:39:04+00:00"
+    },
+    {
+      "id": "tg-456",
+      "name": "Amazon Brand – Solimo 24 cm Cast Iron Kadhai with Glass Lid | Pre-Seasoned | Induction & Gas Compatible | Stainless Stee",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DY4JXRP2?tag=amzodealz-21",
+      "newPrice": 1299,
+      "image": "https://cdn4.telesco.pe/file/Ik6rDmIqA8ngPO6tWqY3flvTVSqtOs_UOZv0QlDp7IMMAHS1OBKh4RWeRw2L86VEdvaHn2dqgHb-SrX2U9ZBTrMCMypp_zIj_6q_PdLuGR1KqnA1DCt9dx8OCfI4AipA06HIZHUa85O08GvCRreZHr_QN-4pguWybFS0DbkYlgKp4wNcKt5ggJJJkO8e_k-q8k9QFtHIgjBzCK5V9undbplh422sIFaLm98rrX4B8qbqrlGOwVQYdeGLJEYJO6EbCZDuIR60LBQ2-JSFvAEGX_VEFPZRV5NCaReXyTQcdj8gHkam1O3ZPyQrhee1sdqoMqWfB5CBG7fUa6RHKR_laQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T06:42:04+00:00"
+    },
+    {
+      "id": "tg-456-1",
+      "name": "Amazon Brand – Solimo 24 cm Cast Iron Kadhai with Glass Lid | Pre-Seasoned | Induction & Gas Compatible | Stainless Stee",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GTMJHP1T?tag=amzodealz-21",
+      "newPrice": 1289,
+      "image": "https://cdn4.telesco.pe/file/Ik6rDmIqA8ngPO6tWqY3flvTVSqtOs_UOZv0QlDp7IMMAHS1OBKh4RWeRw2L86VEdvaHn2dqgHb-SrX2U9ZBTrMCMypp_zIj_6q_PdLuGR1KqnA1DCt9dx8OCfI4AipA06HIZHUa85O08GvCRreZHr_QN-4pguWybFS0DbkYlgKp4wNcKt5ggJJJkO8e_k-q8k9QFtHIgjBzCK5V9undbplh422sIFaLm98rrX4B8qbqrlGOwVQYdeGLJEYJO6EbCZDuIR60LBQ2-JSFvAEGX_VEFPZRV5NCaReXyTQcdj8gHkam1O3ZPyQrhee1sdqoMqWfB5CBG7fUa6RHKR_laQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T06:42:04+00:00"
+    },
+    {
+      "id": "tg-455",
+      "name": "PHILIPS 2.8W LED Frosted Candle Bulb | Cool White 6500K | E27 Base | Energy Efficient Decorative LED Light | Long Life &",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GHP9R3C9?tag=amzodealz-21",
+      "newPrice": 323,
+      "image": "https://cdn4.telesco.pe/file/Revu-hbgxmYelEmbA4m3P1hMUXxWaC_5k8cVajNyPiC05EoYLFy1Wb94vEo80N8U7PQtSTvx8YMynNlagftf3Tu_cbaQIbQUxQ51I1ajHQeSzdwBAVXGKrnIKxqS_nHjsUYhYrh27Ls9T5AELZEvIizBALFW4p8gXqGPP8bO49-iMLE5Fq1a0LBltKeH-2dWYSOSprVn_jpEdcwXQNoZTv7rVOmC-D5kFnHunVe1j8EU-sN7CrtzzrKQjwZNDxw44INF_mfvet7axQtIPR6ZsyzhiCKntFHxD2jA9M7LuEfYSDGc0-f2VS4qCl7Hm6f27fN_zOzaHT8iSIbmvjIS_Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T06:30:04+00:00"
+    },
+    {
+      "id": "tg-454",
+      "name": "EDYELL C5 Motorcycle Helmet Bluetooth Headset",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0CXJBVSBZ?tag=amzodealz-21",
+      "newPrice": 999,
+      "image": "https://cdn4.telesco.pe/file/rtqmkSUI6RGhnG2H0rGLUMouknKvsJlv_3brv2-OD9u-NkrhxkNFilj-I2fHpBZ0KmPwYnrKQAZMaYn0p4EL6To_ssQzFtzO1meYKTZlD_gpEmochcHWH5SqYs7nWQ2CKS81UNbbCXKLGTEehQk2e_iiaDmtt6jdgH5Y5-YaPU5vkYFM4Z6IC0eDYQDhz9PnwSP8ViKlzrQz6ZTeyJMHYdij87y940Rza_zXNbRhnJZjxEZxLYKTgdPVuCdWg6jvGS7w_8dmI3cxxDDq0P1kcPhcuOA1beMOACk8bUOqWLMbaiqrwab8WCCNerP-0CAM_TdxQ_UGbKgHHjV6Ngx6VA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2026-12-21T06:18:05+00:00"
+    },
+    {
       "id": "tg-453",
       "name": "Amazon Pay Loot : Book King Movie Tickets For Free",
       "store": "Amazon",
@@ -176,7 +377,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B01303OKV8?tag=amzodealz-21",
       "newPrice": 275,
-      "image": "https://cdn4.telesco.pe/file/XWPSmIIPH039qKIGH5ON4aJ4A0cOt0s7cT1j2AvC9DDi9udtOrkQBXm5VSn1yhrxr-giauQ4oDJMv5mgkOsbB1k1b6AxyJlzGnrXn5kem9W81wNJDoasqTsbly0gF4_iEgrYFSeFh7wHZ44oV8HTsy1RkS57JzRiQnDNoc7i9yCy5YSFqOvqxkMpWH2R3O3d9p0-I-SOQFl5FgKOQuehF2rNVv_7LdzvQHlC7gMeCGJjKvyD0K5W9TfTU1ChYRzUVnohUKv7t5kYWxl9Nqw3pjyihsfv8WY1rixCE1cROPpMdP1ZO71q7J8lus_PUW-NXyyt0xppiYfFDNjxpvqBnw.jpg",
+      "image": "https://cdn4.telesco.pe/file/q0oWfytK0UlTf_8QLxXt7m4BHqFo_cv2y5T-eEpWPDSUrR1h0fhxE6MLCaxXfE7z6XX7LPRHm1H2dkTNVbeEs3jOxnIXnajB9BBjwIyxQjbkSCmNllxzUPfX52uqStQ8t0kaU9Ezi2aX-GJZoARCBvHUP-0cidLOx541sADJuC2p52OODpbaVq6NqNh8GvAHfR2ZQeeYRn1s-MXc0Ta6tLgWWt_pmYdDZ0Ecjo7rX9_5y8jZd4NjoGipTTeamEHNBjr7nxpy642eB1Yp0vRqfkN2FgSc7iidytHff4Pv_5_N2lnatApG3smyhb1zXDinDjaeGjlsnwBknVI4LJq2vA.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-21T05:51:04+00:00"
     },
@@ -248,214 +449,6 @@
       "image": "https://cdn4.telesco.pe/file/cLem0SuhXRt8qLtSGrCGvxLmhrQImeTo4aM2jT8SpUZY3gnYXk7Pv2-GDVaMnSZuYP-I5HgqVsxAD3rqNb4Ss-gfG-5dYSKT1_sJPLeJa5-SMqFse62N7maFzKhI8hIj_139lNJQy4jARb4rqh02iNLvuVqr6oz2bCpCtxW6qbCgKfSOToEwhSBKk5IbaBQkxri-5xUKRukMaSYSkt2cZwyxXXRfyNdOaDHvQRh0xpDMGezWKNcnGqEW3zQi-qyFK_bKfHgB-e3E141hYK2mIaIsJlGtI8tgKp3XY_c5NhLdseegaEMDupVq8Dg2VdQHrw1TVbgi7peZsbHWd6dlzA.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-21T03:48:04+00:00"
-    },
-    {
-      "id": "tg-444",
-      "name": "Livon Keratin Shampoo 1L",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0HFKCYBQV?tag=amzodealz-21",
-      "newPrice": 299,
-      "image": "https://cdn4.telesco.pe/file/EdXRcjy5vjnIT221mT-1yKuDV4KNsKZHEjGYCEdWFd6Ymr60GO830A7upc1EowjToLsj5v4KXKxPArhWw1HSirWXfP0jolCkpPilT9h0F57zLex1FVO-XZ2WhbBwcgnGalbDoo54rOQujiM-7sP5PI88SFBhXkfxlZbL0wvH-tEgQS_7uwOm4VEFPCD5AhCO1imu7K2kvi8Y9q4uokrEYJBpago1ZWyss1FzeF1t2hQ7CkEHsS9nDVO6JONPzP7nRvvVh3AKKxcchoCI3w-JE5urLEJ8UdNJn91FjHklHIBPXpueotf6CtcgEkNL_h1XAumxBiznP_m-v_U9bBwLoQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-21T03:42:04+00:00"
-    },
-    {
-      "id": "tg-443",
-      "name": "Bajaj 10L Storage Water Heater",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CP7YG4JC?tag=amzodealz-21",
-      "newPrice": 6555,
-      "image": "https://cdn4.telesco.pe/file/Bl1pWCiXZMjuMokrT3hHCtP3_BuOV1TwwGwbmOWoMvPrsBJFtrIk_7Re5V1d_V4IqDcWdSbnTcS1MBPTYAY-wA1ZuiK36n_2hvicfp6CR0UW4dPaYl8mTUtNG5ys_MvLRweh0wRbGKPgX394murvemFJj4V2T8EeCLWyMpg686Qlaw7iy4bMbpqugsdFiOxnaFnJPlvRnx-1rcjodR3eXQzQk51RDURSTNhGJEiO79XAQ2x9ZHh__7o0UM9w2ob0KbkpVzOhxnaFjvXikf5r9lsIiH7lUgRR6gKJU3GiE24unp47yHqPh3Li8uNL50AQ1X8YzcnlbGNbuU14eDuaVQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-21T02:51:03+00:00"
-    },
-    {
-      "id": "tg-442",
-      "name": "Puma Men Running Shoe",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B09V8FWQNR?tag=amzodealz-21",
-      "newPrice": 1004,
-      "image": "https://cdn4.telesco.pe/file/fh9Je9y0Xce4f7hjSboAyR8rt2_T3NP3rBg2PNwyQMUYyFZZp-nUX8--buAULdOMYLIuuT7s4MUmNp3hsR1us8UedM0Ctf_JTly-RyhAO42YcQVqO08nAt9XCJs0vd2w72Ywmxidre-ju6k6fDaoUDTBv_SYC2j1mCKe0Ke-7FWlKFKeHIkMVUOTFhp04hrURw0boyN0DTvEclhiVmOmNF3bLW_d-zelSEEPSHQbVDUoQnahsOSsUCIoSf6BELZ7yK1qKTxwTzvnrqp23r27msQ9ydTmm8RcNtAbTHiYHpFFxnlGfgxHd0QQxSdkeaeg3Jf7F4aV2RwYtA5P8VQlJw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-21T02:33:04+00:00"
-    },
-    {
-      "id": "tg-441",
-      "name": "Crompton Platina Star Stylus Surface Panel 6W Square Cool Day Light | Pack of 8 | No False Ceiling Required, Outer Dimen",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CXPDQNBP?tag=amzodealz-21",
-      "newPrice": 1128,
-      "image": "https://cdn4.telesco.pe/file/azVCsnYI09OOZ2H7YkZfZYRtmF6Mtn12Fe75FiC8ElI2Dxf1CbOzhL3wFwXc5F2m-Gt2FNKJ05zM3J0H06-Tr2-Zol7MGwKNM01z1qDv0r6CiJrMQN2Yjw84UwMjIuac_SCESJPIk10PNCi8eCBs-Dl6Kxro6QoJdJOaJ2iZmBIex1pJoRBIfMotgXWtq5HOCFbOexYzmV3-nxbC2pZhEqgz7NtpKStYDXfmGd4eq58jxMpWPIYkuzZCtltNepGvTrxgOidaom1Z9qdujaorBqvPriDZfixwJOMNjIzuUNOK1IVES8Vv0frIoBFQoWVc3w3uqdNkJW3Qwk5_jOipOQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T18:54:03+00:00"
-    },
-    {
-      "id": "tg-440",
-      "name": "Amazon deal",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/ax/claim?arb=b5109902-8a62-4c9c-ba1d-d8f6df226ba2&tag=amzodealz-21",
-      "newPrice": 37,
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T17:42:08+00:00"
-    },
-    {
-      "id": "tg-439",
-      "name": "Crompton T Lamp 10W (Pack Of 4)",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0DPQMPBL4?tag=amzodealz-21",
-      "newPrice": 327,
-      "image": "https://cdn4.telesco.pe/file/vzFL4r3lcJIv39cFohaTA6W0l5XlxUl8fDvR3HgzcolflsSvORL506clZ4b2P71tyAGdHXEr34HnfpmOxrEjnX5xgu_jvT7ec3hDGfuVRZvrcnOQ5ajVoPVtqwwtXm9DgxrbkMIxZgpICxtgs1XGqn7o5w8I5E55YFHCgpR0B-nFL_PfrlkuemHkGHVauMh7QY1PVFMkF89VyVWGNR8ANj_h93X-p2Ap1zbZb2FPt7r4-kMLWHva6OwRaBmmzvdLVG8Unu2KdjyyhzGIMq6nR4L1l3GDNopveaPlhwb-w9ZablFlky9kLF79DHZR0soF6IqeyM97oEna7DFYUS-wsQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T17:27:03+00:00"
-    },
-    {
-      "id": "tg-438",
-      "name": "GRAB 1699",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0HVSYYPSF?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/K_hRczrS3ITeTXXIGBhzqTF4t8YJw0xfC2MkGkbYGQUOUU6pD4wVXV7EmjA9VsLszmbyqfgLykhq43rO_Y0nNwqXoPvBsYQG2EmqHADItUxbB_lyyeIg9AaCxoOtEshICWLL808gw9rjDhogO8LTvG0w3xXCJNsis9ezey8FQVMLk5YZw41Np4mc-094JDy26pFCp4Kl9dv6WJkLRNjwHQ2SOSPA2-8EmO1o4dcamxc91Oo7sGbCb46KCpvpR52KVgdQ1rNIQG--VqyDw82jJboKM-FpJYsc7P_VbxlXEPeyipuwennEvV8qmcWY_PtfzBvq0vNXEoiiOB9DER3wXw.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T16:21:04+00:00"
-    },
-    {
-      "id": "tg-437",
-      "name": "Treeborn Face Cosrx Serum Suitable for All Skin Types 100ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0F2J6B1C1?tag=amzodealz-21",
-      "newPrice": 498,
-      "image": "https://cdn4.telesco.pe/file/hBhvn0TBQOG6DrRujYOCcu9kzJxbHpef2g6voCqj-8wmgkgGwRk82haKqz06Nn9hyBtdgNfymDmRf0aGeBCtrtSZf7ya1g4IaKJeo4c6kPWYI-pxJBQmIDXbrC7FZjaMJvqBcPjjHaFOlbthLMW9pnCikWrsQyoB-0vAKFP6spgLOh6LdCG3rxkLAwTz0gEtrXxRMgO0j8QRhln4qd8jzTxXpUw2x4wmEdWKNY4TpDmC9ekZCLWOvs_djDWwo97dI6g4q_aPWDBsrtkjqukzf_0x--p2NIWMGCsZRvii8c25c_29XVwBBdHu1kW5V-5YGOshScQjK4Z1vS6lYf1tCA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T15:30:07+00:00"
-    },
-    {
-      "id": "tg-436",
-      "name": "Beardo Whisky Smoke Lip Balm",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CKRJND48?tag=amzodealz-21",
-      "newPrice": 101,
-      "image": "https://cdn4.telesco.pe/file/ly5LGhLYaQklziSc3FZJ4NnQsG84TNXS9cnCL5Z7AY94m_qmRFfmz7PJEWpReaF_S4jFaLTams4kbGttS5iNtGB_-Msbu9xesrlu08UjIg_HN-8Eg8hnKXGSRYP6-Dvu3IbAPN5x1FvUu0yLfl2Lsvim4tG5TX7g5fnfJfi449wzo3_3LLIy5JQZnGwspY2LhGLtiGBpoVtuhAPUntdW3tfa98nnbtyPh0-_kY7HcRbXLEEZmV3xlMOPkBRBXZI_zCIVj7CUsdZD5-mZkkBGYdPTDPdZqlAz-Y7X4ZCUn3Ec-ne0QHx3CXAXl9bl5DAP-wXeNit9cnBzTErHlqyQYQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T15:03:08+00:00"
-    },
-    {
-      "id": "tg-435",
-      "name": "Saffola Masala Oats Classic Masala |1kg | Tasty, Anytime Snack | Ready in 3 mins | Millets Goodness- with Bajra & Jowar ",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B08MK7P8LC?tag=amzodealz-21",
-      "newPrice": 99,
-      "image": "https://cdn4.telesco.pe/file/biQ3mI29Oed93H5BVwRjrUqePifgPRFCzTxH1klKRLdXf_0VvT06S5INiAS2zFzIdRemdD-MF0N-7H-5tIxSOf1qJ0D3rnMB67RHcVUeDWxjsyPUBIvW7UqBqkzMBKgUQ_ApGVRt50qjOIXFSF__siGROSzilV72qz-DGYVyBUou4iM_5Y3XcRdOM_5z96ZWUQfF9YZSTZVTrjBu6UeNet3g--tgBR12BznhiIDW5_yIEnfJ67Ckd9kMszWhiheoDr9433vO0z5A6ZCYkry6OS29OIbqJgYG9vd-G0IddAiM3W_7wyZGMciHMoeARVqHQn16SaXFH2UZVd1Gp3E2Ew.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T15:03:03+00:00"
-    },
-    {
-      "id": "tg-434",
-      "name": "Upside Down Driving RC Car",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0FYWQ2152?tag=amzodealz-21",
-      "newPrice": 899,
-      "oldPrice": 1580,
-      "image": "https://cdn4.telesco.pe/file/PIEhaB5Sp3ngUi3Mw_Pm4fa3tWRs__lSY78AF5aGBdvsM_5AH5U_F7-YjWsy0nR_IzqBv8OvzXoPWq2Sx7Bazfv7ipVJxK4-ilZPv-3Gj1lXhIvVACL6lpO86VFn764j2raYacDyaAA6Zmn8ChFk5v_uDaGPwBs3Iw2OQgzjjioReexgeLZoqyMylLo9VR_uUFBuTLUPc6sOIVfBEhzrcERLdxX5sl3qETQnT_Ep3yZyqGYn7RFY4m4GMoeDRFz4CJMD5fp49DT1cwsPPufUoSclw5zKQay1WqOlLJeRp-VPkis2fIrAqI7iFkdWNl_jgrRqDaVPq1_5m3G1XqBNCA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T14:51:07+00:00"
-    },
-    {
-      "id": "tg-433",
-      "name": "Bigmuscles Nutrition Clean Yeast Protein Isolate (1kg, Unflavoured)",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0H8S1K7XM?tag=amzodealz-21",
-      "newPrice": 1453,
-      "image": "https://cdn4.telesco.pe/file/DLwq-Agna0tMR3nAKylfDFPiIFIWeG3lIaEVbzTDSB7hDdt_7Z3h0SRXnWKuEhovNsJjcS8hZN0BE475GqGpEZv3-NNdHbeIj0QpsPm5DdMGmy-qKAa1jrHJA714XNVSVq67KoSMe74CbLPBbIzopcDhJXdJqxYjnnLTRbKitbfkOGxZunt1OaMpyi3AByJwpOwMHj_48qTCt8U_KHyT8pAuWfo5rg76uwVoNcBs6BbmRdteVRtydlAJA_Wob0EFtIb2k4FE2cJHgLswo5yLp-mml88Z1kR_tOWzKEFahYhdF7N2pP8MqcBrC1vFcuiFf9EmmhJXqRCY25CbH7YvqA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T13:57:06+00:00"
-    },
-    {
-      "id": "tg-432",
-      "name": "Aquaguard Sure Delight RO+MC 1X Water Purifier",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CW62435R?tag=amzodealz-21",
-      "newPrice": 6850,
-      "image": "https://cdn4.telesco.pe/file/aOUV3j7H6kvmIslTaH6Uz8a93-7RXYWYdaSlPGxXmQc6U256bes_H4pKuoRUrLCkQcH6hL0YImPa2Jg6R7SX10Eg9UHd99RWgNUs1tw5WmpScfvwKAPvz_T_ec3AwXbv9HetBvigZJe41na4jokw8D2hQS54uJCA_EjctW6qez8S9twFPr8RpfT7DHsRawb0oEc1eozZpY6fpmFjMAQdmaU1lIeOIsKLNqWGlSjy4oPmNb0eRk689EGf-574_2UZLTiYzb7jBnqUPvCcvsjMWou2Zm6fd-QqW8extcteSNCEQJUvQokW0h9z62xdtb8eay6bNZxD7pLpTu3OzZ-KTg.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T12:48:06+00:00"
-    },
-    {
-      "id": "tg-431",
-      "name": "Livpure Smart Ortho CURVX Memory Foam Orthopedic Mattress at 13,749 + Card Discount",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0B51Y8G55?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/sJohOsna8nhJyNHYTKypcc1ySu3mC7CaALhM8JNh6Vfgh7BCD7hvw_aaPJalF9-gEQXCUU8ILJZd1tkEYVVUaKNm6OkNtQ9OKn7pa3qOnqLp1TLyzcyO5a-sU-6lwXQhmXlS2WLMGo0k3B430O0JlgYhHcH3eNDINu4Im6qze2XGDker2MwcQP-3qmzbVMRGZI0A2VWzR6A6JeMDgx73sqR8cT5GpieXPPkMOhiRxD--BvT7FJbZCfiuCuNIFRDC0QD1l3WULONGQEPQLPBeOyOLylXJaU-tkPTgzTDN-X3nl_GpdqtMeo0MFb0IHLGNMYFrmTrhi_nwX0IUmCiK5g.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T12:30:05+00:00"
-    },
-    {
-      "id": "tg-430",
-      "name": "Loot",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B09N1Q77MP?tag=amzodealz-21",
-      "newPrice": 288,
-      "image": "https://cdn4.telesco.pe/file/t-Yq6tunEuTTSwR2fDRkvUPR8zFBObXjZaTxRe8cuNCD6O1lCRkN8JU1o2yll6qFfBGPlh0Bl7BRLiWfhzhCI-tnVdeFOiifFEoT3j-W5Ec5RrgRg2CubHj34Z4VQ7lBXMYyAmAbju_EPpinXJPJUUgmqoRS2ZK_XHpFfw1DcntX6Xi9llfhlCQBYKQ1t5l_0lMVkz0RS1pAXl0-pRlwkmAvQmIhpJbvcmQOD_1BFcs-h8pe757YHGNar06rOy88abCbH-cG869-YjlZ1Au5f-Q3rGA7jc3sfiktoh7LQ_E5d6e3SYz0_BGpJ5xqqZPjNtqRj-ZUt_ryXuFvyEFZ5w.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T11:51:04+00:00"
-    },
-    {
-      "id": "tg-429",
-      "name": "Sarkar (By Bhuvan Bam) Parfume Gift Set (20 ml x 4)",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0HH4V183P?tag=amzodealz-21",
-      "newPrice": 999,
-      "image": "https://cdn4.telesco.pe/file/PjdW6IJ8q3zhtUTWAPf8JsWWGgH9IspX-lEQwqDSM3BMRcov_2ZUoVszRwNMht8WJ5ZoJ3yvQ2rOAYcq1GDwPFEw9MU8gRG2vdArVjrCBZyG13FVuvX56zQFxocX_OHMyiPEoBef-uVCcCh0V6Pezm-Op-SPtFUxVn1tjcl9Bi2rHdbF7MpwlL9v45AxrEsAP8tjhLmZZXbgS09PdA74Vk1w3XTwFDZoMwwE5rGQHrWWpR1IDX01_J5yL-2WV0lAUhSw3XyTs4S2Y1cyd1TOB_3lYoNCSWNfSq_kqiidysEDlXvB1wgsLTm-Yn1lufF7rleWsic-8RWeKstBKEFrpQ.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T11:27:04+00:00"
-    },
-    {
-      "id": "tg-428",
-      "name": "Apply 34% Off Coupon",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0H1JMCXHF?tag=amzodealz-21",
-      "newPrice": 149,
-      "image": "https://cdn4.telesco.pe/file/k1mDEOaCHl2cgGDkRmJ3j3eGvhWOsJbvxk3UDeQBRtirhcRlKldrGSj50HNnEpDfTQtfZ3v20LnNDgso2uATVgZ69_RhJ94aZ6imYIeen8bSpjt6uAtNm_cg6I-Zn2NHVjWUH5FSDTUo82KURO_R6N4xm6CCsTT7XUJtb3L1nYld2B4gqW8Zsf0_0Jkk2_MUsPW-Zzg9GaX0eKSemL4sFW3kKRRrKY7BMCp9Rr-siHTcgk8hId2FA7XuTg2Dh1f-YFjiAR6LjHwxzUdER9Hd4S8L_T1DkLv_OSgbbyDE81caMbzLl77I2WuZy5NB-g-Qqw_1C7w-4X0SSgroasg4JA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T10:30:04+00:00"
-    },
-    {
-      "id": "tg-427",
-      "name": "More",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0FJGCML35?tag=amzodealz-21",
-      "newPrice": 78,
-      "image": "https://cdn4.telesco.pe/file/Wg9I0gMj7lpyDPIFy3lwWdoXsr5JRx64FvKyZyla3gdowb1KNZw-LpBK8j7fbTwSqFRs5WILhM_UtGEUKO7gZW4ihVdphzSqora9oGcgKaKD8W5lqxd80byXsAA2ZF_ZBRn4rS6PMotY3nmnuXtDtdn0EbaBWymTHFSVsKrVH-qIgQXg4xBohsW6h0fyd3fUfhpyPLyVgVGmkU6UcTeuBN77rlFZzrzHV2E5VFMehBPaaQPHIJzMv8FEvlZ666uRuiXvozUFwcvb-m93KOR3l-91734Hx__6OVSHH4CCtTSdtuU7-W7c9NG3kPTNj_2-ITW42xdrltjgh9iDO0sB7Q.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T10:18:04+00:00"
-    },
-    {
-      "id": "tg-427-1",
-      "name": "More",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A1355016031%2Cp_6%3AA15APWRK6P7LBV%2Cp_4%3AJust+Herbs%2Cp_n_pct-off-with-tax%3A75-&s=price-asc-rank&tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/Wg9I0gMj7lpyDPIFy3lwWdoXsr5JRx64FvKyZyla3gdowb1KNZw-LpBK8j7fbTwSqFRs5WILhM_UtGEUKO7gZW4ihVdphzSqora9oGcgKaKD8W5lqxd80byXsAA2ZF_ZBRn4rS6PMotY3nmnuXtDtdn0EbaBWymTHFSVsKrVH-qIgQXg4xBohsW6h0fyd3fUfhpyPLyVgVGmkU6UcTeuBN77rlFZzrzHV2E5VFMehBPaaQPHIJzMv8FEvlZ666uRuiXvozUFwcvb-m93KOR3l-91734Hx__6OVSHH4CCtTSdtuU7-W7c9NG3kPTNj_2-ITW42xdrltjgh9iDO0sB7Q.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T10:18:04+00:00"
-    },
-    {
-      "id": "tg-426",
-      "name": "Magnetic 16-Piece STEM Building Learning Kit",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0C1K89MR2?tag=amzodealz-21",
-      "newPrice": 499,
-      "image": "https://cdn4.telesco.pe/file/mhrKeabGMLo2Lbk2CvMwRNrdwWMN5PN3Lsx14aeLLDPz33VEFtuydah5d58DMBKl1Ywlkttfim5_MZf71d1Sv1K-oF89-6jpN8pe6EfK-fxwoNw5nZIT9faQutUVkKh6AwMghMvA8x6T91-nmvOCHUPIBsAzROWdbtwh2PiEUalUi6m-19k7oJELSnn-0d-odyh3FBLJwaHsRMz39TsCIMqWAWmF_OdxRn_KuuXdjE7iCG79rQ0HXUy-3qjukMECgrCLGblCFSPNW1xmVpo0wzHKtN8Y0fIrJsoFCpq9MlNL_6Hpr0YrNXixl6fj6LAmGnzkqohkHnLOWqxFXs4_qA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T10:00:07+00:00"
-    },
-    {
-      "id": "tg-425",
-      "name": "PHILIPS 9W Motion Sensor B22 LED Bulb | Motion Sensor Light for Home | Motion and Ambient Sensor LED Bulb | Crystal Whit",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B09T37S9Y5?tag=amzodealz-21",
-      "newPrice": 132,
-      "image": "https://cdn4.telesco.pe/file/kXXR3dJxa5VKtpqvP8DN6zppO1ZDTY6ijIunFJozCQwIYjeOrGj-xhN_fMtFbNrDby37nOeU7J5xJ5UJFUZ3rZjVym0LANN6B_Jscvi5C4KmHT3sAmBn9QCllnueOYCPhOYE89fhjYtN1sHaxkFllDD-jToMzkACDNed65QNwRz5DTv2t5-nGhQv0mRt_fG0a41oyZrS9Dzy1mIGyzlyz67pNGpXY_JkRyjPUmEhFd8kuvS2hSKFSPULCclpgyNCoRRKJenWPsKLTB6d1ItK-DqDVor9SBb1cRIpuWW6GSOrN1CTFQ-IYEmPTSOH76K7ASR3XAPDFBBI6lXQ9oeMwA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-20T09:57:03+00:00"
     },
     {
       "id": "buds",
