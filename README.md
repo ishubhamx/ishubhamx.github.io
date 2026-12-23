@@ -11,6 +11,7 @@ The GitHub Pages site for all apps, built by GitHub Pages' own Jekyll (no build 
 | App | Privacy policy |
 |---|---|
 | Arrow Maze | https://ishubhamx.github.io/privacy/arrow-maze/ |
+| Pixel Bloom | https://ishubhamx.github.io/privacy/pixel-bloom/ |
 | Hindu Panchangam | https://ishubhamx.github.io/privacy/hindu-panchangam/ |
 | ReplyBro | https://ishubhamx.github.io/privacy/replybro/ |
 | AI Scanner | https://ishubhamx.github.io/privacy/ai-scanner/ |
