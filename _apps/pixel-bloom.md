@@ -15,6 +15,10 @@ Google Play Games may sign you in automatically according to your Google setting
 
 Clearing local storage does not delete a cloud save. To remove both copies, clear the local save on your linked devices and then [delete Pixel Bloom's Play Games data](https://support.google.com/googleplay/answer/9130646). A device with an existing linked save could otherwise upload it again.
 
+## Daily reminders
+
+If you turn on **Daily reminder**, Android schedules a local notification for evenings when you haven't opened the game. Your device remembers the day you played or received a reminder to avoid sending another one that day. You can turn reminders off in Settings. They work without cloud saves or analytics.
+
 ## Advertising and privacy choices
 
 In versions with ads, we use Google AdMob to display ads, measure performance, prevent fraud and provide optional video rewards. Google may process your IP address, approximate location, device and app information, identifiers, diagnostics and ad interactions. Pixel Bloom records earned rewards and daily limits in your save.
@@ -25,7 +29,7 @@ Google's User Messaging Platform checks which privacy choices apply in your regi
 
 Both switches are **off by default**. You can change them independently in Settings, without changing your advertising choices.
 
-* **Share play analytics** enables Google Analytics for Firebase. To help us balance puzzles and rewards, the game reports level starts, wins, failures, continues, booster purchases and use, style selections and rewarded ad requests and rewards. Events can include the level number, item, amount and coin balance. Google may also process session activity, app instance identifiers, device information and approximate location derived from your IP address. When enabled, Firebase Remote Config uses installation and app information to fetch settings such as reward amounts, continue costs and ad intervals.
+* **Share play analytics** enables Google Analytics for Firebase. To help us balance puzzles and rewards, the game reports tutorial and challenge progress, level attempts, time spent playing, pauses, exits, results, continues, booster purchases and use, style selections and coin balances. It also reports return days, reminder opens, ad requests, impressions, clicks, failures, rewards and estimated ad revenue. The game keeps a local record of return days and unfinished attempts and clears those analytics records when you turn sharing off. Google may also process session activity, app instance identifiers, device information and approximate location derived from your IP address. When enabled, Firebase Remote Config uses installation and app information to fetch settings such as reward amounts, continue costs and ad intervals.
 * **Send crash reports** lets Firebase Crashlytics send diagnostic reports so we can investigate failures. Reports can include stack traces, installation identifiers, app version, device model, operating system and app state. Reports stored locally before you opt in may be sent when you enable reporting. Restart the game after switching it off for the change to take effect.
 
 ## Sharing, retention and your rights
