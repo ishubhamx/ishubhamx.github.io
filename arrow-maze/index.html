@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrow Maze · Puzzle Game by SSV Makers</title>
+<meta name="description" content="Tap arrows to clear the path and reveal the shape. Download Arrow Maze on Google Play or install the signed universal Android APK directly.">
+<meta name="theme-color" content="#f7f8fc">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ishubhamx.github.io/arrow-maze/">
+<meta property="og:title" content="Arrow Maze · Puzzle Game by SSV Makers">
+<meta property="og:description" content="Tap arrows to clear the path and reveal the shape. Download on Google Play or get the signed universal Android APK.">
+<meta property="og:image" content="https://ishubhamx.github.io/arrow-maze/feature.png">
+<link rel="icon" href="/icons/arrow-maze.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/arrow-maze.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f8fc;
+    --panel: #ffffff;
+    --panel-2: #f1f3f9;
+    --line: #e2e6f0;
+    --text: #0b1020;
+    --muted: #5d6579;
+    --accent: #5056e8;
+    --grad: linear-gradient(110deg, #3b82f6, #7c5cf6 60%, #a78bfa);
+    --night: linear-gradient(135deg, #111a33, #1e1546);
+    --gold: #f0c96b;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg) radial-gradient(#d9deea 1px, transparent 1.2px) 0 0 / 26px 26px;
+    color: var(--text);
+    font: 15px/1.6 "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(45vw 45vw at 0% 0%, rgba(96, 165, 250, 0.16), transparent 70%),
+                radial-gradient(40vw 40vw at 100% 30%, rgba(167, 139, 250, 0.16), transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  a { color: inherit; text-decoration: none; }
+  .mono { font-family: var(--mono); }
+  .wrap { width: min(1040px, calc(100% - 36px)); margin: 0 auto; position: relative; z-index: 1; }
+
+  .topbar {
+    position: sticky;
+    top: 14px;
+    z-index: 20;
+    margin: 14px auto 0;
+    width: fit-content;
+    max-width: calc(100% - 28px);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 7px 10px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px -12px rgba(30, 21, 70, 0.22);
+  }
+  .topbar a {
+    padding: 6px 11px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .topbar a:hover { color: var(--text); background: var(--panel-2); }
+  .live {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 11px;
+    border-radius: 999px;
+    background: var(--text);
+    color: #fff;
+    font: 700 11px/1 var(--mono);
+    letter-spacing: 0.06em;
+  }
+  .live i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+
+  .hero { padding: 48px 0 28px; }
+  .hero-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -40px rgba(30, 21, 70, 0.35);
+  }
+  .banner {
+    width: 100%;
+    aspect-ratio: 1024 / 500;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel-2);
+  }
+  .hero-body {
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 1.35fr 0.95fr;
+    gap: 28px;
+    align-items: start;
+  }
+  .app-head { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+  .app-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    background: #fff;
+    box-shadow: 0 10px 24px -14px rgba(30, 21, 70, 0.35);
+    flex-shrink: 0;
+  }
+  .badge {
+    display: inline-block;
+    font: 700 10px/1 var(--mono);
+    letter-spacing: 0.12em;
+    padding: 5px 8px;
+    border-radius: 6px;
+    background: var(--grad);
+    color: #fff;
+    margin-bottom: 6px;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+  }
+  .sub { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+  .lead { color: #3d4559; margin: 0 0 20px; font-size: 15.5px; }
+
+  .ctas { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .btn {
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 18px;
+    font: 700 12px/1 var(--mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border: 1px solid var(--line);
+    transition: transform .15s, filter .2s, border-color .2s;
+  }
+  .btn.solid {
+    background: var(--grad);
+    border-color: transparent;
+    color: #fff;
+    box-shadow: 0 12px 26px -14px rgba(80, 86, 232, 0.85);
+  }
+  .btn.solid:hover { filter: brightness(1.07); }
+  .btn.dark {
+    background: var(--text);
+    border-color: var(--text);
+    color: #fff;
+  }
+  .btn.dark:hover { opacity: 0.9; }
+  .btn:active { transform: translateY(1px); }
+  .note {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .meta-box {
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .kicker {
+    font: 700 10px/1 var(--mono);
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .spec {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 14px;
+    font-size: 13px;
+  }
+  .spec dt { color: var(--muted); font-family: var(--mono); font-size: 12px; }
+  .spec dd { margin: 0; font-weight: 600; word-break: break-all; }
+  .sha {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    font: 400 11px/1.45 var(--mono);
+    color: var(--muted);
+    word-break: break-all;
+  }
+  .sha b { color: var(--text); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 18px 0 40px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .card h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+  }
+  .card p, .card li { color: #3d4559; font-size: 14px; }
+  .card ol, .card ul { margin: 0; padding-left: 18px; }
+  .card li + li { margin-top: 6px; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 22px 0 44px;
+    color: var(--muted);
+    font: 500 12px/1.6 var(--mono);
+  }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a:hover { color: var(--text); }
+
+  @media (max-width: 780px) {
+    .hero-body, .grid { grid-template-columns: 1fr; }
+    .hero-body { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <span class="live"><i></i>ARROW MAZE · v1.0.5</span>
+  <a href="/">← All apps</a>
+  <a href="/privacy/arrow-maze/">Privacy</a>
+  <a href="/privacy/arrow-maze/terms/">Terms</a>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-card">
+      <img class="banner" src="/arrow-maze/feature.png" alt="Arrow Maze puzzle game banner" width="1024" height="500">
+      <div class="hero-body">
+        <div>
+          <div class="app-head">
+            <img class="app-icon" src="/icons/arrow-maze.png" alt="Arrow Maze icon" width="72" height="72">
+            <div>
+              <span class="badge">ANDROID PUZZLE GAME</span>
+              <h1>Arrow Maze</h1>
+              <p class="sub">by SSV Makers · <code>com.ssvmakers.arrowmaze</code></p>
+            </div>
+          </div>
+          <p class="lead">Tap arrows in the right order to slide them off the board and reveal hidden shapes. Every puzzle is 100% solvable, with thousands of picture levels and Twists chapters that introduce ice, bombs, mirrors, locks, portals and more.</p>
+          <div class="ctas">
+            <a class="btn solid" href="https://play.google.com/store/apps/details?id=com.ssvmakers.arrowmaze">Google Play &gt;</a>
+            <a class="btn dark" href="https://github.com/ishubhamx/ishubhamx.github.io/releases/download/arrow-maze-v1.0.5/arrow-maze-1.0.5-universal.apk">Direct APK (79.1 MB)</a>
+          </div>
+          <p class="note">Can't open the Google Play link on your device? Use the <strong>Direct APK</strong> button above — it is the same official release signed by SSV Makers.</p>
+        </div>
+
+        <aside class="meta-box" aria-label="APK details">
+          <div class="kicker">Release details</div>
+          <dl class="spec">
+            <dt>Version</dt><dd>1.0.5 (build 8)</dd>
+            <dt>Package</dt><dd>com.ssvmakers.arrowmaze</dd>
+            <dt>Android</dt><dd>7.0+ (API 24+)</dd>
+            <dt>ABIs</dt><dd>arm64-v8a · armeabi-v7a</dd>
+            <dt>Size</dt><dd>79.1 MB (82,899,425 bytes)</dd>
+            <dt>Signing</dt><dd>SSV Makers (CN=ishubhamx)</dd>
+          </dl>
+          <div class="sha"><b>SHA-256:</b><br>ff21ae95bad0b9c7feb02872d7583d56d5e8163170a79c257f45be81a6dc6e30</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid" aria-label="Install guide and highlights">
+    <div class="card">
+      <h2>How to install the Direct APK</h2>
+      <ol>
+        <li>Tap <strong>Direct APK (79.1 MB)</strong> above to download <code>arrow-maze-1.0.5-universal.apk</code> from GitHub Releases.</li>
+        <li>Open the downloaded file from your browser or Android Files app.</li>
+        <li>If prompted, enable <strong>Install unknown apps</strong> for your browser, then tap <strong>Install</strong>.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h2>What's inside</h2>
+      <ul>
+        <li><strong>Thousands of shapes:</strong> 42 curated puzzles, 2,500+ picture silhouettes, plus endless procedural shapes.</li>
+        <li><strong>Twists &amp; modes:</strong> Classic, Daily Shape, Zen, Blitz, and 12+ mechanic chapters.</li>
+        <li><strong>Offline-ready:</strong> Works offline with optional Google Play Games cloud saves.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ishubhamx · SSV Makers</span>
+    <span><a href="/">Home</a> · <a href="/privacy/arrow-maze/">Privacy Policy</a> · <a href="/privacy/arrow-maze/terms/">Terms of Service</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

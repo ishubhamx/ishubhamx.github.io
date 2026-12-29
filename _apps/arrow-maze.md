@@ -2,6 +2,8 @@
 layout: app
 title: Arrow Maze
 package: com.ssvmakers.arrowmaze
+play: https://play.google.com/store/apps/details?id=com.ssvmakers.arrowmaze
+pages: [terms]
 services: [admob, firebase_analytics, crashlytics, playgames]
 on_device: Your game progress and settings (levels, stars, coins, boosters, streaks, theme and sound preferences)
 reset: Settings > Reset Progress
