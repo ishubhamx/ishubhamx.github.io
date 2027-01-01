@@ -162,12 +162,81 @@
   ],
   "deals": [
     {
+      "id": "tg-873",
+      "name": "Treo By Milton Dinner Set Of 33",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GXFN2RP9?tag=amzodealz-21",
+      "newPrice": 1300,
+      "image": "https://cdn4.telesco.pe/file/SZvLnIU3hT2bbMrvG3DJbmCGv8KKnYv0L4YYZiq-amyR4RFB0Cbn3gdJ279VlLLe9ae1m1DexXLB23JM_0p01MswwINdFYQQFuNPcTgZe4bCRmlwIYwM3YBPyOJ00ORfue1zwhRcMoDXM6blwimcik93N4mlDSYE-SVxnePectOhBib1orwxydCKgB06JRTI1p1fXJNE1kpik0c30GPODoMzc5imWOcZ_jjAp2txSGbY93dJM9uRF8SsMQKChoV9pwXUNgrvweltariCu9wE9ndrKhdo7HEE6MnwvQR5SQ2M5wVW8JEKlZLX4XAyBLQKxZUx39hxmhS_2m-c__EU9g.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-01T05:18:03+00:00"
+    },
+    {
+      "id": "tg-872",
+      "name": "Orient Electric Orbis Rechargeable Personal Fan",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GQZNWYYY?tag=amzodealz-21",
+      "newPrice": 732,
+      "image": "https://cdn4.telesco.pe/file/T8qif1BAHOF69pVBLk4Hsn-lz0gZdaSVawBASEZRdBtljy--hMey3NLf8plcRA4Hs636KUsxjVBa1mhzObhsOwQAe-nyTMS1pCs2hUgQUKnPfNP0KW7HpYtfNzBdYBX09mXBjR109rASrgzBTwhXv_nwW8H_MjPF8--1j2HKSUfafWRug-4iQwXsZXhNoykLJNk3tAg0nh0dyz6GYn5P9iMSZ5B4u9MvIx-6HrtctRnOnmHmbnMODrCW2I75hUh3HqV0zhLCBK3vpCznHVZI4RYWEK1xs-wluHVLTHCe_Oo3h2ejYntx0wJQl_Pz9oDAidqT1IxPi-jAavl0lcYX9A.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-01T03:51:03+00:00"
+    },
+    {
+      "id": "tg-871",
+      "name": "Cetaphil Baby Daily Lotion - (50ml) And Gentle Wash & Shampoo - (50ml)",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HD6WSL3Z?tag=amzodealz-21",
+      "newPrice": 145,
+      "image": "https://cdn4.telesco.pe/file/o3MwhX_Gbed_0ab4dHRp7WDjTC0DwEar8-QBlR8SAa8mWROP96xt4aQnRj9XPyHO319wHRJt9yJqzKgL0GSMqObI-s94Jvqdc_6cQFfplWu0r1SKVVerHvQuVZqY7WA--ZBsUeaSHufhqSAs_DAESONxsGRO6cTy1R68PRPx2VM4YKzfgWpb-SwUmwcEggupWV8xLwMrWpFbNq66G67eUfuEYxr56CNLdgqA0KuxJjmwsXsKnRiq0l0pWlKtmRVYidcUjs_vGjAzZVemF3P10NZ4ha0k861COZ1c40ZI4ljwJwGmAAanLEotVkbXHiWlddj-lh18rY3jkicqjWAZ8w.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-01T03:45:05+00:00"
+    },
+    {
+      "id": "tg-870",
+      "name": "CG - EKSS15 SS 1.5 Ltr Electric Kettle 1350W with Dry Boil Protection, Auto Cut Off, Cool Touch Ergonomic Handle, Double",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GSQH6CSB?tag=amzodealz-21",
+      "newPrice": 383,
+      "image": "https://cdn4.telesco.pe/file/j8_eLrC4gf8_WNSlqoZBAhN2hm3xbSG1P2G2n321W6BRQ5km981yVauIZWVpnSopXgAc4dWHBdegf5ulFKwNHPLw5m0oHcM03_tzTZHuvPBjEzvhwTSRDix_pvsL7-qNiQTj39CKyb2cSK43Z1QZWJ8dWC-URQNaVmYgtGR0j-78AJPEo55OVxTDK_K2tu9VOA8WeHCRmG4jb3ntad8jQ4BRFzMeXlGZ0-FRBzxp4J708ltBFXMjPiDrRw_xqnUNX139uAQLOUR4EwMEmeuDhJSA_xqNN65xKHLJxCqGTgo-rXXsfIsyemVdojkukFpssyyWVw9PD8q19REwu0loLA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-01T03:39:04+00:00"
+    },
+    {
+      "id": "tg-869",
+      "name": "Upto 90% Off On Myx Clothing",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=Amazon+Brand+-+Myx&rh=n%3A1571271031%2Cp_n_pct-off-with-tax%3A27060457031%2Cp_123%3A364964&i=apparel&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2027-01-01T03:36:04+00:00"
+    },
+    {
+      "id": "tg-868",
+      "name": "HRX Cabin Size Polypropylene Hard Shell Suitcase",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HLQ5GXNS?tag=amzodealz-21",
+      "newPrice": 1399,
+      "image": "https://cdn4.telesco.pe/file/cVrnKMiHe8sbeu43t20VeGW6xxmnHosZEqypX0sCLhF34U29RRpxW0z71O6pZDmjuvs_xNlFXEqqOpF3B9WIDwcx4QIKupeOSjKnMRte8qsX10eLeXslUFUueOJoZNN46D6cjAHLo8Z1IgPM1DuJGNy8d_Tdf5kz3jO7zgJMlqYwWofq1uEG5z4oqiacfv56TClMnxF6Ujis_N1PGy7qjZ98T3bsBRZ19oBCS-lYOzyYbl5iZF2Tme4EMM_SJk3ZPj-uMU4w7Nz5Ttm8aosK272sCI7ttMj-3BovGeYsnmg1_ploTV77yoHCXn351Ai_nUNuRz3m2VyQh8X1uf6_fQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-01T03:00:05+00:00"
+    },
+    {
+      "id": "tg-867",
+      "name": "Milton Inner Stainless Steel Casserole",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B09J14KSZX?tag=amzodealz-21",
+      "newPrice": 195,
+      "image": "https://cdn4.telesco.pe/file/im2v77RsqKeIBrYE9kpP1dNVMhCscBLbCFY96LEaNbGEjoeqSKYQaJV9mWQpxjOee4CSHFx0ldtcVxmJqDmkFAekjdHb_vUw73ex9yxYyDqZwDF0B8zWTBeJQjEEKf1r49rP8b6HAndc4IQ_tRNT_4JBD-J0Q42sUwVWkmU1yNa5JlqKgTOatVzAzBSDEVBhofu5TKeuXrPzpX0Sz8TzFiR0hps5fDTTgRkx27odknHckpxnk3-mwc0eufSk9z72QYnT3aYR5xHHvH544G3QeEnlFYVBCvJuf8Rmpb_BEa6Yn9TdsJCrzcDzp4-OllvZIg4aFV1qY5oPZuAOTRZWGg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-01T02:39:04+00:00"
+    },
+    {
       "id": "tg-866",
       "name": "Apply Coupon",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HH9DLF5F?tag=amzodealz-21",
       "newPrice": 740,
-      "image": "https://cdn4.telesco.pe/file/tCB2xttYVOJV7PJ3zbTmitsNf_Rt0NMGl-QdvpyG1onIpaOcppk3Z_2X9iK1CswjNYC0CVTe-3O5FZoilaNfJJNztDfHETpsRnSCSJPHago8S3l5Ti9fxdw_mmJZC65wqDjpACxGX--46SjgHWocHOyho98uWFOwnZljUwWTFlIIEJQBcuT36OHov0GwkEUBeCdx1-y5upSfe1gtQ39TZ2iHHzSyr2QUFZqj-gBVSL0LUDkWgMBmIPImuEPE89H9n4NMaLifcU9zPO3qXpNSQIaf-CBIaAV0s9Urc2QHPOh1oA2ACEhJjZ78gbF5KooIIZ_OxCZp0DK97-E_UfUiGQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/rMotlVRy33dQmVebD3gqLYDWb-fPTNWFS5F6Cf7lR5ePwC5ybbpS6FvBhUopu84i2xpjOnkLJrdrICEE3Fi_Kehu7o1QmGmBSH19b_HvonYlbkznFRbTx-CRcv6TlyqUwJn3J4r7GkV-BaNg8mM_AzFd_OLycucLZ48ANJoWz2H_2A_wsvxNxOGHLbpcGkX3rDh-fEpwai_q_15FnDXQct3fW3UmYm_vz1OO4MfeUgzFBWxqU9hNO3MBBWq2ud0UhqejDH5EFH-dllN1tduk1zV_vu331GmRwtiAzcBvp8RCvOWcrXiDYwMPc_kcO4tKO1Kt7QinAYh6AAYcAgPs1w.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T20:00:04+00:00"
     },
@@ -269,7 +338,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B07QV2NV2H?tag=amzodealz-21",
       "newPrice": 81,
-      "image": "https://cdn4.telesco.pe/file/tAHJ7xNl9bXlr8EoQ4Y5Z95b6l5Z7yv2InDqfFWm04KbNsSNqrUr9HJkpszUITG1kbHSbLudjENMoKxIfiKGB-hgmZbJdJ2KQNuseViK_jUrSRXUKQWipW1iptJLbFp4rUeGYXymJoFE3C3PWaZvlWIQ-GTr0D4BDaeUka7SECvzrUcFiSCPVpi3KNvf5pxEUYYn4zVQDOCqSUNcbRvljpglsuLk8mnecUHCfHP3ddySaYt4FC1TgPaL4ytzKTUHi1gOPGs5BaG-SqOKHO2dCwPSYvz12yCtDDAfWQmOEqi2Le9BBKUXTqSITPgfU_hUM_QITLT1zJ4zPtbCxgUsaw.jpg",
+      "image": "https://cdn4.telesco.pe/file/GCs5zgBoq4VmdRUCCzKrpbB89hrEBubb0rYT5HehkjwI6TEoH5OYf2mabeg5B4YpMd074VMtF42UBiE1wD_fTmLji0oks8JHxTquaqvMGtDvnWtQ4JlR72wGzuUqmG17WiGh6EwkiYShhdjzEjcDHdgx2VgqRbZ3xiJvWQdMb_DyuZxikflNefY_Q7HMkwp1ATHZwpCwWp3Uj_L3KiKqX_aXR-xwOB9NavKrXtxDefQDRdWEIcJIcWA10otVhjg7HZXPC9IknledHa-Z3lkOu1enVhwZ_ZxyPhLNrhLDgZJOSehbO3GrNlAjEGymA-mLO4k29e2Gl33R-S1K78sSGQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T19:03:06+00:00"
     },
@@ -278,7 +347,7 @@
       "name": "More",
       "store": "Amazon",
       "url": "https://www.amazon.in/s?rh=n%3A1374357031%2Cp_6%3AA15APWRK6P7LBV%2Cp_4%3ASedell%2Cp_n_pct-off-with-tax%3A80-&s=price-asc-rank&tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/tAHJ7xNl9bXlr8EoQ4Y5Z95b6l5Z7yv2InDqfFWm04KbNsSNqrUr9HJkpszUITG1kbHSbLudjENMoKxIfiKGB-hgmZbJdJ2KQNuseViK_jUrSRXUKQWipW1iptJLbFp4rUeGYXymJoFE3C3PWaZvlWIQ-GTr0D4BDaeUka7SECvzrUcFiSCPVpi3KNvf5pxEUYYn4zVQDOCqSUNcbRvljpglsuLk8mnecUHCfHP3ddySaYt4FC1TgPaL4ytzKTUHi1gOPGs5BaG-SqOKHO2dCwPSYvz12yCtDDAfWQmOEqi2Le9BBKUXTqSITPgfU_hUM_QITLT1zJ4zPtbCxgUsaw.jpg",
+      "image": "https://cdn4.telesco.pe/file/GCs5zgBoq4VmdRUCCzKrpbB89hrEBubb0rYT5HehkjwI6TEoH5OYf2mabeg5B4YpMd074VMtF42UBiE1wD_fTmLji0oks8JHxTquaqvMGtDvnWtQ4JlR72wGzuUqmG17WiGh6EwkiYShhdjzEjcDHdgx2VgqRbZ3xiJvWQdMb_DyuZxikflNefY_Q7HMkwp1ATHZwpCwWp3Uj_L3KiKqX_aXR-xwOB9NavKrXtxDefQDRdWEIcJIcWA10otVhjg7HZXPC9IknledHa-Z3lkOu1enVhwZ_ZxyPhLNrhLDgZJOSehbO3GrNlAjEGymA-mLO4k29e2Gl33R-S1K78sSGQ.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T19:03:06+00:00"
     },
@@ -288,7 +357,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0DV3Y1HMB?tag=amzodealz-21",
       "newPrice": 145,
-      "image": "https://cdn4.telesco.pe/file/nMCCpFoIzOlgX18DLUmWPf0_8W6ULSmM53eseyzNGhyPJiXx1c__QaWeyoWCMFY0Ez3tWUMYerCq31U6fXIjQ2VQtKqyeb0XYBYE73kaf1h8XXSMd1oo5VrC5qHDUyDIMjO0NCLuSywCeXpQcYdUXnqlk88MDsmMFvG4Ak_0dc957W2tzIXTpzFxRTQXCsf88p7c3awMDYdQxibvfabgphZxowS71nEw0PoIDkzV7yJfCy85YcBxP5IEE7sdNyIetAoi71WJETZJAYlxbc093-ZQpEkAO3W-qBPIgz-5xIPkqHp8_g8eTGygwUmjpEZNjeimd_nyWkSju3Nry3Wa_w.jpg",
+      "image": "https://cdn4.telesco.pe/file/I-8K4l9kFdTpWW3-k140dZKcpNFGhGwPiDdI0SLLlWXbmz41LE57bSq5vVEgeuc_BZ2elCrPxHKzBcL46-Rwy_M1yEaQpGvQ2vmQwqwljQfiwC1hmdXB7Cm-DL287n1DTIE7Qj1m5POaR1qEP-iAdhWuBDBGzSWjOsS2fZTZvRcpbd1InPDopzwrC8RdrgMHX-VnFA6KFX_OaROK8XuNi33_aYeP-kGM0a_YL7wv15-e4DgeksBuQzUEGXOAdKIwA9yJSenjA6_4C6c3hf1jnDkSg2i4KSnRW8XPQCOHgDAJAO6BfGgQgM0bobXlD_faJ4HvudIabB-3Mioc5uiI4w.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T19:00:05+00:00"
     },
@@ -298,7 +367,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B08L5BQ9KN?tag=amzodealz-21",
       "newPrice": 287,
-      "image": "https://cdn4.telesco.pe/file/PRr24fylmj6fqltgTXLoQQgVZLen82GrrmtEuUSe5CsVVcyTmSPA-iUbNgn0lnBmudnAx8gzPzXChpsS9TIiIVn5sKjcjjFXwI56o-H-khJJYA4rIdQHi61VK5N_J-fDRQqGhH5xXcP5-oZvhj_l-DVcIMFzhR47aW8V2b3xVD9u9b0yVDHz5luo6u6QUb4btAebPaW4ItijO1T82KTPd7oaDQb4AJncU0YimrpzHjx1Xqv_15eHsA4VvPPbmb4BrGDoNmybRHQsI8Nt1fixocaWffYdvEGe4iLgwP1bIifWr4blhmfPilW7lGB5lHSIX9BUY17bDjuur5ORRKacsg.jpg",
+      "image": "https://cdn4.telesco.pe/file/MHiTj3Wqiylsq3avaf23DoxIcI7U6xlmts-xas9gk5G5LGzZIr5lsEVgcmikGDpJPFhGZmzkh8Mu5QYaAqhsKfmUcTAypXLfQNgJkdH1EpHWrRWY57VpOBKNB2mcWxyqJyqXwszOdoswfAwd9WmajANtZFWyDkp__zwayxVp5rEEZ6V6L9dq1bP7OCjGhjT8bNgpomz02o66dt0ADg4fuxqLUGl2XeYkX1zEMSnQ0231LZvDPfFrKUWSG8UvEuASAugiz2xYUoxkinapoD3WTGcPb08iy6Vo7ZMSsJusFk3bDXTjg9wDwdIWUvp8a2kNcwsUc2xfD_NmeNoqXvdtFg.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T18:51:10+00:00"
     },
@@ -308,7 +377,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0HGGM9JBX?tag=amzodealz-21",
       "newPrice": 213,
-      "image": "https://cdn4.telesco.pe/file/gxCWK9fwcZQFVm1oi8Ne8oJCmKJ3kwjukXFHifOo7da92GfxgP1xwugdJyWvWMzIC_7wc8HgEL7DHJ8ewynd8EmOpQ7SAixk5XBwLJGZDu--PlilALniAfQoNkjSZshfWg_re7DVJXBFoHx8MtcLX2trmBGZXuvlvBWGCnkdUcLFWyEEkvZZuwSFJ6eI_bExnwGp3fNfwAV9xPiifEIt6P3tkTDh4sGwVubEkZ7DHgY7OGYbaovqI2UVrHujH5vkvbu6nsSnRIMb0qeDRbWx3bC9SqM7EMEpwqdrgM1cOr6xL-92995go_eyT2IMbJklZ2KXlkbigP4NzTnO0mcpyg.jpg",
+      "image": "https://cdn4.telesco.pe/file/QXNMawuqa-3ErOHrN2iVbOhzKt8A6L7Fc_jlM38-YtPcxogudwlAkwJd8HReBEu899KFs3NM83xjeXIqUegNhWnjK7L-Mn9y_sUPQ1tU0LEiTvetiDB8DZwr31juSNuhI5JdmKjGCS8psotHbiFwSY42bbVO8qY2dR7e1fmN1fZswGXrVnhZnrmv8sjwgCiM6w7GAHCkpNea6Qh0D2nqwz_p_QeqogRpM5BnyGK4CyH_5SPAXnCs2i4foHoCleOLlEf1Tq4iEN_U0FhD-pCUdN7hjmnQzPHbyFjzp_UpoFlWwjTQMUkh1dNuLxFmEz38Jj9EZqgD5oxvfktFcXniPg.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T18:51:06+00:00"
     },
@@ -318,7 +387,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B01JEBV6PS?tag=amzodealz-21",
       "newPrice": 36,
-      "image": "https://cdn4.telesco.pe/file/IQDCobl3gXmMP1ApK1EpZ7wuoK3hqgsZYyo-BYnjRaxGuSJFP2Ib2Tm7iMo4cJz40N5fBdqaG7p99dN-ZEZ--qND8dwmjA4_GzV6CXaJi0dAFtVWThOgzCW7cDOKHQF1e6YYKR9jEWvcEtMaRnpP0ActrFpgCk8dppO9bdbvB6MNp0TeHYjUczE7FbphPx1fakk3LM-TpqF_XVcFtDUGpy7LIxxInVZUcxzHapDBTtay5vUcP5TO8TAvYeF46LMxsL2xKxmbwnIzwb8Ub3wIGTNO-LXymOWXB3oh5LwfIFwKnvKx_1NylfjkR7WjMDtoXGa31D56Kenn90c1XzwydQ.jpg",
+      "image": "https://cdn4.telesco.pe/file/X9cYu4WXWtihkIZWSYRjX-yK7j2hp9tJS64vHddoOCi-KIk64e9rAoK2ZpIShWJtV4PncxdfxwDmOrbVpcxJ2_68kajSsD5MbzjR-FFr3JRU2nrwbtpsqwm-JlKB_SN4vq--cv84kz5P-_8usKCYQ_smoSTLfMO8eFGXkdpbAE9nTO6FxSm-kmDWC1A5QHi0xp0-Qdlc07lxpwJxZ9EtEreUvsuSk2TJ1XmcRAOSBYFhYL3PIT4RwZsiAOsaXjfz4LCyE-gG2rJsLTevmc4_A9gHX2Ew0gOjaPwFRV-GMaYSasPF1RtYtSyXb8F1u3qZYAYc2HZxLMUzXELRnuoJGA.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T18:48:08+00:00"
     },
@@ -328,7 +397,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0D223VZFF?tag=amzodealz-21",
       "newPrice": 94,
-      "image": "https://cdn4.telesco.pe/file/GjfjsMhCsL51qBWvVjerIAfnKNxO018PVjMOrTZFwbJwlKPeFo_FAhdEfCGpYFt0Q-Y_KbI2F0M3H6yOoLGVHmLFB-yni7-xLizbFkgH5Ql4b7Yy1saqQwin3faegd4GhoAnDgg3q5pax3JOop09Hdw4JwDQhdXSBDFvW-yybt43NXUQOXX4j6vJJgN2mQdG812C0KfeuFNVaj01bwrp_dDCieaRCPvhgh9lYNA4hkAfwSvU4j5pf8T-4m35Nh3VBHdIU8Lsxih0Jn3XyQ_iGlqJk9ilCm7cK7JCXQUtHkGRMrl4FU1eZEv2vsLi0rFhynKye2KOGVNTiXBTU8fWbA.jpg",
+      "image": "https://cdn4.telesco.pe/file/XYS92Yec7Z2MYj3FdKFYPM0QCOj-Nt_FrnKZXBoV67lExoLKqDUv9Qiu91nSbBwmEJKg0fsgT-Qj_YF4X2xcA3zRWtAXYlL07sK0gELc9KANqRkoq90TRxK7uT0aMEpCUBpS-nSdvQ4Gef0yRtDXbswDK7HrY90vrn_h2M2_46Lq5kuGkAbAksv_6Dhcudbde0sCStQxTiCtdYee7t_qVphfJFYaW_UoAtVxP7jmEsJDWKHN138oGtLENKgqyjgGX65g6Zw3yxkpiT8fUUD557LcBWXR_39naN8kYOSv3SY2fIMImQdFrnQWR5fQpxJAVV-B9gZfPZVatkOCvYzt2g.jpg",
       "color": "#232F3E",
       "postedAt": "2026-12-31T18:48:04+00:00"
     },
@@ -377,73 +446,6 @@
       "image": "",
       "color": "#232F3E",
       "postedAt": "2026-12-31T18:33:15+00:00"
-    },
-    {
-      "id": "tg-850-1",
-      "name": "Upto 90% Off On Top Branded Men's Clothing – Trousers",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A6648217031%2Cn%3A%216648218031%2Cn%3A7459781031%2Cn%3A1968024031%2Cn%3A1968125031%2Cp_4%3A%7CAdidas%7CAllen_Solly%7CArrow%7CArrow_New_York%7CArrow_Sports%7CA%C3%A9ropostale%7CBASICS%7CBiba%7CBreakbounce%7CCalvin_Klein%7CCasio%7CCelio%7CChromozome%7CCitizen%7CColorplus%7CDC%7CDaniel_Klein%7CDiesel%7CDuke%7CEsprit%7CFastrack%7CFlying_Machine%7CFort_Collins%7CFossil%7CFrench_Connection%7CG-STAR_RAW%7CGAS%7CGiovani%7CJack_%26_Jones%7CJockey%7CJohn_Players%7CKiller%7CLP_Sport%7CLavie%7CLee%7CLee_Cooper%7CLee_X-Line%7CLevi%27s%7CLouis_Philippe%7CLux%7CMarks_%26_Spencer%7CMaxima%7CNike%7CPUMA%7CPark_Avenue%7CParx%7CPeter_England%7CPuma%7CRay-Ban%7CRaymond%7CRed%7CRed_Tape%7CReebok%7CReebok_Classics%7CRegatta%7CSeiko%7CSolly_Jeans_Co%7CSolly_Jeans_Co.%7CSonata%7CSparx%7CSpykar%7CStuhrling_Original%7CSwiss_Eagle%7CTOMMY_HILFIGER%7CTommy_Hilfiger%7CUS_Polo_Association%7CUSPA%7CUnder_Armour%7CUnited_Colors_of_Benetton%7CV_Dot_by_Van_Heusen%7CV_dot%7CVan_Heusen%7CVan_Heusen_Sport%7CVans%7CWildcraft%7CWoodland%7CWrangler%7Cadidas_Originals%7Cadidas_neo%7Cblackberrys%2Cp_n_pct-off-with-tax%3A70-%2Cp_85%3A10440599031&s=price-asc-rank&i=fashion&srs=1968024031&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-31T18:33:15+00:00"
-    },
-    {
-      "id": "tg-850-2",
-      "name": "Upto 90% Off On Top Branded Men's Clothing – Jeans",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A6648217031%2Cn%3A%216648218031%2Cn%3A7459781031%2Cn%3A1968024031%2Cn%3A1968076031%2Cp_4%3A%7CAdidas%7CAllen_Solly%7CArrow%7CArrow_New_York%7CArrow_Sports%7CA%C3%A9ropostale%7CBASICS%7CBiba%7CBreakbounce%7CCalvin_Klein%7CCasio%7CCelio%7CChromozome%7CCitizen%7CColorplus%7CDC%7CDaniel_Klein%7CDiesel%7CDuke%7CEsprit%7CFastrack%7CFlying_Machine%7CFort_Collins%7CFossil%7CFrench_Connection%7CG-STAR_RAW%7CGAS%7CGiovani%7CJack_%26_Jones%7CJockey%7CJohn_Players%7CKiller%7CLP_Sport%7CLavie%7CLee%7CLee_Cooper%7CLee_X-Line%7CLevi%27s%7CLouis_Philippe%7CLux%7CMarks_%26_Spencer%7CMaxima%7CNike%7CPUMA%7CPark_Avenue%7CParx%7CPeter_England%7CPuma%7CRay-Ban%7CRaymond%7CRed%7CRed_Tape%7CReebok%7CReebok_Classics%7CRegatta%7CSeiko%7CSolly_Jeans_Co%7CSolly_Jeans_Co.%7CSonata%7CSparx%7CSpykar%7CStuhrling_Original%7CSwiss_Eagle%7CTOMMY_HILFIGER%7CTommy_Hilfiger%7CUS_Polo_Association%7CUSPA%7CUnder_Armour%7CUnited_Colors_of_Benetton%7CV_Dot_by_Van_Heusen%7CV_dot%7CVan_Heusen%7CVan_Heusen_Sport%7CVans%7CWildcraft%7CWoodland%7CWrangler%7Cadidas_Originals%7Cadidas_neo%7Cblackberrys%2Cp_n_pct-off-with-tax%3A70-%2Cp_85%3A10440599031&s=price-asc-rank&i=fashion&srs=1968024031&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-31T18:33:15+00:00"
-    },
-    {
-      "id": "tg-850-3",
-      "name": "Upto 90% Off On Top Branded Men's Clothing – Shirt",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A1571271031%2Cn%3A1968024031%2Cn%3A1968120031%2Cn%3A94998646031%2Cp_4%3AAdidas%7CAllen_Solly%7CArrow%7CArrow_New_York%7CArrow_Sports%7CA%C3%A9ropostale%7CBASICS%7CBiba%7CBreakbounce%7CCalvin_Klein%7CCasio%7CCelio%7CChromozome%7CCitizen%7CColorplus%7CDC%7CDaniel_Klein%7CDiesel%7CDuke%7CEsprit%7CFastrack%7CFlying_Machine%7CFort_Collins%7C",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2026-12-31T18:33:15+00:00"
-    },
-    {
-      "id": "tg-849",
-      "name": "Hydrogen Peroxide 3% Food Grade Cleaning & Disinfecting Liquid for Household, Plants & Hydroponics (250 X 8 = 2000 ML)",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0C1ZSRM2M?tag=amzodealz-21",
-      "newPrice": 389,
-      "image": "https://cdn4.telesco.pe/file/rnV7VjGgLFn15fbA8EhgxgZoTpp7Yn_z1oYB4lnh9YQgPPJzerhdVp6-h2P3gE897vROGtjCNU8VEMgi5pGFg7MY-DH-teuk7iy7_TgRCNh97IdOmIM4CgcDs80Ewp5_u051NNtufGpFis2XkoCKkNJ6uGBEHr6K44YfHEZamoozVh927ot3_gnU8Ac-_GU1Fw_ikutlHbC3diG0eZlxDuqNP-LSHRsjn8Fz-mzq0pyI4Tiw5SSQUVQMssIZf47XqYSKvEWL9-1jt-LbP-zSEubDbYzXJgq1Ba7O12iZw25agpsxFCiQ9TrhcmIitTF1ywkZ_r0fWcl4Kc855LXc8w.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-31T18:30:17+00:00"
-    },
-    {
-      "id": "tg-848",
-      "name": "Amazon Basics 3 Burner Glass Top Gas Stove - Auto Ignition, 5G Brass Burners, Crown Pan Supports, ISI Approved, Toughed ",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0GFWVT1TZ?tag=amzodealz-21",
-      "newPrice": 1688,
-      "image": "https://cdn4.telesco.pe/file/JaOmImBKe5qzgyjHlD22x1DIAanGIRqSa8IdBUuzr4NsNcfGN_0ISzVQd9CJFOml3pbSprLIFIiRoEKwLHTGweg7sER07dsPNvRDVBKpK5MPa8a1xEtjEvXJJoQtwNUvwhoVCbjrDM99x02xNi3fzzu_ilyTl9SqtaXkMfzaMyaTiYnGWTAjzKdbjgUqAS5cmn0OXpeWnDcj_0mBQdTNOCG6Ew9R6mDNZvDvXzp1WUmQR9dwCEZwt9OHAhfBS3fJgKw_HdSj0RQrS7H3JpHJkJ-M57hY4ufaztMM_er4Pctzv42kLJdoe2-s1zfaA4Xcroa83gjmzUW0WSMbq7Yz9w.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-31T18:30:13+00:00"
-    },
-    {
-      "id": "tg-847",
-      "name": "Apply Coupon",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CJF3YSM3?tag=amzodealz-21",
-      "newPrice": 957,
-      "image": "https://cdn4.telesco.pe/file/pyho20IlLlrh3KsuoSPCHTU66dP5NrPM3DtxSzzV6vH6AqVsa5zFskPPbJpR5jciMRA6nU8HZuL4zPCeqdCewrFcI-YSxxw71VMq-HjLlpO3vObNjJcxDGNIX1fwlxeD_g1oFrwXCDh-QxiHqVEogRbcXAeIGLHFwqxpoQltbaiH6aZkExMNC2EbwwobUnUUTOY7KAKkmUT4sGcQDxYE3dt89-F0bWU7Jw92BRF3aRaaQczbkhOuX9QYcYEbZSveuSmFTKTa9gX4wIL4BFogptnoQnqQs-I4AMVcxXKvGL1jgoiNdPBEXE8HolT1877-qBdFbAIfzkNk_Q724g8A0Q.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-31T18:30:09+00:00"
-    },
-    {
-      "id": "tg-843",
-      "name": "Spotzero By Milton SZ Clean Up Pedal Bin, 12 Litres",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B091X2YRGL?tag=amzodealz-21",
-      "newPrice": 195,
-      "image": "https://cdn4.telesco.pe/file/nPReCdhXGhaS9TKS8HpornjW7dbFxnWDReEl0fAB8Vr5NAuBq_7ICRkeP0ndkanRElz6Y0wUAF4wGMHu7SPDKwvYj-tL8p4gxDfPcZnYeWjZun1d1Xqs3okq05nJSXxJ7ElycoHd740so8X-A2YVHYh0VjeKVc5UWjIodXJPLpPyKAwUWJ0YZBuBtDoKQy5FMIy34bYXDhmVcSOFwa5Tvz8IsQE0I93-qBvEAmMItB06sNWm7vpU7r2_9AhpZQKvnYzyjxQSBzffvLV741AQem52orW_a0pS_lQC7ZEIWPNKCjQkCkMKbVS06ezCxVzwxO5il-a2CFr_Z3J_cUpL1g.jpg",
-      "color": "#232F3E",
-      "postedAt": "2026-12-31T18:21:03+00:00"
     },
     {
       "id": "buds",
