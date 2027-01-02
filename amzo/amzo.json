@@ -162,12 +162,187 @@
   ],
   "deals": [
     {
+      "id": "tg-938",
+      "name": "Bigmuscles Nutrition Clean Plant Protein (1kg, Unflavoured)",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0H8SDMDV7?tag=amzodealz-21",
+      "newPrice": 899,
+      "image": "https://cdn4.telesco.pe/file/kSlhrt0qiJmqsKkevjQQLQuIgJrVN-NFNEwHUCf4D2sFK5FrTMLHtnF6ZI1ezdOZYui1-VlDZ8X8fQFUirk2vtj43kZ2Y9wBszqEJxQkyLyUn-Tv_Cl61nd7W7v3Wv63SyobLga11YaYRSan-8_3ZiQwdUJsTNw0S5CIzG4stOjVKJYi-C1SmDSYZha_fR7zXGk-RRlv_Z34V3kPBzfq1Wp0bUNFMD2J6ftrI7gGRQlxRVMUwPA0Py6juN1OBhK7knLMcfTSq0_pSwUmCh9J60qUhNrNbacvkDxPEBkown7d9a9NxcI9TjKG7OE4wCEpC2ODlWu1UAPulx0OPELeKQ.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T16:15:08+00:00"
+    },
+    {
+      "id": "tg-937",
+      "name": "Premium Anjeer (Figs) 1Kg",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HSW5DQWR?tag=amzodealz-21",
+      "newPrice": 489,
+      "image": "https://cdn4.telesco.pe/file/P7jdOGQS-4nRYguJsdpw3ieG1-4c2M2YjnDYSpk3qHfs7Ar4YcHvieeB1YAxfIMvhSKiVoHC5pNZVQcxdN-EStJfozYBnZXVQNCg6MTd2n9fqLN4HpruRyZBMNzwaKULRqGHpMoi1n4I2dyaaOKQtSS7Tzhcxln30UC2coP7v6NgJmKXweRtGaPYFXt1jypSuggMmq_lDk1Js8SIq7qF3NuRGzfA8pJyw9ufrOoyf_fawPYkKwjgwkH11UjMhoBug-ijFOaz04ih-OLH8PPQ7mibCE_E58Rje7aX9WQO3pEiD5pYZfCznEXk1NsGR0ZGaXVLIPLEj_1IKsPw-ZaoWg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T16:00:08+00:00"
+    },
+    {
+      "id": "tg-936",
+      "name": "Cotton Net Vegetable and Fruits Storage Bags Pack of 6",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0GBXZ98FF?tag=amzodealz-21",
+      "newPrice": 279,
+      "image": "https://cdn4.telesco.pe/file/Yw7_Ou608pIOg59swqVHIZLbI2P7yC3VasCIkgup_G34U7xlHwXQgzN097ZI_lO87ApeWAoe76zoZOjO52qtZDLl_-oIqVZQtbpEXmLdwEqI3K8GFNvTOjmCgQHS2TEOS0nuKw0rVdkFDJuS1s_k5fKT3zmVOjh-Iz8hjDuAS05L2f9uW9HY3KqJa_GDyYPdLbeBcF7LRDEx-tKJJrwggKbb32AkoFn9s95MEHtvhfyTcAO1_CaAws9bg38FpKCm9LqU5D8OJoRIXV4s9iaRmeJf1dOhWGby_Lf7g7jhsvVYhwckxVfGB8QvW4vt2n93i0rEu5q4ispjCIDuMXFz8Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T15:12:06+00:00"
+    },
+    {
+      "id": "tg-935",
+      "name": "Flat 75% Off On Slazenger Watches",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/s?k=SLAZENGER&rh=p_123%3A357930%2Cp_6%3AA1JFLV2BUSJ5AK%2Cp_n_pct-off-with-tax%3A27060457031&rnid=2665398031&ds=v1%3AvcoGUD%2BhKX0omkgMgsagxThxKX9rkLyY5W%2Fu4sMRgrM&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T15:00:07+00:00"
+    },
+    {
+      "id": "tg-934",
+      "name": "Premium Foxnuts (Makhana) 1Kg",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0FJ8S3Y1B?tag=amzodealz-21",
+      "newPrice": 699,
+      "image": "https://cdn4.telesco.pe/file/YRtU5VFaUzT40RjUVbOLUeOvPizobo7ItsIBhjykhUjZ4WWw04o7b_Up8_AgDoqMUlLBF1TD-cEfxoKfVBLfzrz454wh8WpU-R57dcECWAAerxDKFuL6dyI4uyGnokYL8UcOV3VSP740e3lmZo7GAJ5w6c9PJjbZz10OrMEBcOjLANgGym9Qc0HKqZ6A8keh1gyNNQiv8nrkWhef2vwTiQOL7HKMsTe812Dy8rkxsPv4Ll-hvsQwqlfkHczeywR5jxpHBOUC5P_P3lRQQir0aUW8WgUadgtRwbviKIfiWJ-6hOAbn5jj7o92sQWlS1qsY3iE1yHszsCA6Mx7hN_ARA.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T14:45:07+00:00"
+    },
+    {
+      "id": "tg-933",
+      "name": "Tata Classic Instant Coffee, 200g",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B09VGRNCJ7?tag=amzodealz-21",
+      "newPrice": 260,
+      "image": "https://cdn4.telesco.pe/file/l8p3KFniJhHgH1KnYyD5FwLFHeib8thj7kXUIR9Kie5teFtraspfMD-KTQtUjcqirKILbNVgXFXXgMxroNHHK2EgiInrDbTyJAk22QjCGoA6ouwv2ij0kTPL3gX8uhj-0OMfEIgBdhAtCXG2DII-HKW5joOyBEsfNkltRXqi-UcT3b4XvI0p_It8LDIjco7wh3CPKCjzuSVLvI3kk8yNM4MP3jfbynNdChFXICcat2DAMLaKb-piMuuL_AUkBdXH8IrxkE__-86DK_mNiLj0aKDIJsCPtj1qObbddfdZFPAi2nhZJleQWueNz9hiLh_B_iDT_J1SnHIYaCrzg-B2Vw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T14:27:04+00:00"
+    },
+    {
+      "id": "tg-932",
+      "name": "Chia Seeds 500gm",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HJB1Q3ZV?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/cnV1xMWUJpCtkM_OpWWVKSxPUIBK9WI6kSAI8m7-KeUJRMW8IJ5RKIwjD9LpRH5cVrjyp8MYkKKX09apxjakHdBfBprLS3t9-OPrcSgz8sFdopn4M-kf9iCb0jOt1D7oJyVid2AORvfw5IeXNIlnqVEy9L7xRU6WcnswGXvaEvMg40VcNjVCSTWcqZROfUKvkaxRphB-0-VLy0j1WhRJTLKGR22VyK8jM2C_E2RRUeVYmTVTVcJPl4-yw_xecjZd-Gf7pQviR_RBfkoSsBhcD6NcLPKSh_IKeHOxsjleD6YFi_ec52sf1d4Se7u0JZzMqcj8BzBU7WfidRN_qyC3Dw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T14:18:05+00:00"
+    },
+    {
+      "id": "tg-932-1",
+      "name": "Chia Seeds 500gm – Pumpkin Seeds + Sunflower Seeds Combo 500gm",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0G2HNN6CX?tag=amzodealz-21",
+      "newPrice": 295,
+      "image": "https://cdn4.telesco.pe/file/cnV1xMWUJpCtkM_OpWWVKSxPUIBK9WI6kSAI8m7-KeUJRMW8IJ5RKIwjD9LpRH5cVrjyp8MYkKKX09apxjakHdBfBprLS3t9-OPrcSgz8sFdopn4M-kf9iCb0jOt1D7oJyVid2AORvfw5IeXNIlnqVEy9L7xRU6WcnswGXvaEvMg40VcNjVCSTWcqZROfUKvkaxRphB-0-VLy0j1WhRJTLKGR22VyK8jM2C_E2RRUeVYmTVTVcJPl4-yw_xecjZd-Gf7pQviR_RBfkoSsBhcD6NcLPKSh_IKeHOxsjleD6YFi_ec52sf1d4Se7u0JZzMqcj8BzBU7WfidRN_qyC3Dw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T14:18:05+00:00"
+    },
+    {
+      "id": "tg-931",
+      "name": "Car Duster Kit",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0H3FMXKYH?tag=amzodealz-21",
+      "newPrice": 299,
+      "image": "https://cdn4.telesco.pe/file/rzeC5IA52c-L45TSMkRW3xy4sYElK0i9ZKusowNi2ohHKPT6G89wCRDAxGkdTNvRvnoO9yBlOovx0MaAZdcSQdsNanue2Flq_4ubAEeiUJpVFeDyAf4D4QKQMSGxXRu2frJgS662AZVTpOxVLldxDjb9U8wNrsigD4ECTzz83AHCsSzYXbV_C6AkNtVT7poZo0oFs3aCp7_o90zec7yQTeKFXpuTm9X2PoV9xMhhs5WkIG5XBYaXg-646i168tFXRQ28uJ3KaQ7pzMJS8orutupTTMzRjb7KD56leXzoOhSEUeRm50Bp4IeaJO3aXebXl5_vM-xZSEN34tlvQW9OZg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T13:42:06+00:00"
+    },
+    {
+      "id": "tg-930",
+      "name": "Wellcore Micronised Creatine Monohydrate | Tropical Tango (122g)",
+      "store": "Flipkart",
+      "url": "https://dl.flipkart.com/dl/product/p/itme?pid=PSLH2PWFYXQQGV3Y&pwsvid=PW1798895884451S6vfsspRakyAFSYA&affid=suubhamvg",
+      "newPrice": 549,
+      "image": "https://rukminim3.flixcart.com/image/300/300/xif0q/protein-supplement/j/m/s/creatine-micronised-creatine-monohydrate-lab-tested-enhanced-enriched-transparent-2-original-imahsdmtbakc8dt3.png",
+      "color": "#2874F0",
+      "postedAt": "2027-01-02T13:18:20+00:00"
+    },
+    {
+      "id": "tg-929",
+      "name": "Haldiram's Nagpur Soya Sticks (Pack Of 4 X 200 Gram)",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B07XMM1RVF?tag=amzodealz-21",
+      "newPrice": 100,
+      "image": "https://cdn4.telesco.pe/file/tdPEsMhVQmnP9mOrxLpf3Or2OYNURL77MyrUT0jmUEvlvb9-1QV0CRo1YLdQa-SQLmGTu7njpa_o2MKEyfFkiGfwg1BXI_97Ne6v6kSpAHc8n-OkQvo_kArntlAsz6J7xVAG4-Lo5RTuMHluncPxZhAM-tLi0FQ08AMAfAkeOkK1pPnEKY79sKyy0AxyhJT5y7yTmt9f2QQQpgQf-X3UCK2lF-aXpSAFA8tGsRQ-OmkZBtOpvZrouj4O4cH0HqwoRVcoU5MF4b2tyUUrNYcr4-ZmacdA0wM-UO-w4QC-FaLpuBZZWWCBRokzx1XfQTOndzK_Kety5v3A6SHmvBOj2g.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T13:12:05+00:00"
+    },
+    {
+      "id": "tg-928",
+      "name": "Loot 1200",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0F3XGWKHK?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/XR4Ki6Rh7iNnPaDz6q00XBnek95P-3ZIgP1Mjkxa8yJBCUagJXDJjevxL_O_2YxI47PNThmnu9JRdU018dJUJZ1vYEvN7ZwKG97Ua1JvObpZNuMp1FqU3FulKmKYbqlq3VPBnAnsOi5_tH_GX--XjL5khmAPziGN1KnJe3yhPZg0occtiNX2T3OX-hdlQI6a1aA-lgRIJKeJuQKzy0O5gy_mnpA5_tTYg4pLQ_zSVFWpcWQslKnYT_bqbyWMbVTEGTw2zv3j6WLgd_JSaw4x3fppyFUAefgoTguZzOEyuxQLxhvva0yVcK3myKxuwHa7pUM9ynfcsBDWiygcblVi9Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T12:30:08+00:00"
+    },
+    {
+      "id": "tg-927",
+      "name": "Loot 1682",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DRD9ZGRL?tag=amzodealz-21",
+      "image": "https://cdn4.telesco.pe/file/dvTUBXuepajpMCNr3xKwTiV3ydfsxdfU2YLI9UIn9JB21JUTyvoXHa-lvtdgGym0QlO69x8GJ6DQO0aTaYRrN9CxAjqN-Smekin3fIBNqUg2Ia1WIzUUE7JBjqh6Ob8lSk2sXk7CJTyqLSXtkfNKtXE4wB0U5vEIslmRev6vxroLeEYRB3Qf5W8GVvour2JWph8ZEShV7gWciouS_5jr5XxS2J3GK9Rczwhof8wvxmSdB7h_cjdfQN-yf30eYGS4Olmlu25g5G8yXmO5-EdcucYHfaUKREpSjCtvWvSZaNsbGK0yb24pJefqjkYKUe5I4dgsCsNFwB8BKRQ1bF1Yyw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T11:54:04+00:00"
+    },
+    {
+      "id": "tg-926",
+      "name": "Milton Water Bottle (Pack Of 6)",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0784SZJGB?tag=amzodealz-21",
+      "newPrice": 139,
+      "image": "https://cdn4.telesco.pe/file/ESeMd62cyHhiNVVaNAClIGm-Lph8sJtzqphNQEeH8jmJVykgQRrepTUvyY1Z99Fj38TitYafLT7N-1rZUy-SJ22FXV3v-fXkrGmlSlaXijYV7gi-Y9MS-MT94ymECl3MsyZ8rXk_mDZAqJBCwcsK9KYHgY7_Tw3ZHzi19HzdXCyLv05dYCeHF_Shk1ahjCz_WW4oi_-nqc0Gn9EPOlkxvR1DwGy-BmHh-vIU6OSErclrNLVPb0HyymFbnYmDu0cJRLPsaqOnBcJWmS3sHOVmqmVZ0X-jVcrRlhYcn0YoSTT9w7oC1FaN7jjCG-Ahx8mBLvwk_q4zlczeWUcEHvn9fw.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T11:27:04+00:00"
+    },
+    {
+      "id": "tg-925",
+      "name": "Amazon Now : Flat 150 Cashback On Orders Above 299",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/tez/browse?qcbrand=qqfsWw9RkO&btn_type=ss&btn_ref=srctok-502e7135be0946b9&tag=amzodealz-21",
+      "image": "",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T11:15:09+00:00"
+    },
+    {
+      "id": "tg-924",
+      "name": "Premium Quality Afghani Anjeer 1Kg",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HTDZFMCX?tag=amzodealz-21",
+      "newPrice": 599,
+      "image": "https://cdn4.telesco.pe/file/GOU87UlEg83DL3VABdhGzhQzmmElj_SKcAThGZlax81Cqa4JjGG6UChMUNYoWiXA_clltx7C1rk3giezM2xgHpxFXvDKd8OmK_Z5JfdEjqs171d1FTYfl0sJ9UaH2pRHdRYs0RalJYKzOCKRy7Ot8m3lShGNeSy47Q0BmH0ve2i5W4-0OPQ2LHxclT5TzkbG9kFuEg7T1cL0p6UOo77-Mpmowz-6kakEgRimPkQ3yobl5exOUWbgKIjbtWRK1kj6XP8RPwnbaEM5TQH9unCiIkPjgh0u8iqJtI_IG9EDgiW37dvGEM7IYpXvMYEkvSSZe8jKpFWR_DoN52sy0U5M9Q.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T09:33:05+00:00"
+    },
+    {
+      "id": "tg-923",
+      "name": "Maped Office Desk Accessories, 2-piece Set, 2pc —",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0DDQ8TNH8?tag=amzodealz-21",
+      "newPrice": 107,
+      "image": "https://cdn4.telesco.pe/file/Ln7IvzMntdIxb_Hcc2Up_qkP_QWPqoZ8sOe8AeL3IOaKvImJFAqEBx1DGsuU0ol8ebGFX_6vXfEFE2u-cbhJ8Hd98BXxlIWiqzYGMFgvK2Qs4qtSbfKEwxAwQ917Wn6lSk6A2xxYgd7gKjhoB7i1jiwJblz6DFxF4ftNf2B5OxJk_QvY-2lrkVBVs93SEf8_ZZxTbwEk_cCP6O6j2QZFgi0bzgEZV44cRIafd8cqjIBmZSrBGXdD-V47BX8-75etB-tYYoTXfAKtmpua_pOpQZeFmmDuJrACE17R0wlQ0kkF3-EDomMi7TWUCztf3fssKbAhc_lqJs81XoanyzUyNg.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T09:09:08+00:00"
+    },
+    {
+      "id": "tg-922",
+      "name": "Crompton Heater 800 Watt",
+      "store": "Amazon",
+      "url": "https://www.amazon.in/dp/B0HQ6TL4WQ?tag=amzodealz-21",
+      "newPrice": 849,
+      "image": "https://cdn4.telesco.pe/file/XYG1K5Uqg3IFxUKaKfxx4Uludd5gEPo1J3rMKIY1PJJNK-Dw2zF6iqHEdj1BmTahLElbLtw1uJbrhEoTRuj0Gq_sdO4KOMmSbOruXpDAIF6Qn8PbtQt429E9SiOdqdXC1vmmQgSd9s8mhLkEEJjg43ggSpOwMSl6yhYR5DkAEWOn9-iJvbbx3dJwPONJpG08vGYyVjZM6J-WLXccQ-vVSq80S8T2_vnFue2ZLU1UEKXbgZWJLEFRduTzNMXOtyGQ0c9RBxlqxabzFPauy-tvYdK-eJE7Mnf2-5C5uehCTTAYRZpmHQXA6mBrUS-66vJRO5uCISvrrMLG64XCj4Q03g.jpg",
+      "color": "#232F3E",
+      "postedAt": "2027-01-02T09:09:04+00:00"
+    },
+    {
       "id": "tg-921",
       "name": "Vaseline Lip Care 4.8g",
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B08HN3N28W?tag=amzodealz-21",
       "newPrice": 119,
-      "image": "https://cdn4.telesco.pe/file/u8sO3Tetus28fGyPeh50jekVKGZEZkIc3VVuXYATqTvBxSuCjpzqqQeNmUfJw28w_d6mRSl0bDabpsQVVqaH2iaM2Wda8aaPBNGrt2YCaasHwB9uWiV8D10Ge-IX6cO6zGsW9FNmYvexjy6sOojzdu5SUcoiTK7_eAgwbOa3TNwVnvKf3EZJWRhbT6EOwjU2uov1PSupqK2YxuD8yrK5bYsoMXPfJ5VCo-Mk2uQjAbcJRNc2EVnlzOlB4q50NYzsCzTzPGuBZNYVTgWnXwlwJ_ipT4jcIA57ENDYYG6kIN0XKZzO7sYqAkqIp_1cvm54IVQKT7yHSpO64SYK89udOA.jpg",
+      "image": "https://cdn4.telesco.pe/file/Qcu-9q2zDLGyAn3JNP25hGGuQrDLeV1VMxZFNVg5fAYuw6Nz5G8cnzZdhlAlo0BcyKfUCi7nlau1eJayp2uFj3vfcP_DAlwisbmyjoEi8xZA4CMx-La3QrZ3MRutq7r8tyi2Btgg7OpCX2JOahVXFT4jO9mbEXhpZbJ68qg9ObJBgMgZtxrnrUm2GrgX0WUnCTD9PL20fz4I8vZJu9ZMLyQ-Jj6tirBY1ocMJ64GuLzbcMddSdDZYFQjNnzQpmNnhCReCZzIh_ooLk1Js81MuJV6cZckpmMdSyEwcShD1KcbMVFwiHqbRXxKgfgyf3Qq8EpW5C3jv9SgEhceEtZd7w.jpg",
       "color": "#232F3E",
       "postedAt": "2027-01-02T08:57:06+00:00"
     },
@@ -177,7 +352,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0GLZWKCNT?tag=amzodealz-21",
       "newPrice": 330,
-      "image": "https://cdn4.telesco.pe/file/czNmk7yu6zgajOj9gGpVaUIW8HAEQ-KznQsAD8kcl5krbhNl6kWjvixgVzVpxJ72ClrVsNd0HXxRKFtlO9ENoeD8lvIf8wtQZLDnxPeu1PAxnVf2tAT4cZKBee2ORxTBY6AhKxTib00Kq8_WLlvt1v4BERhz477nCW5HtNAofniLCG9GaRGClSS4W8TtR2h4ZorUla6TYZO5DFi1PMfKLGMocTeE5VLiPKq04YfahzZufkFx5mVftu-cMinYG9YjV393gK1m4BxEMeKTyeCzO-LlL3v0H5krsIWEaxwOJguDNWdIa_HZlRp-VzHJ8pS4u21Q4qyrq0eO87-QQHXHPg.jpg",
+      "image": "https://cdn4.telesco.pe/file/cvwUJfAsfQVM4lQsktOlhlAx9mMjHs9wrUU6YjOOpbaBnLW9W6Z3tD8SrbTRGwaSsU6tPpRwnNl5OfwRzTrqbPl_J92D_7wHYB6oOvmm1n7Ax-Q-Yv7X4hKHBfVzwuRW8s7bDcTAoR2REnYV20-wRHTwB3d1M-Qeq5Bcj56H3ZRBla-tifPWDaBIIAr-RixOKDGnAQHEc3zpK4nns7whyBfkpdwjvF2N1OKIIDlra3Odp6nHVwwEd-7e5AiuWdhNkNaBDEMMYob3BH-O2wckmYcqaEcYWKeWFgQkPN4Myy6QAvMWGo9YAZb7OQtWdYJv8fTbYKzFVmrO_VnxKfgHcg.jpg",
       "color": "#232F3E",
       "postedAt": "2027-01-02T08:54:05+00:00"
     },
@@ -187,7 +362,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0CGX17F52?tag=amzodealz-21",
       "newPrice": 257,
-      "image": "https://cdn4.telesco.pe/file/qps0-bJUp_S_2kXTLziA9zVjTEHzO3Ppjc7ymo6--gtqWGaUBO5SfRkxUynQhC__Ru_0IJ8T6UAoG5t7ef-D-Lme9sLtoH2JZUqMi1wVWkK4b-pQ0JvK5sbPXAKJvh5Vg32KoDu_UxAxXDGobKaKpbpMaHGlryBEnFYINzO3Z-GcaYQmXF7v3NXUyTDmlASgmglBoJ7g3uWMh4TzdvZijpqcDRajHJj5OpCdJ5PFtAme8G8Gg7xs_qL0NitH8TDWV0ZTjZLH_haS-MYik1zUCzs7TfNB6mioUkSv5tvWo3WEFcmZMrO3LaXaluQuVgsOQO5DsdpAl-dEFfEkckiOgg.jpg",
+      "image": "https://cdn4.telesco.pe/file/v9q779Rui-69k16p1LZtclXbbP4dGgVuoYNJK0glRucHKxwOBThQlVvp4dyz0O7y60yDflS4mZZp8KkDK7oKJB6k3GlbNAieLzPAEewHza5DUd783iLa5RwqjZIXSMcrMCgIq5UZbQrx4-YwQ2UG2mOPHK3w_1FmRO2aFPLlwcGKbHkfq1TCxv4K9nD641DxehsbNLSYfochejCxLVaJ1o-JPYVG2eb81ff4dbfTstx-94_1QgeSqNKLlb9NhCq1fAnKxfcIfOmBdnFhcwI5FfriNV9cVdZXKgqkIcsC0b8kBY8NCIt6iOy0TkhQmQuP45y69R9fw-hKPoADsvCapA.jpg",
       "color": "#232F3E",
       "postedAt": "2027-01-02T08:51:05+00:00"
     },
@@ -197,7 +372,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0D8JG7JHC?tag=amzodealz-21",
       "newPrice": 201,
-      "image": "https://cdn4.telesco.pe/file/qps0-bJUp_S_2kXTLziA9zVjTEHzO3Ppjc7ymo6--gtqWGaUBO5SfRkxUynQhC__Ru_0IJ8T6UAoG5t7ef-D-Lme9sLtoH2JZUqMi1wVWkK4b-pQ0JvK5sbPXAKJvh5Vg32KoDu_UxAxXDGobKaKpbpMaHGlryBEnFYINzO3Z-GcaYQmXF7v3NXUyTDmlASgmglBoJ7g3uWMh4TzdvZijpqcDRajHJj5OpCdJ5PFtAme8G8Gg7xs_qL0NitH8TDWV0ZTjZLH_haS-MYik1zUCzs7TfNB6mioUkSv5tvWo3WEFcmZMrO3LaXaluQuVgsOQO5DsdpAl-dEFfEkckiOgg.jpg",
+      "image": "https://cdn4.telesco.pe/file/v9q779Rui-69k16p1LZtclXbbP4dGgVuoYNJK0glRucHKxwOBThQlVvp4dyz0O7y60yDflS4mZZp8KkDK7oKJB6k3GlbNAieLzPAEewHza5DUd783iLa5RwqjZIXSMcrMCgIq5UZbQrx4-YwQ2UG2mOPHK3w_1FmRO2aFPLlwcGKbHkfq1TCxv4K9nD641DxehsbNLSYfochejCxLVaJ1o-JPYVG2eb81ff4dbfTstx-94_1QgeSqNKLlb9NhCq1fAnKxfcIfOmBdnFhcwI5FfriNV9cVdZXKgqkIcsC0b8kBY8NCIt6iOy0TkhQmQuP45y69R9fw-hKPoADsvCapA.jpg",
       "color": "#232F3E",
       "postedAt": "2027-01-02T08:51:05+00:00"
     },
@@ -207,7 +382,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0F5BLT8J6?tag=amzodealz-21",
       "newPrice": 150,
-      "image": "https://cdn4.telesco.pe/file/qps0-bJUp_S_2kXTLziA9zVjTEHzO3Ppjc7ymo6--gtqWGaUBO5SfRkxUynQhC__Ru_0IJ8T6UAoG5t7ef-D-Lme9sLtoH2JZUqMi1wVWkK4b-pQ0JvK5sbPXAKJvh5Vg32KoDu_UxAxXDGobKaKpbpMaHGlryBEnFYINzO3Z-GcaYQmXF7v3NXUyTDmlASgmglBoJ7g3uWMh4TzdvZijpqcDRajHJj5OpCdJ5PFtAme8G8Gg7xs_qL0NitH8TDWV0ZTjZLH_haS-MYik1zUCzs7TfNB6mioUkSv5tvWo3WEFcmZMrO3LaXaluQuVgsOQO5DsdpAl-dEFfEkckiOgg.jpg",
+      "image": "https://cdn4.telesco.pe/file/v9q779Rui-69k16p1LZtclXbbP4dGgVuoYNJK0glRucHKxwOBThQlVvp4dyz0O7y60yDflS4mZZp8KkDK7oKJB6k3GlbNAieLzPAEewHza5DUd783iLa5RwqjZIXSMcrMCgIq5UZbQrx4-YwQ2UG2mOPHK3w_1FmRO2aFPLlwcGKbHkfq1TCxv4K9nD641DxehsbNLSYfochejCxLVaJ1o-JPYVG2eb81ff4dbfTstx-94_1QgeSqNKLlb9NhCq1fAnKxfcIfOmBdnFhcwI5FfriNV9cVdZXKgqkIcsC0b8kBY8NCIt6iOy0TkhQmQuP45y69R9fw-hKPoADsvCapA.jpg",
       "color": "#232F3E",
       "postedAt": "2027-01-02T08:51:05+00:00"
     },
@@ -217,7 +392,7 @@
       "store": "Amazon",
       "url": "https://www.amazon.in/dp/B0FH6PMP9R?tag=amzodealz-21",
       "newPrice": 113,
-      "image": "https://cdn4.telesco.pe/file/qps0-bJUp_S_2kXTLziA9zVjTEHzO3Ppjc7ymo6--gtqWGaUBO5SfRkxUynQhC__Ru_0IJ8T6UAoG5t7ef-D-Lme9sLtoH2JZUqMi1wVWkK4b-pQ0JvK5sbPXAKJvh5Vg32KoDu_UxAxXDGobKaKpbpMaHGlryBEnFYINzO3Z-GcaYQmXF7v3NXUyTDmlASgmglBoJ7g3uWMh4TzdvZijpqcDRajHJj5OpCdJ5PFtAme8G8Gg7xs_qL0NitH8TDWV0ZTjZLH_haS-MYik1zUCzs7TfNB6mioUkSv5tvWo3WEFcmZMrO3LaXaluQuVgsOQO5DsdpAl-dEFfEkckiOgg.jpg",
+      "image": "https://cdn4.telesco.pe/file/v9q779Rui-69k16p1LZtclXbbP4dGgVuoYNJK0glRucHKxwOBThQlVvp4dyz0O7y60yDflS4mZZp8KkDK7oKJB6k3GlbNAieLzPAEewHza5DUd783iLa5RwqjZIXSMcrMCgIq5UZbQrx4-YwQ2UG2mOPHK3w_1FmRO2aFPLlwcGKbHkfq1TCxv4K9nD641DxehsbNLSYfochejCxLVaJ1o-JPYVG2eb81ff4dbfTstx-94_1QgeSqNKLlb9NhCq1fAnKxfcIfOmBdnFhcwI5FfriNV9cVdZXKgqkIcsC0b8kBY8NCIt6iOy0TkhQmQuP45y69R9fw-hKPoADsvCapA.jpg",
       "color": "#232F3E",
       "postedAt": "2027-01-02T08:51:05+00:00"
     },
@@ -277,174 +452,6 @@
       "image": "https://cdn4.telesco.pe/file/FxOgs-AEGkyQtevBvom3SaP-7f7xUMRnny7RHgWiyOiP4DGpzu6AtrGe6o-AW6VdzFW6EOABacom8kyU23JCc0wmTXOSdBCDes_qlcPcbUZw2Tt_9rRpF311PsdDlusuUp7Q1pC4OK6yzreAYwRD5674Yocr9Qqywso9D9d49AKffWyW_Lh1RBJV3tQLt2g5pEz3scCgfIwOfoUYZu8vXLLVmTgaZiWV0YKlP5M8vzxOwqH8y7B3LE9et8hx-ITcEKRT9qSPYs0QQhkifSPfcPWlRyoEC2Fb_QkaLXJfeMQBMSDSlATgPVwLNfH8bWUwdcdhsyd5IiW26BdTUpUgEA.jpg",
       "color": "#232F3E",
       "postedAt": "2027-01-02T07:21:04+00:00"
-    },
-    {
-      "id": "tg-914-1",
-      "name": "BoroPlus Soft Ultra Light Gel 100 ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B07KCYQW3Z?tag=amzodealz-21",
-      "image": "https://cdn4.telesco.pe/file/FxOgs-AEGkyQtevBvom3SaP-7f7xUMRnny7RHgWiyOiP4DGpzu6AtrGe6o-AW6VdzFW6EOABacom8kyU23JCc0wmTXOSdBCDes_qlcPcbUZw2Tt_9rRpF311PsdDlusuUp7Q1pC4OK6yzreAYwRD5674Yocr9Qqywso9D9d49AKffWyW_Lh1RBJV3tQLt2g5pEz3scCgfIwOfoUYZu8vXLLVmTgaZiWV0YKlP5M8vzxOwqH8y7B3LE9et8hx-ITcEKRT9qSPYs0QQhkifSPfcPWlRyoEC2Fb_QkaLXJfeMQBMSDSlATgPVwLNfH8bWUwdcdhsyd5IiW26BdTUpUgEA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T07:21:04+00:00"
-    },
-    {
-      "id": "tg-913",
-      "name": "Upto 85% Off On Marks & Spencer Clothing – Women's",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?k=Marks+%26+Spencer&i=apparel&rh=n%3A1953602031%2Cp_123%3A406102%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A69-&s=price-asc-rank&ds=v1%3AWgzvB8Z1XbrJ93MLO5CADzddkKwL6rwzOEcU4MdvgUg&rnid=2665398031&btn_type=ss&btn_ref=srctok-037273004b91ba7a&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T06:03:05+00:00"
-    },
-    {
-      "id": "tg-913-1",
-      "name": "Upto 85% Off On Marks & Spencer Clothing – Men's",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?k=Marks+%26+Spencer&i=apparel&rh=n%3A1968024031%2Cp_123%3A406102%2Cp_n_pct-off-with-tax%3A27060456031&rnid=2665398031&xpid=VCzYhiT-fdiKH&btn_type=ss&btn_ref=srctok-028b2f41d0f04259&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T06:03:05+00:00"
-    },
-    {
-      "id": "tg-912",
-      "name": "Dabur Gulabari Shower Gel, 250 ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0CJLY8XS3?tag=amzodealz-21",
-      "newPrice": 89,
-      "image": "https://cdn4.telesco.pe/file/l8slaoEqiQ7RCUVMWA1rn92l1Hig7gXiPEFuh9fyf1ha5CUrxFwPZJdDuV4WbDbo4c5MHa-8eQBURly5hgx4oJnfvpvGln3MAHWK-bA2U6hEcZ1Yy9F7eNSZni0kkvwATL_onMjyODiv9zv2Fk75CZp2YihTyRYCMZuWfnBQIDdvXQhnRXEy8MXHOWnF-zpf1nEkwVnx5HXCJJwVdMKrcqpbda5H0qRYmjY0_w6u6C99NwOXF2P_K2HQmoek1twFPV8bwjAWNICJvN4AfQjSwTjy9xXQsz5z9r4m5dEDb6yhRRHsJm14TvV9Jo3sL1JEL9YRuIsDVjKdzUA_lCt54g.jpg",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T05:21:05+00:00"
-    },
-    {
-      "id": "tg-911",
-      "name": "Livon Keratin Shampoo",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0FNN4954M?tag=amzodealz-21",
-      "newPrice": 277,
-      "image": "https://cdn4.telesco.pe/file/Xs758TpLHVBQmPBvJDbwKLXcpZ8J6e3sIC4iDVq172_RhZEhJkWUwSa9Vo4O6p-0mMUOKOz8SObHfUT4TyC7zT0_tRM15gBB5kl6lJ-C54iHvtIC9XOgRQY8c-3Zow7cF6RTAZ23UcJ-DuClIae4RkLyYj3Ev3KxtLUPXKpLo_c7YiKKbqN5aE0oYHtK2H5oyRJ89gXVXxlxIzSILxZQWPYnN6FuSa2a17qupNHwTFS4XMX2Uoezdz9mKfPMrPKoMdQwmtIDoUxg-_kO2dlYBm4xsaeKUBPbgA-bTXF21A5mEZv5p06nYr4z7t1BbL9moGRIk0UNEM-rBhw_9M_Hcg.jpg",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T04:57:04+00:00"
-    },
-    {
-      "id": "tg-910",
-      "name": "Apply Coupon On Parachute Beauty Products",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A1355016031%2Cp_89%3AParachute%2BAdvansed%2Cp_n_deal_type%3A210770212031%2Cp_6%3AA15APWRK6P7LBV&i=beauty&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T04:15:07+00:00"
-    },
-    {
-      "id": "tg-909",
-      "name": "Pureit 25 Litre Water Geyser",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0HP9DQ7ST?tag=amzodealz-21",
-      "newPrice": 5381,
-      "image": "https://cdn4.telesco.pe/file/doD6td-usEiBxeEcLEMFRzTR7KGaBi4QSAUxs0QWYc4hBhmvrB1DJeFHDc_d2CDCdjSFa__qzUnbaeMotBJfO4NMIMX20Z69inPdvUnKCITAcADILXesa9vGGMx3u01vYT_p0CxD-3T6j-KX9tXIhCJDqcEv-O1AXVp8mq8RHAyWXbOEQxgzrepD2D-DQokNOoZFg1B_fxlb5SzChZyB_1E7yb5ASHhBLg7U3PzEpiQBQvJM5G55027FsmbX9DQuZudh9yVzcaislLcFuhNSFFnj1f54gwEsJs98oJXKe0SA1bbx0v-QXh5xn-CSISJ8yqJJKSL9vkzCijGgZv6fhg.jpg",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T04:12:04+00:00"
-    },
-    {
-      "id": "tg-908",
-      "name": "Amazon Fresh : Upto  Cashback – Collect Offer",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/fmc/learn-more?tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T04:06:05+00:00"
-    },
-    {
-      "id": "tg-908-1",
-      "name": "Amazon Fresh : Upto  Cashback – Buy Here",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/tez/browse?qcbrand=ctnow&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T04:06:05+00:00"
-    },
-    {
-      "id": "tg-908-2",
-      "name": "Amazon Fresh : Upto  Cashback – Fresh Deals",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?i=grocery&bbn=16392737031&rh=p_n_pct-off-with-tax%3A49-%2Cp_72%3A1318478031&s=price-asc-rank&rnid=1318475031&ds=v1%3AxLROzokljvBBkfMYbUyod%2Fb3El160tP5OSiUrS0ch%2F0&tag=amzodealz-21",
-      "newPrice": 1,
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T04:06:05+00:00"
-    },
-    {
-      "id": "tg-907",
-      "name": "BoroPlus Moisturising Cream 300 ml",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0B8QC4TXG?tag=amzodealz-21",
-      "newPrice": 128,
-      "image": "https://cdn4.telesco.pe/file/lG8e-edrDGPlKCzfXeqgeK1YuLqX1mzz1Ect_G5G6lDDnqLaJKiOsMN8RqJM2mQsKNrvjJR0GgSbN8BI9_cgDz84PCwMH--FbLVCwuxbWdhrsZ-lSZGUK1viJNNIzLNIOH0qsx-4acNFFdNWRJ9QrCX8AJz3QxrQ15g5i8TgygvHM5V7L--duzfV1nay0qv0gdAh8FFV30HTcSSmqgF42d387DKIT2qmMPz1mDrNWfXcUOCqTkauxsQ3i7tV0Zk2hTdxOosMa1zEgqJMOloyTOPEIcj8Lg5SY8Cc2jCg4IsVswQkr_k9xpmf40NLYJwuM9r-t_QD57J-aaFFM0HP6A.jpg",
-      "color": "#232F3E",
-      "postedAt": "2027-01-02T03:39:04+00:00"
-    },
-    {
-      "id": "tg-906",
-      "name": "Dabur Handwash, 1.5 Ltr",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/dp/B0D314FYDY?tag=amzodealz-21",
-      "newPrice": 106,
-      "image": "https://cdn4.telesco.pe/file/j5_8iUkNMG56n3yv6QyhV1kwykJH_V6V09-IguhIqhjG6e28ovyBfzMNCezwoE7gqBEtZTMUJ_EaVTh_2lb6TjU8uKiLIXuOjAt3HJbG3aSu3Ydy-j7-S19zfnmVY17trtIxIyDQdChIo1JP3kvA0zMZEfFDFf4qwX-rtTt2qwVS9HAS2W1M5JcxDbjj8ZCB80dgVvFeFXuugaWC9F88fe43jX_HEvZJiwa-1Lv2nPvcbiPhqJqaHTA8aSUjVjA95YtAhBL3xFZw1D0SpGfvg9Nf3XJnOIO6SCY6v_5EafNo6ttPwrcIcVft3_VSUXkMNwdiTgKbbYoXbNujc-wvZA.jpg",
-      "color": "#232F3E",
-      "postedAt": "2027-01-01T18:54:10+00:00"
-    },
-    {
-      "id": "tg-905",
-      "name": "Upto 90% Off On Symbol Clothing – Women's",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?k=Symbol&rh=n%3A1571271031%2Cn%3A1953602031%2Cp_123%3A179318%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A79-&i=apparel&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-01T18:54:06+00:00"
-    },
-    {
-      "id": "tg-905-1",
-      "name": "Upto 90% Off On Symbol Clothing – Men's",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?k=Symbol&rh=n%3A1571271031%2Cn%3A1968024031%2Cp_123%3A179318%2Cp_6%3AA1WYWER0W24N8S%2Cp_n_pct-off-with-tax%3A79-&i=apparel&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-01T18:54:06+00:00"
-    },
-    {
-      "id": "tg-905-2",
-      "name": "Upto 90% Off On Symbol Clothing – Women's",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A1571271031%2Cn%3A1953602031%2Cn%3A11400137031%2Cn%3A29945467031%2Cn%3A11400133031%2Cp_6%3AA1WYWER0W24N8S%2Cp_4%3AAmazon%2BBrand%2B-%2BSymbol%2Cp_n_pct-off-with-tax%3A80-&s=price-asc-rank&i=apparel&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-01T18:54:06+00:00"
-    },
-    {
-      "id": "tg-905-3",
-      "name": "Upto 90% Off On Symbol Clothing – Men's",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?rh=n%3A11960414031%2Cp_6%3AA1WYWER0W24N8S%2Cp_123%3A179318&s=price-asc-rank&i=apparel&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-01T18:54:06+00:00"
-    },
-    {
-      "id": "tg-904",
-      "name": "Upto 75% Off On Red Chief Shoes",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?k=Red+Chief&rh=n%3A1983396031%2Cp_123%3A439253%2Cp_n_pct-off-with-tax%3A68-&i=shoes&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-01T18:42:10+00:00"
-    },
-    {
-      "id": "tg-903",
-      "name": "Upto 88% Off Lavie Sport Backpacks",
-      "store": "Amazon",
-      "url": "https://www.amazon.in/s?k=Lavie+Sport&rh=n%3A2917431031%2Cp_89%3ALavie_Sport%2Cp_n_pct-off-with-tax%3A27060457031&s=price-asc-rank&i=luggage&tag=amzodealz-21",
-      "image": "",
-      "color": "#232F3E",
-      "postedAt": "2027-01-01T18:42:06+00:00"
     },
     {
       "id": "buds",
